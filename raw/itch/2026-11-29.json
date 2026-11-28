@@ -1,0 +1,585 @@
+{
+ "date": "2026-11-29",
+ "channel": "itch",
+ "count": 36,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "itch",
+   "title": "Orbrix",
+   "url": "https://gummygrenadegames.itch.io/orbrix-demo",
+   "key": "gummygrenadegames.itch.io/orbrix-demo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 1,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-02-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Break bricks and buy lots of upgrades!"
+  },
+  {
+   "channel": "itch",
+   "title": "DEMONETTES",
+   "url": "https://onelevelstudio.itch.io/demonettes",
+   "key": "onelevelstudio.itch.io/demonettes",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 2,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-06-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "7 cute demon girls at the forgotten bar"
+  },
+  {
+   "channel": "itch",
+   "title": "Life and Lemon",
+   "url": "https://finn-truong.itch.io/life-and-lemon",
+   "key": "finn-truong.itch.io/life-and-lemon",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 3,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2025-06-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A cozy fruit farming deckbuilder"
+  },
+  {
+   "channel": "itch",
+   "title": "Of The World",
+   "url": "https://tuyoki.itch.io/of-the-world",
+   "key": "tuyoki.itch.io/of-the-world",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 4,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-11-23"
+   },
+   "published": "2026-08-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Asteroid Incremental",
+   "url": "https://chronologica1.itch.io/asteroid-incremental",
+   "key": "chronologica1.itch.io/asteroid-incremental",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 5,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-02-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An idle/incremental game, where you mine asteroids to afford better upgrades with a focus on resets and multiple loops."
+  },
+  {
+   "channel": "itch",
+   "title": "The Cursed Box",
+   "url": "https://deby-studio.itch.io/the-cursed-box",
+   "key": "deby-studio.itch.io/the-cursed-box",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 6,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-08-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A cursed box, a dangerous obsession, and choices that change everything."
+  },
+  {
+   "channel": "itch",
+   "title": "Taiyaki Fabulous Test Kitchen",
+   "url": "https://objetdiscret.itch.io/tai-fab-kitchen",
+   "key": "objetdiscret.itch.io/tai-fab-kitchen",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 7,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-11-14"
+   },
+   "published": "2026-10-21",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Nonogram Exploration Adventure"
+  },
+  {
+   "channel": "itch",
+   "title": "Your Other Half [DAY 2]",
+   "url": "https://miaomarue.itch.io/your-other-half",
+   "key": "miaomarue.itch.io/your-other-half",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 8,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-08-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A kidnapping plagues your relationship."
+  },
+  {
+   "channel": "itch",
+   "title": "Your Cat Girl Bully Hates How Much She Loves Your Head Pats",
+   "url": "https://springasmr.itch.io/your-cat-girl-bully-hates-how-much-she-loves-your-head-pats",
+   "key": "springasmr.itch.io/your-cat-girl-bully-hates-how-much-she-loves-your-head-pats",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 9,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A fully voiced romantic comedy visual novel. Your bully is a cat girl. You just found out what head pats do to her."
+  },
+  {
+   "channel": "itch",
+   "title": "Shaolin Sudoku",
+   "url": "https://newmediaxp.itch.io/shaolin-sudoku",
+   "key": "newmediaxp.itch.io/shaolin-sudoku",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 10,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2020-10-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Sharpen your mind by crunching numbers in a relaxing way."
+  },
+  {
+   "channel": "itch",
+   "title": "lurkers.io",
+   "url": "https://bergice.itch.io/lurkers",
+   "key": "bergice.itch.io/lurkers",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 11,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-11-24"
+   },
+   "published": "2018-06-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Online zombie survival and other games such as open world survival!"
+  },
+  {
+   "channel": "itch",
+   "title": "The Hollowing incremental DEMO",
+   "url": "https://maxteslia.itch.io/the-hollowing-demo",
+   "key": "maxteslia.itch.io/the-hollowing-demo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 12,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-09-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Level a mountain in this incremental 3D game"
+  },
+  {
+   "channel": "itch",
+   "title": "1001 Lives",
+   "url": "https://bimicerika.itch.io/1001-vies",
+   "key": "bimicerika.itch.io/1001-vies",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 13,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2022-01-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Your choices matter and change their destiny."
+  },
+  {
+   "channel": "itch",
+   "title": "Eat The House",
+   "url": "https://vainius.itch.io/eat-the-house",
+   "key": "vainius.itch.io/eat-the-house",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 14,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An idle game about feeding a house to a bug queen."
+  },
+  {
+   "channel": "itch",
+   "title": "쇼이치,야근합니다!",
+   "url": "https://lunar105630.itch.io/shoichi-puzzle",
+   "key": "lunar105630.itch.io/shoichi-puzzle",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 15,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Column LUX",
+   "url": "https://nayfepacewell.itch.io/column-lux",
+   "key": "nayfepacewell.itch.io/column-lux",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 16,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Free to play, action-adventure, RPG, Rogue Lite."
+  },
+  {
+   "channel": "itch",
+   "title": "미니루뺘월드!",
+   "url": "https://lupa-lupa.itch.io/mini-luppya-world",
+   "key": "lupa-lupa.itch.io/mini-luppya-world",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 17,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "루뺘와 함께하는 미니게임월드"
+  },
+  {
+   "channel": "itch",
+   "title": "Dragon Dynasty",
+   "url": "https://emberhoard.itch.io/dragon-dynasty",
+   "key": "emberhoard.itch.io/dragon-dynasty",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 18,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-10-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Burn the kingdom's armies, guard your gold, and raise a dragon dynasty. New: Elder Tree hall, Trophy Hall."
+  },
+  {
+   "channel": "itch",
+   "title": "Coin Cascade",
+   "url": "https://salvationbacon.itch.io/coin-cascade",
+   "key": "salvationbacon.itch.io/coin-cascade",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 19,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A pixel-art peg board that feeds a coin pusher. A long incremental game."
+  },
+  {
+   "channel": "itch",
+   "title": "wince",
+   "url": "https://wincegame.itch.io/wince",
+   "key": "wincegame.itch.io/wince",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 20,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Physics ragdoll sandbox for VR, phone and PC"
+  },
+  {
+   "channel": "itch",
+   "title": "Bocket Demo",
+   "url": "https://day-go.itch.io/bocket-demo",
+   "key": "day-go.itch.io/bocket-demo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 21,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-10-31",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Autonomous space co. Free demo"
+  },
+  {
+   "channel": "itch",
+   "title": "Ziblets Exiled",
+   "url": "https://garrywillems.itch.io/exiled",
+   "key": "garrywillems.itch.io/exiled",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 22,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Unfortunate."
+  },
+  {
+   "channel": "itch",
+   "title": "Primordial Idle",
+   "url": "https://vulcan-idle.itch.io/primordial-idle",
+   "key": "vulcan-idle.itch.io/primordial-idle",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 23,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Evolve a brood of monsters through the eras of the Earth"
+  },
+  {
+   "channel": "itch",
+   "title": "Volvox Breeder",
+   "url": "https://uyoi1332776.itch.io/volvox-breeder",
+   "key": "uyoi1332776.itch.io/volvox-breeder",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 24,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Breed green algae. Pay back the loan shark."
+  },
+  {
+   "channel": "itch",
+   "title": "Endless Dates: Sakura 🌸",
+   "url": "https://cuteanimegirls.itch.io/endless-dates-sakura",
+   "key": "cuteanimegirls.itch.io/endless-dates-sakura",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 25,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-11-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A hot springs date with a catgirl! Clear Match-3 sushi puzzles, stack card combos, and unlock Sakura’s outfits. ♥"
+  },
+  {
+   "channel": "itch",
+   "title": "Legion Loop Incremental - Demo",
+   "url": "https://gavolot.itch.io/legion-loop-incremental-demo",
+   "key": "gavolot.itch.io/legion-loop-incremental-demo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 26,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Summon your legion, smash the enemy wall, upgrade your war camp - and loop again."
+  },
+  {
+   "channel": "itch",
+   "title": "brawl-reversi/ケンカリバーシ",
+   "url": "https://diffinity.itch.io/brawl-reversi",
+   "key": "diffinity.itch.io/brawl-reversi",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 27,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Losing? Start punching. A 6x6 Reversi duel where brawls flip the board."
+  },
+  {
+   "channel": "itch",
+   "title": "Sign Up Please!",
+   "url": "https://gexclash.itch.io/sign-up-please",
+   "key": "gexclash.itch.io/sign-up-please",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 28,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Just a simple sign-up form. 25 steps. What could possibly go wrong?"
+  },
+  {
+   "channel": "itch",
+   "title": "Get to the Core!",
+   "url": "https://0004.itch.io/get-to-the-core",
+   "key": "0004.itch.io/get-to-the-core",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 29,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Dig down, sell your ore, buy better tools and break the core."
+  },
+  {
+   "channel": "itch",
+   "title": "Archers of the Lone Tower",
+   "url": "https://silcrow.itch.io/archers-of-the-lone-tower",
+   "key": "silcrow.itch.io/archers-of-the-lone-tower",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 30,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "One archer. One tower. Recruit at dawn and survive the night in a pixel-art incremental defense game."
+  },
+  {
+   "channel": "itch",
+   "title": "ClearFlow",
+   "url": "https://gpm2003.itch.io/clearflow",
+   "key": "gpm2003.itch.io/clearflow",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 31,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A quiet job underground: wash the grime, break the blockages, and bring the sewers back to clean, flowing water."
+  },
+  {
+   "channel": "itch",
+   "title": "VotADA",
+   "url": "https://muchachadarcade.itch.io/votada",
+   "key": "muchachadarcade.itch.io/votada",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 32,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "The Last Decimal",
+   "url": "https://pco2.itch.io/the-last-decimal",
+   "key": "pco2.itch.io/the-last-decimal",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 33,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-11-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Calculate π, automate the impossible, and watch a notebook become a universe-sized machine."
+  },
+  {
+   "channel": "itch",
+   "title": "HOLY",
+   "url": "https://mirmodev.itch.io/holy",
+   "key": "mirmodev.itch.io/holy",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 34,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A hungry black hole, and the pixel-art factory you build to feed it."
+  },
+  {
+   "channel": "itch",
+   "title": "Coin Overflow",
+   "url": "https://garsell.itch.io/coin-overflow",
+   "key": "garsell.itch.io/coin-overflow",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 35,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Idle coin pusher: drop coins, push them off the edge, and grow a junk box into a golden cabinet."
+  },
+  {
+   "channel": "itch",
+   "title": "Overnight Millionaire",
+   "url": "https://brolesatelier.itch.io/overnight-millionaire",
+   "key": "brolesatelier.itch.io/overnight-millionaire",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 36,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Rob the rich. Invest like them."
+  }
+ ]
+}

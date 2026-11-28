@@ -1,12 +1,12 @@
 {
  "first_date": "2026-11-13",
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "keys": [
   "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+  "huisky.xyz",
   "fable52.games/play/duskline-vxn7rh",
   "dustfalls.netlify.app",
-  "lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d",
-  "fable52.games/play/flight-simulator-nfljgw"
+  "lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d"
  ],
  "seen": {
   "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp": "2026-11-13",
@@ -102,6 +102,7 @@
   "xiyouji.vibecoco.ai": "2026-11-19",
   "fable52.games/play/fault-line-echoes-hkbbj1": "2026-11-20",
   "zhgarylu.github.io/everyday-game": "2026-11-21",
-  "eddizege.github.io/nightshift-fable": "2026-11-24"
+  "eddizege.github.io/nightshift-fable": "2026-11-24",
+  "huisky.xyz": "2026-11-29"
  }
 }

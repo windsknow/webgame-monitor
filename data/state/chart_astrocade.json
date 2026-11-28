@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "keys": [
-  "astrocade.com/games/island-harvest-bay/01m73agh5xe73vq9hfv8c1295x",
-  "astrocade.com/games/floor-is-lava/01m7t7jp8g12jfvpqwhz8r8p7z",
-  "astrocade.com/games/pani-puri-cooking-creator/01m68y5n6azb6jj0zaz76ayyvp",
-  "astrocade.com/games/natural-disaster-survival/01m52qcbx1jzmpcspgvrtjp9e9",
+  "astrocade.com/games/pickaxe-swing-smasher/01m7jtgp8ycgvk3q2vkhg8msc0",
+  "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
+  "astrocade.com/games/my-little-school-life-student-day/01m8gnwjc5smqhh0rb1zg80m8c",
   "astrocade.com/games/meat-converter-pizza/01m86kx2mpqv2nf8jbhc5mcv6w",
-  "astrocade.com/games/minecraft-time-portal-adventure/01m6xqrd0z1m92nt77yfh1acsw",
-  "astrocade.com/games/hole-io-minecraft-3/01m6zv5fshbdgp01mh8s762fk2",
-  "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
   "astrocade.com/games/1-pickaxe-swing-for-eggs/01m6hrnhmxvrb8jkgk799b1zjb",
-  "astrocade.com/games/the-gate-opens/01m7shpbmg5sf7gbshdkgwqx0s",
-  "astrocade.com/games/abandoned-waterpark-restoration-simulator/01m8cy3hsh091bt9psb2qnxy8y",
-  "astrocade.com/games/army-evolution-kingdom-conquest/01m7te6md05ee9m3yr65q5z50q",
-  "astrocade.com/games/aero-car-transport/01m37ba3tzwvcbxghdrcfaetzr",
-  "astrocade.com/games/steal-an-egg/01m72p3bhg5nhhs8fkxvexs8gj",
-  "astrocade.com/games/fly-steal-a-dragon-egg/01m7rbcbv7df6ddjbdeyy6pb6d",
-  "astrocade.com/games/pizza-empire-tycoon/01m6q18pj5kk1s6j0j7k8kpd0c",
+  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+  "astrocade.com/games/christmas-feast-kitchen/01m8cyc83k8a8n2drd0s5vn0wj",
+  "astrocade.com/games/pani-puri-cooking-creator/01m68y5n6azb6jj0zaz76ayyvp",
+  "astrocade.com/games/frost-lumber-camp/01m6qdndvyszwaxmcg2edqzk7a",
+  "astrocade.com/games/natural-disaster-survival/01m52qcbx1jzmpcspgvrtjp9e9",
+  "astrocade.com/games/hole-io-halloween/01m5y4xnfg4rgwgtyv3wmqcfdm",
+  "astrocade.com/games/kickverse-the-world-cup/01kth5p8pkh3jdjztjh97re2k0",
+  "astrocade.com/games/air-cargo-bullet-train-engine-drop/01m822hq6xbtte32g4m6j6q59g",
+  "astrocade.com/games/oil-cargo-master-heavy-transport-3d/01m77zvjf1jvmxmgy09he819fa",
+  "astrocade.com/games/stunt-bike-racer/01m6s21v7weneb396zxkqpe6yk",
   "astrocade.com/games/pizza-rush-tycoon/01m7dgrqzgwvryyn2bd6g810fz",
-  "astrocade.com/games/beach-lifeguard-x/01m7ge6kvckvgyfhkrfhkqqgtj",
-  "astrocade.com/games/transformers-rise-of-the-titans/01m7g4vk28kd873j3vmcsydvay",
-  "astrocade.com/games/bullet-train-vs-car-race-3d/01m6p1cyvk2s88t8da8r53sce7"
+  "astrocade.com/games/pizza-ready/01m7pz6w3rfqvz1dfqjw8kh7g4",
+  "astrocade.com/games/muscle-mania/01m6jvkth0t1p3113011gnp0fs",
+  "astrocade.com/games/baddie-summer-lifeguard/01m8ehq0j2zbwdnb2k2c15qfy2",
+  "astrocade.com/games/whale-rescue/01m5kxj718q4hjadqa4wjx2ges"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -120,6 +120,8 @@
   "astrocade.com/games/steal-a-baby/01m6ztffg9ej5qn9xzf2thp9f5": "2026-11-27",
   "astrocade.com/games/meat-converter-pizza/01m86kx2mpqv2nf8jbhc5mcv6w": "2026-11-28",
   "astrocade.com/games/minecraft-time-portal-adventure/01m6xqrd0z1m92nt77yfh1acsw": "2026-11-28",
-  "astrocade.com/games/transformers-rise-of-the-titans/01m7g4vk28kd873j3vmcsydvay": "2026-11-28"
+  "astrocade.com/games/transformers-rise-of-the-titans/01m7g4vk28kd873j3vmcsydvay": "2026-11-28",
+  "astrocade.com/games/kickverse-the-world-cup/01kth5p8pkh3jdjztjh97re2k0": "2026-11-29",
+  "astrocade.com/games/whale-rescue/01m5kxj718q4hjadqa4wjx2ges": "2026-11-29"
  }
 }

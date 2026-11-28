@@ -2273,5 +2273,30 @@
    "ai_hint": "NIGHTSHIFT: rainy night highway racer for the browser, built entirely by Claude Fable 5.2 (no human code)",
    "checked": "2026-11-27"
   }
+ },
+ "cold-smoke": {
+  "play_url": "https://huisky.xyz/cold-smoke/play",
+  "source_repo": "https://github.com/huiskylabs/cold-smoke",
+  "author_url": "https://github.com/huiskylabs",
+  "has_prompt": false,
+  "listed": "2026-11-25",
+  "origin": {
+   "x": {},
+   "repo": {
+    "url": "https://github.com/huiskylabs/cold-smoke",
+    "created": "2026-11-12",
+    "stars": 70,
+    "homepage": "https://huisky.xyz/cold-smoke/play",
+    "desc": "雪迹： 一个人，一座山，一路向下",
+    "owner": "huiskylabs"
+   },
+   "hn": {},
+   "url": "https://huisky.xyz/cold-smoke/play",
+   "how": "源码仓库的主页",
+   "mirror": false,
+   "published": "2026-11-12",
+   "ai_hint": "",
+   "checked": "2026-11-29"
+  }
  }
 }
