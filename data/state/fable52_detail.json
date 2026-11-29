@@ -1115,7 +1115,7 @@
    "x": {
     "url": "https://x.com/ethanplusai/status/2120602190201127250",
     "handle": "ethanplusai",
-    "views": 968,
+    "views": 988,
     "likes": 6,
     "date": "2026-11-11",
     "text": "I asked Claude Fable 5.2 to build me a zombies game and it spit this out. \n\nRuns from a single HTML file in the browser. Works on desktop and mobile.",
@@ -1135,7 +1135,7 @@
    "mirror": false,
    "published": "2026-11-11",
    "ai_hint": "I asked Claude Fable 5.2 to build me a zombies game and it spit this out",
-   "checked": "2026-11-27"
+   "checked": "2026-11-30"
   }
  },
  "solar-system-3d": {
@@ -1817,9 +1817,9 @@
    "repo": {
     "url": "https://github.com/zhgarylu/everyday-game",
     "created": "2026-11-15",
-    "stars": 1,
+    "stars": 4,
     "homepage": "https://zhgarylu.github.io/everyday-game/",
-    "desc": "回声游戏厅：每天一个小游戏。11 个网页小游戏全部由 Claude Fable 5.2 制作，打开就能玩",
+    "desc": "回声游戏厅：每天一个小游戏。所有网页小游戏全部由 Claude Fable 5.2 制作，打开就能玩",
     "owner": "zhgarylu"
    },
    "hn": {},
@@ -1827,8 +1827,8 @@
    "how": "源码仓库的主页",
    "mirror": false,
    "published": "2026-11-15",
-   "ai_hint": "11 个网页小游戏全部由 Claude Fable 5.2 制作，打开就能玩",
-   "checked": "2026-11-20"
+   "ai_hint": "所有网页小游戏全部由 Claude Fable 5.2 制作，打开就能玩",
+   "checked": "2026-11-30"
   }
  },
  "maple-run": {
