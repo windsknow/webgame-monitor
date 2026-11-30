@@ -1,0 +1,196 @@
+{
+ "date": "2026-12-01",
+ "channel": "fable52",
+ "count": 5,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "fable52",
+   "title": "Saltline",
+   "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "key": "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "source_url": "https://fable52.games/play/saltline-fable-5-2-fps",
+   "metrics": {
+    "fable52_plays": 7548,
+    "fable52_featured": true,
+    "x_views": 4302522,
+    "github_stars": 276,
+    "hn_points": 71,
+    "hn_comments": 90,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-20",
+   "ai_hint": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback",
+   "desc": "The original one-prompt FPS: cut three uplink relays in a rainy container port while drones and robot dogs hunt you.",
+   "image": "https://fable52.games/thumbs/saltline-fable-5-2-fps.jpg",
+   "author": "Felix Rieseberg",
+   "author_url": "https://x.com/felixrieseberg/status/2119925633564463609",
+   "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+   "topics": [
+    "3D FPS",
+    "Three.js",
+    "WebGL",
+    "Web Audio API",
+    "Procedural",
+    "Single File"
+   ],
+   "mirror_url": "https://realcodebear.github.io/saltline-fable-5.2/",
+   "origin": {
+    "how": "作者帖子里的链接",
+    "x": "https://x.com/felixrieseberg/status/2119925633564463609",
+    "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+    "hn": "https://news.ycombinator.com/item?id=50444850",
+    "x_text": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback.\n\nEverything in this game is from scratch: models, sounds, textures. ~$550 at API pricing, ~2.7M output and 445M input tokens, heavily cached. Took 8 hours!\n\nPlay it here: https://claude.ai/artifact/BGY1SztrAYcJQHSsnHH",
+    "x_kind": "author"
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Pocket Soccer 3D",
+   "url": "https://shaunprice.github.io/soccer-3d/",
+   "key": "shaunprice.github.io/soccer-3d",
+   "source_url": "https://fable52.games/play/pocket-soccer-3d",
+   "metrics": {
+    "fable52_plays": 2098,
+    "fable52_featured": false,
+    "github_stars": 3,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-10",
+   "ai_hint": "Soccer-3D - Claude Fable 5.2 test",
+   "desc": "Seven-a-side 3D football with a referee, offside, cards, penalties, formations and eight rival teams to beat one by one.",
+   "image": "https://fable52.games/thumbs/pocket-soccer-3d.jpg",
+   "author": "ShaunPrice",
+   "author_url": "https://github.com/ShaunPrice",
+   "repo": "https://github.com/ShaunPrice/soccer-3d",
+   "topics": [
+    "Sports",
+    "Simulation",
+    "Three.js",
+    "Mobile",
+    "Single File"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/ShaunPrice/soccer-3d",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Red Clay Chase",
+   "url": "https://noclipepe.com/chase/",
+   "key": "noclipepe.com",
+   "source_url": "https://fable52.games/play/red-clay-chase",
+   "metrics": {
+    "fable52_plays": 29,
+    "fable52_featured": false,
+    "github_stars": 1,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-25",
+   "ai_hint": "GTA-style police chase in the browser, built entirely by Claude Fable 5.2",
+   "desc": "Hold 60 mph through the red clay banks, bait four cruisers into the guardrail, and last sixty seconds at five stars until they give up.",
+   "image": "https://fable52.games/thumbs/red-clay-chase.jpg",
+   "author": "noclipepe",
+   "author_url": "https://x.com/noclipepe",
+   "repo": "https://github.com/noclipepe/red-clay-chase",
+   "topics": [
+    "Driving",
+    "Action",
+    "3D",
+    "Three.js",
+    "WebGL"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/noclipepe/red-clay-chase",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": true
+  },
+  {
+   "channel": "fable52",
+   "title": "Tidebell 潮钟",
+   "url": "https://fable52.games/play/tidebell",
+   "key": "fable52.games/play/tidebell",
+   "source_url": "https://fable52.games/play/tidebell",
+   "metrics": {
+    "fable52_plays": 608,
+    "fable52_featured": false,
+    "github_stars": 2,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-11",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Fable 5.2 制作",
+   "desc": "Pilot a tiny submersible from sunlit reefs to the abyss and wake seven sleeping tide bells.",
+   "image": "https://fable52.games/thumbs/tidebell.jpg",
+   "author": "hahaliu1029",
+   "author_url": "https://github.com/hahaliu1029",
+   "repo": "https://github.com/hahaliu1029/fable5.2demo",
+   "topics": [
+    "Exploration",
+    "Three.js",
+    "WebGL",
+    "Underwater",
+    "Procedural"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/hahaliu1029/fable5.2demo",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "运输船 3D",
+   "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/cf-transport-ship/transport-ship.html",
+   "key": "lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/cf-transport-ship",
+   "source_url": "https://fable52.games/play/transport-ship-3d",
+   "metrics": {
+    "fable52_plays": 326,
+    "fable52_featured": false,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-09",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Opus 5.5 制作",
+   "desc": "A fan-made 3D remake of CrossFire's Transport Ship map: team deathmatch against bots, Black List infiltrators versus Global Risk.",
+   "image": "https://fable52.games/thumbs/transport-ship-3d.jpg",
+   "author": "riba2534",
+   "author_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/cf-transport-ship/transport-ship.html",
+   "repo": "",
+   "topics": [
+    "3D FPS",
+    "Three.js",
+    "Fan-made",
+    "Single File"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  }
+ ]
+}

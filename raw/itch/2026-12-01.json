@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-01",
+ "channel": "itch",
+ "count": 36,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "itch",
+   "title": "Dating Killmulator 2",
+   "url": "https://coolom-games.itch.io/dating-killmulator-2",
+   "key": "coolom-games.itch.io/dating-killmulator-2",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 1,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-02-15",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A comedic dating sim about surviving the complexities of modern love (and serial killers)."
+  },
+  {
+   "channel": "itch",
+   "title": "Kirby ~ Soft & Wet",
+   "url": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
+   "key": "strimps-kitchen.itch.io/kirby-soft-and-wet",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 2,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2025-08-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A fishing experience"
+  },
+  {
+   "channel": "itch",
+   "title": "Game About Botting in an MMORPG",
+   "url": "https://yaxworks.itch.io/game-about-botting-in-an-mmorpg",
+   "key": "yaxworks.itch.io/game-about-botting-in-an-mmorpg",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 3,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-05-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Idle Incremental Single Player Game."
+  },
+  {
+   "channel": "itch",
+   "title": "Orbrix",
+   "url": "https://gummygrenadegames.itch.io/orbrix-demo",
+   "key": "gummygrenadegames.itch.io/orbrix-demo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 4,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-02-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Break bricks and buy lots of upgrades!"
+  },
+  {
+   "channel": "itch",
+   "title": "DEMONETTES",
+   "url": "https://onelevelstudio.itch.io/demonettes",
+   "key": "onelevelstudio.itch.io/demonettes",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 5,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-06-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "7 cute demon girls at the forgotten bar"
+  },
+  {
+   "channel": "itch",
+   "title": "Global Football Manager 2026-2027",
+   "url": "https://gfm-2026.itch.io/global-football-manager2026-2027",
+   "key": "gfm-2026.itch.io/global-football-manager2026-2027",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 6,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-03-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Build your football dynasty with deep tactics, transfers, live 2D and 3D matches, and worldwide competitions."
+  },
+  {
+   "channel": "itch",
+   "title": "Life and Lemon",
+   "url": "https://finn-truong.itch.io/life-and-lemon",
+   "key": "finn-truong.itch.io/life-and-lemon",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 7,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2025-06-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A cozy fruit farming deckbuilder"
+  },
+  {
+   "channel": "itch",
+   "title": "Uma Survivors",
+   "url": "https://justwastingtime.itch.io/uma-survivors",
+   "key": "justwastingtime.itch.io/uma-survivors",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 8,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A vampire survivors-like (or holocure-like) where umamusume train and fight through a horde. Solo or 4-player co-op."
+  },
+  {
+   "channel": "itch",
+   "title": "NACRE",
+   "url": "https://ainthropos.itch.io/nacre",
+   "key": "ainthropos.itch.io/nacre",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 9,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Wake in a world grown like a pearl around an old hurt. Walk, listen, breathe: what you listen to turns to light."
+  },
+  {
+   "channel": "itch",
+   "title": "Warriors of the End",
+   "url": "https://doublexp-game-studio.itch.io/warriors-of-the-end",
+   "key": "doublexp-game-studio.itch.io/warriors-of-the-end",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 10,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-06-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Mold Rush",
+   "url": "https://okhhen.itch.io/mold-rush",
+   "key": "okhhen.itch.io/mold-rush",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 11,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-30"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Grow a mold colony in a forgotten fridge. Every spore, fly and maggot you buy crawls on screen."
+  },
+  {
+   "channel": "itch",
+   "title": "TicketRot: A Carnival Incremental",
+   "url": "https://beagleguy.itch.io/ticketrot-a-carnival-incremental",
+   "key": "beagleguy.itch.io/ticketrot-a-carnival-incremental",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 12,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-10-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A carnival incremental where you’re the only one there."
+  },
+  {
+   "channel": "itch",
+   "title": "Living Library",
+   "url": "https://kormovoy.itch.io/zhivaya-biblioteka",
+   "key": "kormovoy.itch.io/zhivaya-biblioteka",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 13,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-30"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Bring classic books to life, one stroke at a time, as your quill learns to write on its own."
+  },
+  {
+   "channel": "itch",
+   "title": "お試しタップ育成（@はるたAI絵）",
+   "url": "https://haruta-setuki.itch.io/ai",
+   "key": "haruta-setuki.itch.io/ai",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 14,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Asteroid Incremental",
+   "url": "https://chronologica1.itch.io/asteroid-incremental",
+   "key": "chronologica1.itch.io/asteroid-incremental",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 15,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-02-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An idle/incremental game, where you mine asteroids to afford better upgrades with a focus on resets and multiple loops."
+  },
+  {
+   "channel": "itch",
+   "title": "CapiOficios",
+   "url": "https://matiassanchez48.itch.io/capioficios",
+   "key": "matiassanchez48.itch.io/capioficios",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 16,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-10-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Un trabajo en grupo para InnoLab"
+  },
+  {
+   "channel": "itch",
+   "title": "The Seventh Night Funeral",
+   "url": "https://frontier115studio.itch.io/the-seventh-night-funeral",
+   "key": "frontier115studio.itch.io/the-seventh-night-funeral",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 17,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A Thai funeral. Seven nights of mourning. Something that refuses to leave."
+  },
+  {
+   "channel": "itch",
+   "title": "Kardashev: Socialism or Barbarism",
+   "url": "https://ozymandiasgames.itch.io/kardashev-socialism-or-barbarism",
+   "key": "ozymandiasgames.itch.io/kardashev-socialism-or-barbarism",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 18,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Guide humanity from Earth to Sagittarius A*. Every Watt harvested carries a political cost."
+  },
+  {
+   "channel": "itch",
+   "title": "Of The World",
+   "url": "https://tuyoki.itch.io/of-the-world",
+   "key": "tuyoki.itch.io/of-the-world",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 19,
+    "itch_days_on_chart": 6,
+    "itch_first_on_chart": "2026-11-23"
+   },
+   "published": "2026-08-27",
+   "passes": true,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Zoom Out",
+   "url": "https://creepypastor.itch.io/zoom-out",
+   "key": "creepypastor.itch.io/zoom-out",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 20,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Overnight Millionaire",
+   "url": "https://brolesatelier.itch.io/overnight-millionaire",
+   "key": "brolesatelier.itch.io/overnight-millionaire",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 21,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Rob the rich. Invest like them."
+  },
+  {
+   "channel": "itch",
+   "title": "Full of Christmas Magic",
+   "url": "https://mrschudtronic.itch.io/full-of-christmas-magic",
+   "key": "mrschudtronic.itch.io/full-of-christmas-magic",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 22,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-30"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Christmas Weight Gain VN"
+  },
+  {
+   "channel": "itch",
+   "title": "Becluttered",
+   "url": "https://merouses.itch.io/becluttered",
+   "key": "merouses.itch.io/becluttered",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 23,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-30"
+   },
+   "published": "2026-11-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A group of friends got transformed and its up to you to figure out who turned into what."
+  },
+  {
+   "channel": "itch",
+   "title": "The Wormchelor: A Dating Show for Worms",
+   "url": "https://meiri.itch.io/the-wormchelor",
+   "key": "meiri.itch.io/the-wormchelor",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 24,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Romance 5 wormchelors in this worm dating show simulator!"
+  },
+  {
+   "channel": "itch",
+   "title": "Dig Factory Tycoon",
+   "url": "https://kinomeno.itch.io/dig-factory-tycoon",
+   "key": "kinomeno.itch.io/dig-factory-tycoon",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 25,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Dig down, run conveyors up, turn dirt into houses. A cozy vertical factory game in your browser."
+  },
+  {
+   "channel": "itch",
+   "title": "Atomic Inc.",
+   "url": "https://microoowave.itch.io/atomic-inc",
+   "key": "microoowave.itch.io/atomic-inc",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 26,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Build matter in a 3D lab, from a single up quark to quark-gluon plasma."
+  },
+  {
+   "channel": "itch",
+   "title": "Doing The Job - Pro Wrestling Trivia",
+   "url": "https://r17adk.itch.io/doing-the-job",
+   "key": "r17adk.itch.io/doing-the-job",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 27,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-14",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Test your Pro Wrestling knowledge"
+  },
+  {
+   "channel": "itch",
+   "title": "Phượng Hoàng Giá Lâm",
+   "url": "https://kriz-play.itch.io/phuonghoanggialam",
+   "key": "kriz-play.itch.io/phuonghoanggialam",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 28,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-30"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Hopside Down",
+   "url": "https://lunowroo.itch.io/hopside-down",
+   "key": "lunowroo.itch.io/hopside-down",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 29,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A short Story about a guy that discovers he's becoming a kangaroo and has to deal with the implications"
+  },
+  {
+   "channel": "itch",
+   "title": "Tap — Pulse Workshop",
+   "url": "https://rainblueswitch.itch.io/tap-pulse-workshop",
+   "key": "rainblueswitch.itch.io/tap-pulse-workshop",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 30,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Send pulses up a chain, wire 37 modules, pack slots & scale to 24 layers. Pure offline incremental — no ads, no IAP."
+  },
+  {
+   "channel": "itch",
+   "title": "미니루뺘월드!",
+   "url": "https://lupa-lupa.itch.io/mini-luppya-world",
+   "key": "lupa-lupa.itch.io/mini-luppya-world",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 31,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-11-29"
+   },
+   "published": "2026-11-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "루뺘와 함께하는 미니게임월드"
+  },
+  {
+   "channel": "itch",
+   "title": "Giantess Circuit - Colossal Curves",
+   "url": "https://girlenlarger.itch.io/giantess-circuit-colossal-curves",
+   "key": "girlenlarger.itch.io/giantess-circuit-colossal-curves",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 32,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-30"
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "100 Million Presses",
+   "url": "https://nattoeatingman.itch.io/100-million-presses",
+   "key": "nattoeatingman.itch.io/100-million-presses",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 33,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-30"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Press one big red button 100 million times. You will not be doing all of it yourself."
+  },
+  {
+   "channel": "itch",
+   "title": "The Cursed Box",
+   "url": "https://deby-studio.itch.io/the-cursed-box",
+   "key": "deby-studio.itch.io/the-cursed-box",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 34,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2026-08-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A cursed box, a dangerous obsession, and choices that change everything."
+  },
+  {
+   "channel": "itch",
+   "title": "Sports City Manager",
+   "url": "https://inksygames.itch.io/sports-city-manager",
+   "key": "inksygames.itch.io/sports-city-manager",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 35,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-10-03",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Sports City Management Game"
+  },
+  {
+   "channel": "itch",
+   "title": "Burning Trash",
+   "url": "https://killingdon.itch.io/burning-things",
+   "key": "killingdon.itch.io/burning-things",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 36,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-11-30"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Punch the button. Burn the past. Fulfil the five-year plan."
+  }
+ ]
+}
