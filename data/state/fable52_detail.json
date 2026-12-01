@@ -2323,5 +2323,30 @@
    "ai_hint": "GTA-style police chase in the browser, built entirely by Claude Fable 5.2",
    "checked": "2026-12-01"
   }
+ },
+ "dusk-depths": {
+  "play_url": "https://last-light-arcade.2020124002.workers.dev/dusk-depths/",
+  "source_repo": "https://github.com/LeeHongji/last-light-arcade",
+  "author_url": "https://github.com/LeeHongji",
+  "has_prompt": false,
+  "listed": "2026-11-28",
+  "origin": {
+   "x": {},
+   "repo": {
+    "url": "https://github.com/LeeHongji/last-light-arcade",
+    "created": "2026-11-21",
+    "stars": 0,
+    "homepage": "https://last-light-arcade.2020124002.workers.dev",
+    "desc": "Four pixel-art games you play in the browser, each one a single HTML file drawn entirely by code. With the prompts that made them.",
+    "owner": "LeeHongji"
+   },
+   "hn": {},
+   "url": "https://last-light-arcade.2020124002.workers.dev",
+   "how": "源码仓库的主页",
+   "mirror": false,
+   "published": "2026-11-21",
+   "ai_hint": "",
+   "checked": "2026-12-02"
+  }
  }
 }

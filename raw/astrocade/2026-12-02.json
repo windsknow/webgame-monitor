@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-02",
+ "channel": "astrocade",
+ "count": 20,
+ "passed": 4,
+ "error": "",
+ "leads": [
+  {
+   "channel": "astrocade",
+   "title": "Pickaxe Legends: Swing & Mine",
+   "url": "https://www.astrocade.com/games/pickaxe-legends-swing-mine/01M86N7GJSMBP95R1REMM2XWAP",
+   "key": "astrocade.com/games/pickaxe-legends-swing-mine/01m86n7gjsmbp95r1remm2xwap",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 1,
+    "astrocade_plays": 16269,
+    "astrocade_likes": 357,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-26",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Casual 3D incremental mining simulator in a blocky pixel world! Swing orbiting pickaxes, auto-mine 22 areas, beat Boss Blocks, race 6 rivals, collect pets & rebirth to top the leaderboard.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/31e61205dcc84d1ebb1915a85cad9bc4.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Natural Disaster Survival",
+   "url": "https://www.astrocade.com/games/natural-disaster-survival/01M52QCBX1JZMPCSPGVRTJP9E9",
+   "key": "astrocade.com/games/natural-disaster-survival/01m52qcbx1jzmpcspgvrtjp9e9",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 2,
+    "astrocade_plays": 1161409,
+    "astrocade_likes": 20592,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-17",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Survive 12 natural disasters on 10 island maps! Tornadoes, tsunamis, meteors and more destroy everything. Outlast the bots, earn coins, and top the survival leaderboard.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1793541492936_01M6BPEM68NJTJ5PKF807KM7Y2.jpg",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Biryani Master",
+   "url": "https://www.astrocade.com/games/biryani-master/01M8MM0BFMXZNWSSASQ8SPY3WW",
+   "key": "astrocade.com/games/biryani-master/01m8mm0bfmxznwssasq8spy3ww",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 3,
+    "astrocade_plays": 8398,
+    "astrocade_likes": 87,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-30",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Cook six authentic biryanis from scratch! Chop, fry, layer, seal and dum-cook with hands-on interactions, then plate like a pro and earn three stars.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f6e45b9756b940caa0f7bc400bc43406.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Meat Master Pizza",
+   "url": "https://www.astrocade.com/games/meat-master-pizza/01M8GAA98SD36C11EPZ1NQPNDR",
+   "key": "astrocade.com/games/meat-master-pizza/01m8gaa98sd36c11epz1nqpndr",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 4,
+    "astrocade_plays": 894,
+    "astrocade_likes": 15,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-28",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Slice salami, bake pizzas and serve hungry customers! Hire workers, unlock money machines and grow your meat-to-pizza empire in this cozy 3D tycoon. 🍕",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ba948eac56234dafa2bdc47c66e3a5b8.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Sneaky Sam: The Great Escape",
+   "url": "https://www.astrocade.com/games/sneaky-sam-the-great-escape/01M8N5FCPF496DN90FEFT4A6NK",
+   "key": "astrocade.com/games/sneaky-sam-the-great-escape/01m8n5fcpf496dn90feft4a6nk",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 5,
+    "astrocade_plays": 19843,
+    "astrocade_likes": 283,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-01",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Pick the right tool and escape 50 increasingly tricky rooms. Wrong picks end hilariously—earn stars, unlock every room, and test your wits in English or Arabic!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_a1f9474f-0a3b-4a69-bcab-42e6dacbd8e3.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "10,000 Army Runner",
+   "url": "https://www.astrocade.com/games/10-000-army-runner/01M5NHP2RDGC6FHMEEQA9MFPMW",
+   "key": "astrocade.com/games/10-000-army-runner/01m5nhp2rdgc6fhmeeqa9mfpmw",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 6,
+    "astrocade_plays": 842595,
+    "astrocade_likes": 13887,
+    "chart_new_entry": true
+   },
+   "published": "2026-10-24",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Lead the blue army! Pick soldiers, tanks or helicopters at each gate, counter the red armies, and storm the fortress.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f21e8e9700f84ffebd6b70b533ea4996.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Empress & Goddess: Runway Show",
+   "url": "https://www.astrocade.com/games/empress-goddess-runway-show/01M8H1S8ZK61WTBQ4F1F5XNGE4",
+   "key": "astrocade.com/games/empress-goddess-runway-show/01m8h1s8zk61wtbq4f1f5xnge4",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 7,
+    "astrocade_plays": 57204,
+    "astrocade_likes": 830,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-28",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Dress up as a radiant empress or goddess — golden gowns, celestial crowns and divine realms. Impress Hera, Zeus and Athena in the Divine Contest!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/452a7254f27f4602bda14f2acfa6e47b.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Can you steal it?",
+   "url": "https://www.astrocade.com/games/can-you-steal-it/01M8K7A3V90AT3DP4BGH79WFPV",
+   "key": "astrocade.com/games/can-you-steal-it/01m8k7a3v90at3dp4bgh79wfpv",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 8,
+    "astrocade_plays": 3776,
+    "astrocade_likes": 50,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-29",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Grab rare eggs, dodge tsunamis and rob rival bases across 6 wild worlds — from Meadow to the Galaxy Vault! Progress saves, and the top thieves rule the leaderboard.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/78e03b5dea9a46eeaa2d4041c568449d.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Army Evolution Rush",
+   "url": "https://www.astrocade.com/games/army-evolution-rush/01M7X6RGGC3N3DZ96XSR3A2N3C",
+   "key": "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 9,
+    "astrocade_plays": 24178,
+    "astrocade_likes": 392,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Lead a mixed army through five rival kingdoms. Recruit swordsmen, archers, and guardians, choose risky routes, unleash commander powers, and conquer original bosses.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fe9327481174939bb10d445c29b1e9d.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pani Puri Cooking Creator",
+   "url": "https://www.astrocade.com/games/pani-puri-cooking-creator/01M68Y5N6AZB6JJ0ZAZ76AYYVP",
+   "key": "astrocade.com/games/pani-puri-cooking-creator/01m68y5n6azb6jj0zaz76ayyvp",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 10,
+    "astrocade_plays": 61037,
+    "astrocade_likes": 747,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Knead, roll, fry & fill! Cook crispy golden puris, blend spicy green pani, simmer tamarind chutney and serve a plate of Indian street-food Pani Puri.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b6d579d2d41a43a39380dab69edc4346.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pizza Empire Tycoon",
+   "url": "https://www.astrocade.com/games/pizza-empire-tycoon/01M6Q18PJ5KK1S6J0J7K8KPD0C",
+   "key": "astrocade.com/games/pizza-empire-tycoon/01m6q18pj5kk1s6j0j7k8kpd0c",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 11,
+    "astrocade_plays": 48446,
+    "astrocade_likes": 867,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-06",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "This 3D isometric simulation game lets you manage every step of a busy pizza shop, from hand-crafting dough and toppings to managing a growing fleet of automated machines and staff. You will manually handle orders to start, then strategically upgrade your restaurant with high-tech ovens and conveyor",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/df3e980a134a4af8bfac0dc635c2b1da.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Zombies vs Humans with Guns",
+   "url": "https://www.astrocade.com/games/zombies-vs-humans-with-guns/01M71YM4G1BA64TMV0M1Z64T43",
+   "key": "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 12,
+    "astrocade_plays": 501548,
+    "astrocade_likes": 10263,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-10",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "#action #adventure #creative #survival #horror",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_115974500078511979658/1794314647198_01M72QSDMYNFXQJW2T810DH2Q6.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Christmas Feast Kitchen",
+   "url": "https://www.astrocade.com/games/christmas-feast-kitchen/01M8CYC83K8A8N2DRD0S5VN0WJ",
+   "key": "astrocade.com/games/christmas-feast-kitchen/01m8cyc83k8a8n2drd0s5vn0wj",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 13,
+    "astrocade_plays": 22394,
+    "astrocade_likes": 494,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-27",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Prepare a complete traditional Christmas roast dinner step by step—chop, season, baste, mash, and plate in a cozy festive kitchen!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9ee5651c89af4c6dbe12eaac95949d34.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Steal a Demon Egg",
+   "url": "https://www.astrocade.com/games/steal-a-demon-egg/01M7F4B1MWXJMCH294YTMXHANF",
+   "key": "astrocade.com/games/steal-a-demon-egg/01m7f4b1mwxjmch294ytmxhanf",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 14,
+    "astrocade_plays": 58139,
+    "astrocade_likes": 1201,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-17",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Sneak into guarded shrines, steal spirit-beast eggs, outrun the guardian and hatch them in your dojo. Watch out for rival ninjas!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3108fdc44c424d8e9944bd6d019d391c.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "STEAK FEAST: RANCH & GRILL",
+   "url": "https://www.astrocade.com/games/steak-feast-ranch-grill/01M8DX76VG5NBKDPSEKM8X7QN0",
+   "key": "astrocade.com/games/steak-feast-ranch-grill/01m8dx76vg5nbkdpsekm8x7qn0",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 15,
+    "astrocade_plays": 1870,
+    "astrocade_likes": 23,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-27",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Run your own steak ranch! Grab juicy steaks from the giant meat pit with BBQ tongs, sizzle them on the grill, feed hungry ranch hands and build a legendary ranch & grill.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e8810fb2d3f44aec8b07e8ab4ca39fc7.jpg",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Tiny Survivor 2: Big Eater",
+   "url": "https://www.astrocade.com/games/tiny-survivor-2-big-eater/01M2RMG4TVMJC3HR652CJXPPSQ",
+   "key": "astrocade.com/games/tiny-survivor-2-big-eater/01m2rmg4tvmjc3hr652cjxppsq",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 16,
+    "astrocade_plays": 4252,
+    "astrocade_likes": 41,
+    "chart_new_entry": false
+   },
+   "published": "2026-09-17",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "**Description:** Start as a tiny fish, eat smaller prey, avoid bigger predators, and grow into the ocean's apex predator!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_72c2c367-29ac-4f24-9e57-4750acedf274.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Planet Destroyer",
+   "url": "https://www.astrocade.com/games/planet-destroyer/01KYX6DP8DZ33G9TZM3E4ZF5EB",
+   "key": "astrocade.com/games/planet-destroyer/01kyx6dp8dz33g9tzm3e4zf5eb",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 17,
+    "astrocade_plays": 1146,
+    "astrocade_likes": 22,
+    "chart_new_entry": false
+   },
+   "published": "2026-08-01",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Tap to unleash cosmic weapons and obliterate planets! Collect energy, unlock devastating arsenals, and watch epic explosions.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_cda2ec1f-ead8-4be9-a4f4-e0af19056bb7.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Big Model Fighters",
+   "url": "https://www.astrocade.com/games/big-model-fighters/01M7JZQ8HXJJKZPQ8AWXGV512N",
+   "key": "astrocade.com/games/big-model-fighters/01m7jzq8hxjjkzpq8awxgv512n",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 18,
+    "astrocade_plays": 281,
+    "astrocade_likes": 10,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-25",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Ten AI models designed their own fighters: look, voice, special moves and fighting style. Take them on in a 3D arcade world tour, city to city, and unlock every champion's ending.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8095748d4d944507a8bbeb2a20326af0.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pure sniper gun shooter 3d",
+   "url": "https://www.astrocade.com/games/pure-sniper-gun-shooter-3d/01M80RDXNW30YCXJNFSJ9Z6WJN",
+   "key": "astrocade.com/games/pure-sniper-gun-shooter-3d/01m80rdxnw30ycxjnfsj9z6wjn",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 19,
+    "astrocade_plays": 1079,
+    "astrocade_likes": 15,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Lead a desert-compound infiltration: recover the ORION file, evade patrols, and reach extraction. Sneak or fight your way through, then take on the forest and Kestrel City operations.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/db53a74019b74fc6a8298340ad68d56e.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Cupcake Master",
+   "url": "https://www.astrocade.com/games/cupcake-master/01M8JXF9360YVQB2T50N5RRKXE",
+   "key": "astrocade.com/games/cupcake-master/01m8jxf9360yvqb2t50n5rrkxe",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 20,
+    "astrocade_plays": 17401,
+    "astrocade_likes": 165,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-30",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "A cozy little baking bench. Tap or drag seven recipe ingredients into a mixing bowl and watch each measured pour settle in.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/add278f884bd4fd38cf03e303b6c20cb.png",
+   "passes": false
+  }
+ ]
+}

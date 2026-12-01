@@ -1,0 +1,195 @@
+{
+ "date": "2026-12-02",
+ "channel": "fable52",
+ "count": 5,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "fable52",
+   "title": "Saltline",
+   "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "key": "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "source_url": "https://fable52.games/play/saltline-fable-5-2-fps",
+   "metrics": {
+    "fable52_plays": 7653,
+    "fable52_featured": true,
+    "x_views": 4302522,
+    "github_stars": 276,
+    "hn_points": 71,
+    "hn_comments": 90,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-20",
+   "ai_hint": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback",
+   "desc": "The original one-prompt FPS: cut three uplink relays in a rainy container port while drones and robot dogs hunt you.",
+   "image": "https://fable52.games/thumbs/saltline-fable-5-2-fps.jpg",
+   "author": "Felix Rieseberg",
+   "author_url": "https://x.com/felixrieseberg/status/2119925633564463609",
+   "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+   "topics": [
+    "3D FPS",
+    "Three.js",
+    "WebGL",
+    "Web Audio API",
+    "Procedural",
+    "Single File"
+   ],
+   "mirror_url": "https://realcodebear.github.io/saltline-fable-5.2/",
+   "origin": {
+    "how": "作者帖子里的链接",
+    "x": "https://x.com/felixrieseberg/status/2119925633564463609",
+    "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+    "hn": "https://news.ycombinator.com/item?id=50444850",
+    "x_text": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback.\n\nEverything in this game is from scratch: models, sounds, textures. ~$550 at API pricing, ~2.7M output and 445M input tokens, heavily cached. Took 8 hours!\n\nPlay it here: https://claude.ai/artifact/BGY1SztrAYcJQHSsnHH",
+    "x_kind": "author"
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "晶塔守卫",
+   "url": "https://zhgarylu.github.io/everyday-game/",
+   "key": "zhgarylu.github.io/everyday-game",
+   "source_url": "https://fable52.games/play/crystal-tower-defense",
+   "metrics": {
+    "fable52_plays": 115,
+    "fable52_featured": false,
+    "github_stars": 3,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-15",
+   "ai_hint": "11 个网页小游戏全部由 Claude Fable 5.2 制作，打开就能玩",
+   "desc": "Tower defence on four maps: nine towers along the road, six big abilities, twenty waves a map, unlocked one at a time.",
+   "image": "https://fable52.games/thumbs/crystal-tower-defense.jpg",
+   "author": "zhgarylu",
+   "author_url": "https://github.com/zhgarylu",
+   "repo": "https://github.com/zhgarylu/everyday-game",
+   "topics": [
+    "Tower Defense",
+    "Strategy",
+    "Three.js",
+    "WebGL",
+    "中文"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/zhgarylu/everyday-game",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Dusk Depths",
+   "url": "https://last-light-arcade.2020124002.workers.dev",
+   "key": "last-light-arcade.2020124002.workers.dev",
+   "source_url": "https://fable52.games/play/dusk-depths",
+   "metrics": {
+    "fable52_plays": 25,
+    "fable52_featured": false,
+    "github_stars": 0,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-21",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Fable 5.2 制作",
+   "desc": "Command a submarine against a zig-zagging carrier group: hide under the layer, wait for a solution and ride the torpedo in.",
+   "image": "https://fable52.games/thumbs/dusk-depths.jpg",
+   "author": "LeeHongji",
+   "author_url": "https://github.com/LeeHongji",
+   "repo": "https://github.com/LeeHongji/last-light-arcade",
+   "topics": [
+    "Submarine",
+    "Naval",
+    "Stealth",
+    "Pixel Art",
+    "Single File"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/LeeHongji/last-light-arcade",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": true
+  },
+  {
+   "channel": "fable52",
+   "title": "Dustfall",
+   "url": "https://dustfalls.netlify.app/",
+   "key": "dustfalls.netlify.app",
+   "source_url": "https://fable52.games/play/dustfall",
+   "metrics": {
+    "fable52_plays": 867,
+    "fable52_featured": false,
+    "github_stars": 3,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-10",
+   "ai_hint": "Created to test the Claude Fable 5.2 model",
+   "desc": "An original open-world western: ride, hunt, fish, play cards and settle an old score in the Sorrel Basin.",
+   "image": "https://fable52.games/thumbs/dustfall.jpg",
+   "author": "webKing021",
+   "author_url": "https://github.com/webKing021",
+   "repo": "https://github.com/webKing021/dustfall",
+   "topics": [
+    "Open World",
+    "Western",
+    "Three.js",
+    "WebGL"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/webKing021/dustfall",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "飞车 3D",
+   "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d/index.html",
+   "key": "lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d",
+   "source_url": "https://fable52.games/play/feiche-3d",
+   "metrics": {
+    "fable52_plays": 349,
+    "fable52_featured": false,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-09",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Opus 5.5 制作",
+   "desc": "A fan-made 3D kart racer in the style of QQ Speed: drift charging, mini-boosts, double boosts, nitro and item races on four tracks.",
+   "image": "https://fable52.games/thumbs/feiche-3d.jpg",
+   "author": "riba2534",
+   "author_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d/index.html",
+   "repo": "",
+   "topics": [
+    "Racing",
+    "Three.js",
+    "Fan-made",
+    "Single File"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  }
+ ]
+}

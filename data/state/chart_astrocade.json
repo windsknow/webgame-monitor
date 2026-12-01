@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "keys": [
-  "astrocade.com/games/master-meat/01m8e1f9egxrrwrv3rww20rx70",
-  "astrocade.com/games/donut-baking-creator/01m66ax924yzv7xhqsymmmzpx2",
-  "astrocade.com/games/pizza-rush-tycoon/01m7dgrqzgwvryyn2bd6g810fz",
-  "astrocade.com/games/pickaxe-swing-smasher/01m7jtgp8ycgvk3q2vkhg8msc0",
-  "astrocade.com/games/dont-touch-the-lava-sleepover/01m8m3cwbn33p3fejmm70hpy15",
-  "astrocade.com/games/christmas-feast-kitchen/01m8cyc83k8a8n2drd0s5vn0wj",
+  "astrocade.com/games/pickaxe-legends-swing-mine/01m86n7gjsmbp95r1remm2xwap",
   "astrocade.com/games/natural-disaster-survival/01m52qcbx1jzmpcspgvrtjp9e9",
-  "astrocade.com/games/frozen-fish-wall/01m7zk1qnvbnszxzezwdv0vj4v",
-  "astrocade.com/games/floor-is-lava/01m7t7jp8g12jfvpqwhz8r8p7z",
-  "astrocade.com/games/pizza-empire-tycoon/01m6q18pj5kk1s6j0j7k8kpd0c",
-  "astrocade.com/games/snowball-rush-frozen-showdown/01m7k32tegzs3b8axeep7z0abv",
-  "astrocade.com/games/space-x-rocket-lift/01m80s5n4et4psjqwnhqc6w110",
-  "astrocade.com/games/beach-superhero/01m84n74vgwe1ssdcn43zptr1k",
+  "astrocade.com/games/biryani-master/01m8mm0bfmxznwssasq8spy3ww",
+  "astrocade.com/games/meat-master-pizza/01m8gaa98sd36c11epz1nqpndr",
+  "astrocade.com/games/sneaky-sam-the-great-escape/01m8n5fcpf496dn90feft4a6nk",
+  "astrocade.com/games/10-000-army-runner/01m5nhp2rdgc6fhmeeqa9mfpmw",
+  "astrocade.com/games/empress-goddess-runway-show/01m8h1s8zk61wtbq4f1f5xnge4",
+  "astrocade.com/games/can-you-steal-it/01m8k7a3v90at3dp4bgh79wfpv",
   "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
-  "astrocade.com/games/hole-io-halloween/01m5y4xnfg4rgwgtyv3wmqcfdm",
-  "astrocade.com/games/whispers-in-the-chat/01kmpa1ywjpdagw1b9jerz7y3g",
-  "astrocade.com/games/goku-saitama-legendary-battle/01m7c0gkhxd1gm21g2fbmv4g61",
-  "astrocade.com/games/doll-face-clean-up/01ky9gjgxr2rw3mnndb3hbbnpe",
-  "astrocade.com/games/pizza-ready/01m7pz6w3rfqvz1dfqjw8kh7g4",
-  "astrocade.com/games/vicity-dhaka/01m4p98dcmehmtckccyavmg3fe"
+  "astrocade.com/games/pani-puri-cooking-creator/01m68y5n6azb6jj0zaz76ayyvp",
+  "astrocade.com/games/pizza-empire-tycoon/01m6q18pj5kk1s6j0j7k8kpd0c",
+  "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
+  "astrocade.com/games/christmas-feast-kitchen/01m8cyc83k8a8n2drd0s5vn0wj",
+  "astrocade.com/games/steal-a-demon-egg/01m7f4b1mwxjmch294ytmxhanf",
+  "astrocade.com/games/steak-feast-ranch-grill/01m8dx76vg5nbkdpsekm8x7qn0",
+  "astrocade.com/games/tiny-survivor-2-big-eater/01m2rmg4tvmjc3hr652cjxppsq",
+  "astrocade.com/games/planet-destroyer/01kyx6dp8dz33g9tzm3e4zf5eb",
+  "astrocade.com/games/big-model-fighters/01m7jzq8hxjjkzpq8awxgv512n",
+  "astrocade.com/games/pure-sniper-gun-shooter-3d/01m80rdxnw30ycxjnfsj9z6wjn",
+  "astrocade.com/games/cupcake-master/01m8jxf9360yvqb2t50n5rrkxe"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -131,6 +131,10 @@
   "astrocade.com/games/dont-touch-the-lava-sleepover/01m8m3cwbn33p3fejmm70hpy15": "2026-12-01",
   "astrocade.com/games/snowball-rush-frozen-showdown/01m7k32tegzs3b8axeep7z0abv": "2026-12-01",
   "astrocade.com/games/space-x-rocket-lift/01m80s5n4et4psjqwnhqc6w110": "2026-12-01",
-  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c": "2026-12-01"
+  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c": "2026-12-01",
+  "astrocade.com/games/10-000-army-runner/01m5nhp2rdgc6fhmeeqa9mfpmw": "2026-12-02",
+  "astrocade.com/games/empress-goddess-runway-show/01m8h1s8zk61wtbq4f1f5xnge4": "2026-12-02",
+  "astrocade.com/games/christmas-feast-kitchen/01m8cyc83k8a8n2drd0s5vn0wj": "2026-12-02",
+  "astrocade.com/games/steal-a-demon-egg/01m7f4b1mwxjmch294ytmxhanf": "2026-12-02"
  }
 }
