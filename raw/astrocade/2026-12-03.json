@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-03",
+ "channel": "astrocade",
+ "count": 20,
+ "passed": 4,
+ "error": "",
+ "leads": [
+  {
+   "channel": "astrocade",
+   "title": "Minecraft Build",
+   "url": "https://www.astrocade.com/games/minecraft-build/01M8S2YXM4D9WR50YQXM8W2MAA",
+   "key": "astrocade.com/games/minecraft-build/01m8s2yxm4d9wr50yqxm8w2maa",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 1,
+    "astrocade_plays": 27198,
+    "astrocade_likes": 379,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-01",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Build a blocky world, then hatch Charged, Frost, Magma, Brood and Lucky creepers from eggs, and light it all up with flint and steel! 💥🔥",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/3bad909ce7f940c3911d4ecfdb467ca8.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Sword Swing Chopper",
+   "url": "https://www.astrocade.com/games/sword-swing-chopper/01M7H26HBE86DFEXG7H2FZ9KE2",
+   "key": "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 2,
+    "astrocade_plays": 320617,
+    "astrocade_likes": 6799,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-16",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Swing a ring of swords, chop bamboo and crystal groves, hatch pets, rebirth and conquer 3 worlds!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7ebcc657d9854386a5ee1bdc2c4c6429.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Salami to Slice",
+   "url": "https://www.astrocade.com/games/salami-to-slice/01M8E1K7K6MW74H3Q06ADQ1MRY",
+   "key": "astrocade.com/games/salami-to-slice/01m8e1k7k6mw74h3q06adq1mry",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 3,
+    "astrocade_plays": 16144,
+    "astrocade_likes": 321,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-29",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Slice salami, bake pizzas and serve hungry customers! Hire workers, unlock money machines and grow your meat-to-pizza empire in this cozy 3D tycoon. 🍕",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/829010588f7b4470a8a26e20ce5166d6.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Tiny Survivor 2: Big Eater",
+   "url": "https://www.astrocade.com/games/tiny-survivor-2-big-eater/01M2RMG4TVMJC3HR652CJXPPSQ",
+   "key": "astrocade.com/games/tiny-survivor-2-big-eater/01m2rmg4tvmjc3hr652cjxppsq",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 4,
+    "astrocade_plays": 5439,
+    "astrocade_likes": 50,
+    "chart_new_entry": false
+   },
+   "published": "2026-09-17",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "**Description:** Start as a tiny fish, eat smaller prey, avoid bigger predators, and grow into the ocean's apex predator!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_72c2c367-29ac-4f24-9e57-4750acedf274.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Sneaky Sam: The Great Escape",
+   "url": "https://www.astrocade.com/games/sneaky-sam-the-great-escape/01M8N5FCPF496DN90FEFT4A6NK",
+   "key": "astrocade.com/games/sneaky-sam-the-great-escape/01m8n5fcpf496dn90feft4a6nk",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 5,
+    "astrocade_plays": 68570,
+    "astrocade_likes": 1174,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-01",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Pick the right tool and escape 50 increasingly tricky rooms. Wrong picks end hilariously—earn stars, unlock every room, and test your wits in English or Arabic!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_a1f9474f-0a3b-4a69-bcab-42e6dacbd8e3.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Zombies vs Humans with Guns",
+   "url": "https://www.astrocade.com/games/zombies-vs-humans-with-guns/01M71YM4G1BA64TMV0M1Z64T43",
+   "key": "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 6,
+    "astrocade_plays": 523922,
+    "astrocade_likes": 10707,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-10",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "#action #adventure #creative #survival #horror",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_115974500078511979658/1794314647198_01M72QSDMYNFXQJW2T810DH2Q6.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "What If...? Doomsday Survival",
+   "url": "https://www.astrocade.com/games/what-if-doomsday-survival/01M5EY4FJRDPMXE2ZVBQMTAE0S",
+   "key": "astrocade.com/games/what-if-doomsday-survival/01m5ey4fjrdpmxe2zvbqmtae0s",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 7,
+    "astrocade_plays": 47001,
+    "astrocade_likes": 861,
+    "chart_new_entry": true
+   },
+   "published": "2026-10-24",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "What if the Moon fell? The Sun vanished? A black hole passed by? Survive 17 world-ending disasters on 10 maps: climb, hide, take cover and fill your disaster Index!",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1793550631237_01M6BZ5GA5XHAW2HR3KGV7PKGW.jpg",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pani Puri Cooking Creator",
+   "url": "https://www.astrocade.com/games/pani-puri-cooking-creator/01M68Y5N6AZB6JJ0ZAZ76AYYVP",
+   "key": "astrocade.com/games/pani-puri-cooking-creator/01m68y5n6azb6jj0zaz76ayyvp",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 8,
+    "astrocade_plays": 65363,
+    "astrocade_likes": 816,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Knead, roll, fry & fill! Cook crispy golden puris, blend spicy green pani, simmer tamarind chutney and serve a plate of Indian street-food Pani Puri.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/b6d579d2d41a43a39380dab69edc4346.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Home Restoration 3D: Wash & Flip",
+   "url": "https://www.astrocade.com/games/home-restoration-3d-wash-flip/01M8NAD8N50FTASQN5NQ5FS7DH",
+   "key": "astrocade.com/games/home-restoration-3d-wash-flip/01m8nad8n50ftasqn5nq5fs7dh",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 9,
+    "astrocade_plays": 14718,
+    "astrocade_likes": 200,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-02",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Blast away years of grime, fix, paint and mow wrecked houses back to their dream-home glory, then sell them for big cash and drive on to the next fixer-upper!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/42b9c72c18b84c57b7827c84c2bf5c6b.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Cupcake Master",
+   "url": "https://www.astrocade.com/games/cupcake-master/01M8JXF9360YVQB2T50N5RRKXE",
+   "key": "astrocade.com/games/cupcake-master/01m8jxf9360yvqb2t50n5rrkxe",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 10,
+    "astrocade_plays": 28886,
+    "astrocade_likes": 307,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-30",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "A cozy little baking bench. Tap or drag seven recipe ingredients into a mixing bowl and watch each measured pour settle in.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/add278f884bd4fd38cf03e303b6c20cb.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Black Spider: Crime City",
+   "url": "https://www.astrocade.com/games/black-spider-crime-city/01M70N2ECZAG4BHKRDMXMGN4GJ",
+   "key": "astrocade.com/games/black-spider-crime-city/01m70n2eczag4bhkrdmxmgn4gj",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 11,
+    "astrocade_plays": 699,
+    "astrocade_likes": 11,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-11",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Explore a huge city, swing between tall buildings, climb skyscrapers, rescue citizens, complete exciting missions, dodge traffic, and become the ultimate web-swinging hero in this amazing 3D adventure",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f601405b8d0941fbb6c5928aa2b11c19.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Slap and Steal a Car",
+   "url": "https://www.astrocade.com/games/slap-and-steal-a-car/01M75GJR4H1H0QVDMJKTB6199F",
+   "key": "astrocade.com/games/slap-and-steal-a-car/01m75gjr4h1h0qvdmjktb6199f",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 12,
+    "astrocade_plays": 4373,
+    "astrocade_likes": 48,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-12",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Slap rivals, grab their rides and race them back to your garage! Collect everything from rusty base cars to blazing hypercars and rocket cars.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0bd4d64b259e4961a7e4301f05120e78.jpg",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Army Evolution Rush",
+   "url": "https://www.astrocade.com/games/army-evolution-rush/01M7X6RGGC3N3DZ96XSR3A2N3C",
+   "key": "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 13,
+    "astrocade_plays": 28148,
+    "astrocade_likes": 476,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Lead a mixed army through five rival kingdoms. Recruit swordsmen, archers, and guardians, choose risky routes, unleash commander powers, and conquer original bosses.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fe9327481174939bb10d445c29b1e9d.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Mall Date: Memory Spree",
+   "url": "https://www.astrocade.com/games/mall-date-memory-spree/01M7NBDSGB96V0M36FHDGP2V5B",
+   "key": "astrocade.com/games/mall-date-memory-spree/01m7nbdsgb96v0m36fhdgp2v5b",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 14,
+    "astrocade_plays": 722,
+    "astrocade_likes": 8,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-23",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Pick up your girlfriend, shop her wishlist across a 4-floor mall, snap cute date memories, hunt hidden hearts, finish date missions and enjoy a movie-night detour! 💕",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f50f669787034015b9a014d2992c3d93.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pizza Ready!",
+   "url": "https://www.astrocade.com/games/pizza-ready/01M7PZ6W3RFQVZ1DFQJW8KH7G4",
+   "key": "astrocade.com/games/pizza-ready/01m7pz6w3rfqvz1dfqjw8kh7g4",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 15,
+    "astrocade_plays": 14533,
+    "astrocade_likes": 304,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-19",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Bake, stack and serve pizzas in a bustling 3D pizzeria! Hire chefs, open a drive-thru, unlock new locations and build your pizza empire. 🍕",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2afd9f023f574858a9b7fd72097273cc.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "AquaRush: Waterpark Adventure 3D",
+   "url": "https://www.astrocade.com/games/aquarush-waterpark-adventure-3d/01M7FPXDB4G9WFBBCABPTD5E4N",
+   "key": "astrocade.com/games/aquarush-waterpark-adventure-3d/01m7fpxdb4g9wfbbcabptd5e4n",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 16,
+    "astrocade_plays": 7912,
+    "astrocade_likes": 55,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-16",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Race, dodge and climb through a wild waterpark as mega-tsunami waves crash in every 60 seconds. Survive escalating rounds, collect rewards and chase the longest-survival record!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8eff74d1b46d44b594600bdc07a76a08.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Christmas Feast Kitchen",
+   "url": "https://www.astrocade.com/games/christmas-feast-kitchen/01M8CYC83K8A8N2DRD0S5VN0WJ",
+   "key": "astrocade.com/games/christmas-feast-kitchen/01m8cyc83k8a8n2drd0s5vn0wj",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 17,
+    "astrocade_plays": 24840,
+    "astrocade_likes": 548,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-27",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Prepare a complete traditional Christmas roast dinner step by step—chop, season, baste, mash, and plate in a cozy festive kitchen!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/9ee5651c89af4c6dbe12eaac95949d34.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pizza Empire Tycoon",
+   "url": "https://www.astrocade.com/games/pizza-empire-tycoon/01M6Q18PJ5KK1S6J0J7K8KPD0C",
+   "key": "astrocade.com/games/pizza-empire-tycoon/01m6q18pj5kk1s6j0j7k8kpd0c",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 18,
+    "astrocade_plays": 48951,
+    "astrocade_likes": 875,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-06",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "This 3D isometric simulation game lets you manage every step of a busy pizza shop, from hand-crafting dough and toppings to managing a growing fleet of automated machines and staff. You will manually handle orders to start, then strategically upgrade your restaurant with high-tech ovens and conveyor",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/df3e980a134a4af8bfac0dc635c2b1da.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Frost Harbor: Ice Fishing Tycoon",
+   "url": "https://www.astrocade.com/games/frost-harbor-ice-fishing-tycoon/01M6RGPE8ANFGQ002A14XH6M7W",
+   "key": "astrocade.com/games/frost-harbor-ice-fishing-tycoon/01m6rgpe8anfgq002a14xh6m7w",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 19,
+    "astrocade_plays": 257785,
+    "astrocade_likes": 5321,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-08",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Spear fish through the ice, cook and sell them, hire workers, shoo away cheeky polar bears and grow a frozen fishing village into a bustling harbor.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/d8a1e3d0-b041-707b-bcdb-e943a1d73b81/1793971929471_01M6RGYGBZHFSSBNRTV4S9TXMA.jpg",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "SPLASH BAY WATER PARK 2",
+   "url": "https://www.astrocade.com/games/splash-bay-water-park-2/01M6B953KQ57XR9VCE3YABXC2V",
+   "key": "astrocade.com/games/splash-bay-water-park-2/01m6b953kq57xr9vce3yabxc2v",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 20,
+    "astrocade_plays": 11190,
+    "astrocade_likes": 117,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-12",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Explore a huge open-world water park! Ride 9 wild slides, drive paddle boats, party with a DJ on the Splash Cruise, get soaked at Splash Fort and fly into giant lakes! 🌊🚢",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1db2761a307a4b96b3eef52104b31f94.png",
+   "passes": false
+  }
+ ]
+}

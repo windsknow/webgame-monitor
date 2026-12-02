@@ -1,12 +1,12 @@
 {
  "first_date": "2026-11-13",
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "keys": [
   "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
-  "zhgarylu.github.io/everyday-game",
-  "last-light-arcade.2020124002.workers.dev",
-  "dustfalls.netlify.app",
-  "lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d"
+  "op7418.github.io/guizang-game-skill",
+  "kevintngo.github.io/cinderwatch",
+  "huisky.xyz",
+  "zhgarylu.github.io/everyday-game"
  ],
  "seen": {
   "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp": "2026-11-13",
@@ -105,6 +105,7 @@
   "eddizege.github.io/nightshift-fable": "2026-11-24",
   "huisky.xyz": "2026-11-29",
   "noclipepe.com": "2026-12-01",
-  "last-light-arcade.2020124002.workers.dev": "2026-12-02"
+  "last-light-arcade.2020124002.workers.dev": "2026-12-02",
+  "kevintngo.github.io/cinderwatch": "2026-12-03"
  }
 }

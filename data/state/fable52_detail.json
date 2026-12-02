@@ -2285,7 +2285,7 @@
    "repo": {
     "url": "https://github.com/huiskylabs/cold-smoke",
     "created": "2026-11-12",
-    "stars": 70,
+    "stars": 88,
     "homepage": "https://huisky.xyz/cold-smoke/play",
     "desc": "雪迹： 一个人，一座山，一路向下",
     "owner": "huiskylabs"
@@ -2296,7 +2296,7 @@
    "mirror": false,
    "published": "2026-11-12",
    "ai_hint": "",
-   "checked": "2026-11-29"
+   "checked": "2026-12-03"
   }
  },
  "red-clay-chase": {
@@ -2347,6 +2347,31 @@
    "published": "2026-11-21",
    "ai_hint": "",
    "checked": "2026-12-02"
+  }
+ },
+ "cinderwatch": {
+  "play_url": "https://kevintngo.github.io/cinderwatch/",
+  "source_repo": "https://github.com/kevintngo/cinderwatch",
+  "author_url": "https://github.com/kevintngo",
+  "has_prompt": false,
+  "listed": "2026-11-25",
+  "origin": {
+   "x": {},
+   "repo": {
+    "url": "https://github.com/kevintngo/cinderwatch",
+    "created": "2026-11-24",
+    "stars": 475,
+    "homepage": "",
+    "desc": "",
+    "owner": "kevintngo"
+   },
+   "hn": {},
+   "url": "https://kevintngo.github.io/cinderwatch/",
+   "how": "合集站给的链接",
+   "mirror": false,
+   "published": "",
+   "ai_hint": "",
+   "checked": "2026-12-03"
   }
  }
 }
