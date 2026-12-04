@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-05",
+ "channel": "itch",
+ "count": 36,
+ "passed": 2,
+ "error": "",
+ "leads": [
+  {
+   "channel": "itch",
+   "title": "The Wormchelor: A Dating Show for Worms",
+   "url": "https://meiri.itch.io/the-wormchelor",
+   "key": "meiri.itch.io/the-wormchelor",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 1,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Romance 5 wormchelors in this worm dating show simulator!"
+  },
+  {
+   "channel": "itch",
+   "title": "GroveBound",
+   "url": "https://gdogames.itch.io/grovebound",
+   "key": "gdogames.itch.io/grovebound",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 2,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-01-15",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Relax, Chop, Explore and more"
+  },
+  {
+   "channel": "itch",
+   "title": "Toss Office",
+   "url": "https://ravenous-den.itch.io/toss-office",
+   "key": "ravenous-den.itch.io/toss-office",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 3,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-04"
+   },
+   "published": "2026-08-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Shred some paper. Toss the rest in a bin."
+  },
+  {
+   "channel": "itch",
+   "title": "Pax Astra",
+   "url": "https://ben-cardino.itch.io/paxastra",
+   "key": "ben-cardino.itch.io/paxastra",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 4,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-02-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A political sim RPG with strategy and 4X mechanics"
+  },
+  {
+   "channel": "itch",
+   "title": "Every Last Grain",
+   "url": "https://oliver-kuso.itch.io/every-last-grain",
+   "key": "oliver-kuso.itch.io/every-last-grain",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 5,
+    "itch_days_on_chart": 5,
+    "itch_first_on_chart": "2026-11-20"
+   },
+   "published": "2026-11-18",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "OFFICIAL DEMO Clear the desert. One spoonful at a time."
+  },
+  {
+   "channel": "itch",
+   "title": "Mushrooming",
+   "url": "https://red-sauce.itch.io/mushrooming",
+   "key": "red-sauce.itch.io/mushrooming",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 6,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-04"
+   },
+   "published": "2025-11-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "There isn't mushroom in this forest for the both of us."
+  },
+  {
+   "channel": "itch",
+   "title": "Prism Planet",
+   "url": "https://noelcody.itch.io/prism-planet",
+   "key": "noelcody.itch.io/prism-planet",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 7,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-12-02"
+   },
+   "published": "2026-11-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Bounce and become PRISMATIC (PICO-8)."
+  },
+  {
+   "channel": "itch",
+   "title": "Take care of SMC (REMASTERED)",
+   "url": "https://gpe-sb3.itch.io/take-care-of-smc-remastered",
+   "key": "gpe-sb3.itch.io/take-care-of-smc-remastered",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 8,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-03"
+   },
+   "published": "2026-08-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Take care of a little Shadow Milk, give them the best life you can, and keep them happy, healthy, and hopefully alive!"
+  },
+  {
+   "channel": "itch",
+   "title": "Dating Killmulator 2",
+   "url": "https://coolom-games.itch.io/dating-killmulator-2",
+   "key": "coolom-games.itch.io/dating-killmulator-2",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 9,
+    "itch_days_on_chart": 5,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-02-15",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A comedic dating sim about surviving the complexities of modern love (and serial killers)."
+  },
+  {
+   "channel": "itch",
+   "title": "Stabs",
+   "url": "https://nozomu57.itch.io/stabs",
+   "key": "nozomu57.itch.io/stabs",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 10,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-04"
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Rule discovery word puzzle"
+  },
+  {
+   "channel": "itch",
+   "title": "World Driving",
+   "url": "https://thordstudios.itch.io/world-driving",
+   "key": "thordstudios.itch.io/world-driving",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 11,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-03"
+   },
+   "published": "2026-10-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Drive anywhere on the real Earth. Every road, built live from open map data."
+  },
+  {
+   "channel": "itch",
+   "title": "Pabili po!",
+   "url": "https://im-auguste.itch.io/pabili-po",
+   "key": "im-auguste.itch.io/pabili-po",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 12,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-03"
+   },
+   "published": "2026-10-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A 2D point-and-click sari-sari store sim with light roguelike pressure."
+  },
+  {
+   "channel": "itch",
+   "title": "Nomad Idle 2",
+   "url": "https://thefoxknocks.itch.io/nomad-idle-2",
+   "key": "thefoxknocks.itch.io/nomad-idle-2",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 13,
+    "itch_days_on_chart": 5,
+    "itch_first_on_chart": "2026-11-19"
+   },
+   "published": "2025-11-09",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Idle game auto-battler where you create builds and have your party kill hordes of enemies."
+  },
+  {
+   "channel": "itch",
+   "title": "Petal Quest",
+   "url": "https://noelcody.itch.io/petal-quest",
+   "key": "noelcody.itch.io/petal-quest",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 14,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-03"
+   },
+   "published": "2025-01-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A game of discovery with light puzzles (PICO-8)."
+  },
+  {
+   "channel": "itch",
+   "title": "Olympians",
+   "url": "https://meant-to-bee-studios.itch.io/olympians",
+   "key": "meant-to-bee-studios.itch.io/olympians",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 15,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-07-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Chat with your fellow superheroes, the Olympians"
+  },
+  {
+   "channel": "itch",
+   "title": "Cycle of the First Dawn",
+   "url": "https://doorwatchers.itch.io/cycle-of-the-first-dawn",
+   "key": "doorwatchers.itch.io/cycle-of-the-first-dawn",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 16,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-03"
+   },
+   "published": "2026-07-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A deliberately slow cultivation incremental where every life brings real progress."
+  },
+  {
+   "channel": "itch",
+   "title": "Kirby ~ Soft & Wet",
+   "url": "https://strimps-kitchen.itch.io/kirby-soft-and-wet",
+   "key": "strimps-kitchen.itch.io/kirby-soft-and-wet",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 17,
+    "itch_days_on_chart": 5,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2025-08-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A fishing experience"
+  },
+  {
+   "channel": "itch",
+   "title": "Misifu Remeow (Zx Spectrum)",
+   "url": "https://jbinary.itch.io/misifu-remeow",
+   "key": "jbinary.itch.io/misifu-remeow",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 18,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2021-03-14",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "IMPROVED remeow. The cat's life is complicated by dogs, darting down the street and in the house, spiders and brooms."
+  },
+  {
+   "channel": "itch",
+   "title": "Game About Botting in an MMORPG",
+   "url": "https://yaxworks.itch.io/game-about-botting-in-an-mmorpg",
+   "key": "yaxworks.itch.io/game-about-botting-in-an-mmorpg",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 19,
+    "itch_days_on_chart": 5,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-05-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Idle Incremental Single Player Game."
+  },
+  {
+   "channel": "itch",
+   "title": "Just Add Lava",
+   "url": "https://itssw3p.itch.io/justaddlava",
+   "key": "itssw3p.itch.io/justaddlava",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 20,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An incremental game about using lava to melt planets down for money."
+  },
+  {
+   "channel": "itch",
+   "title": "KitOut",
+   "url": "https://brokoli.itch.io/kitout",
+   "key": "brokoli.itch.io/kitout",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 21,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-07-06",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Assemble. Mutate. Survive."
+  },
+  {
+   "channel": "itch",
+   "title": "5秒で出ろ。",
+   "url": "https://tonkatsu-no-game.itch.io/escape-in-5-seconds",
+   "key": "tonkatsu-no-game.itch.io/escape-in-5-seconds",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 22,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-04"
+   },
+   "published": "2026-12-03",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "たった5秒で脱出せよ！"
+  },
+  {
+   "channel": "itch",
+   "title": "Fellow Traveler",
+   "url": "https://robotvampire.itch.io/fellow-traveler",
+   "key": "robotvampire.itch.io/fellow-traveler",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 23,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-12-02"
+   },
+   "published": "2021-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A dark urban fantasy story."
+  },
+  {
+   "channel": "itch",
+   "title": "Ñañamanía",
+   "url": "https://nicoboy.itch.io/nanamania",
+   "key": "nicoboy.itch.io/nanamania",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 24,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-03",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "¡Sigue el ritmo de Las Ñañas!"
+  },
+  {
+   "channel": "itch",
+   "title": "Pyridler",
+   "url": "https://tunac1.itch.io/pyridler",
+   "key": "tunac1.itch.io/pyridler",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 25,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Pyridler is a relaxing pixel idle game about building the pyramids of ancient Egypt."
+  },
+  {
+   "channel": "itch",
+   "title": "Hollow Door",
+   "url": "https://edluo.itch.io/hollow-door",
+   "key": "edluo.itch.io/hollow-door",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 26,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Spot the clues, make the right choice"
+  },
+  {
+   "channel": "itch",
+   "title": "DEBT",
+   "url": "https://markinigames.itch.io/debt",
+   "key": "markinigames.itch.io/debt",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 27,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "You owe the casino $5 quintillion. The only way out is to keep spinning."
+  },
+  {
+   "channel": "itch",
+   "title": "This Shift Bytes",
+   "url": "https://rwsody.itch.io/this-shift-bytes",
+   "key": "rwsody.itch.io/this-shift-bytes",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 28,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-11-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Ship. Mine. Compile. An incremental sci-fi shooter where you wire your own guns, motherboard, and hex reactor."
+  },
+  {
+   "channel": "itch",
+   "title": "Rainy Corner",
+   "url": "https://frostpunchgames.itch.io/rainy-corner",
+   "key": "frostpunchgames.itch.io/rainy-corner",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 29,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "2:14 AM. It's raining, and you owe Sal fifteen hundred dollars."
+  },
+  {
+   "channel": "itch",
+   "title": "Alitaka",
+   "url": "https://sleepyfikou.itch.io/alitaka-standalone-demo",
+   "key": "sleepyfikou.itch.io/alitaka-standalone-demo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 30,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-08-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A Bionicle-themed solitaire game"
+  },
+  {
+   "channel": "itch",
+   "title": "DIVINA COMOEDIA: VESTIBULUM",
+   "url": "https://lapithai.itch.io/vestibulum",
+   "key": "lapithai.itch.io/vestibulum",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 31,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-11-15",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The Divine Comedy's Vestibule of Hell"
+  },
+  {
+   "channel": "itch",
+   "title": "Scaling Law",
+   "url": "https://ember-workspace.itch.io/scaling-law",
+   "key": "ember-workspace.itch.io/scaling-law",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 32,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "From a perceptron in a garage to a mind that runs the planet. A narrative incremental game about running an AI lab."
+  },
+  {
+   "channel": "itch",
+   "title": "Greediest Landlord",
+   "url": "https://meteorforge.itch.io/greediest-landlord",
+   "key": "meteorforge.itch.io/greediest-landlord",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 33,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-04"
+   },
+   "published": "2026-11-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An incremental game. Be a solitary landlord purging humans who settle in your domains, unleashing dark arts."
+  },
+  {
+   "channel": "itch",
+   "title": "Bloodchemy",
+   "url": "https://8bitllama.itch.io/bloodchemy",
+   "key": "8bitllama.itch.io/bloodchemy",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 34,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-03",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Increment to the Philosopher's Stone"
+  },
+  {
+   "channel": "itch",
+   "title": "Bankrupt all Billionaires",
+   "url": "https://eibriel.itch.io/bankrupt-all-billionaires",
+   "key": "eibriel.itch.io/bankrupt-all-billionaires",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 35,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-04"
+   },
+   "published": "2026-08-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Clicker game about burning all the money from billionaires"
+  },
+  {
+   "channel": "itch",
+   "title": "Deep Signal",
+   "url": "https://quietbandgames.itch.io/deep-signal",
+   "key": "quietbandgames.itch.io/deep-signal",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 36,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-05"
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "One night operator, one radio telescope, one message that shouldn't exist."
+  }
+ ]
+}

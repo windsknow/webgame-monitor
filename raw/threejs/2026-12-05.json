@@ -1,0 +1,809 @@
+{
+ "date": "2026-12-05",
+ "channel": "threejs",
+ "count": 50,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "threejs",
+   "title": "One Tiny Island",
+   "url": "https://onetinyisland.verdet.me",
+   "key": "onetinyisland.verdet.me",
+   "source_url": "https://discourse.threejs.org/t/one-tiny-island/98144",
+   "metrics": {
+    "threejs_views": 118,
+    "threejs_replies": 1,
+    "threejs_likes": 2
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "One tiny island, animated, autonomous and full of little details: https://onetinyisland.verdet.me IMG_0045 1920×1109 420 KB IMG_0047 2360×1238 484 KB IMG_0046 1920×1031 619 KB"
+  },
+  {
+   "channel": "threejs",
+   "title": "Podium Rush: an 8-car 3D grand prix racer in the browser",
+   "url": "https://www.pitchpin.online/racing?ref=threejs",
+   "key": "pitchpin.online",
+   "source_url": "https://discourse.threejs.org/t/podium-rush-an-8-car-3d-grand-prix-racer-in-the-browser/98279",
+   "metrics": {
+    "threejs_views": 93,
+    "threejs_replies": 2,
+    "threejs_likes": 3
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all! I’m a solo developer and made Podium Rush, a grand prix racing game that runs in the browser with three.js. No download, works on phones (hold sideways) and computers. Play: Podium Rush: free 3D racing game online | PitchPin 8-car grid against 7 AI rivals 5 circuits, including a night city r"
+  },
+  {
+   "channel": "threejs",
+   "title": "HIGHLY addictive marble race game made with threejs!",
+   "url": "https://marbledescent.co.uk",
+   "key": "marbledescent.co.uk",
+   "source_url": "https://discourse.threejs.org/t/highly-addictive-marble-race-game-made-with-threejs/98137",
+   "metrics": {
+    "threejs_views": 46,
+    "threejs_replies": 1,
+    "threejs_likes": 3
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Marble Descent is a free marble racing game you play in your browser. Race solo against five bots, or online - with your friends in a private room, or anyone in a quick race. Or sit back and watch six bots race and pick your winner. Every course comes from a seed: 4.3 billion possible track combinat"
+  },
+  {
+   "channel": "threejs",
+   "title": "Pixel Peaks — a 16-bit ski resort in three.js, one 749 KB file",
+   "url": "https://cundi.neocities.org/pixel-peaks",
+   "key": "cundi.neocities.org",
+   "source_url": "https://discourse.threejs.org/t/pixel-peaks-a-16-bit-ski-resort-in-three-js-one-749-kb-file/98070",
+   "metrics": {
+    "threejs_views": 171,
+    "threejs_replies": 7,
+    "threejs_likes": 1
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A small seasonal one: Pixel Peaks, a night ski resort built as a single HTML file. Five characters you can pick (Ruby, Blu, Snowy, Rudy, Yeti), a chairlift that actually runs, snowfall you can toggle, and a day/night cycle — at night the aurora comes out and the moon sits behind the ridge. Drag to o"
+  },
+  {
+   "channel": "threejs",
+   "title": "DabbleCAD: an offline, open source desktop CAD app for 3D printing, laser and CNC",
+   "url": "https://github.com/DJMcNewgent/DabbleCAD",
+   "key": "github.com/djmcnewgent/dabblecad",
+   "source_url": "https://discourse.threejs.org/t/dabblecad-an-offline-open-source-desktop-cad-app-for-3d-printing-laser-and-cnc/98182",
+   "metrics": {
+    "threejs_views": 75,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. I’ve been building DabbleCAD, a free and open source (Apache 2.0) desktop app for making things: shape based 3D design in the style of Tinkercad, plus laser, CNC and depth map workspaces in the same app. It runs locally with no account and no internet connection. How three.js is used three.j"
+  },
+  {
+   "channel": "threejs",
+   "title": "3D Stage Lighting Simulator built with Three.js (Beam, Gobo & Prism Visualizer)",
+   "url": "https://wuyestage.com/stage-lighting-simulator/",
+   "key": "wuyestage.com",
+   "source_url": "https://discourse.threejs.org/t/3d-stage-lighting-simulator-built-with-three-js-beam-gobo-prism-visualizer/98274",
+   "metrics": {
+    "threejs_views": 55,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, We built a free, no-login browser-based 3D Stage Lighting Simulator using Three.js (WebGLRenderer, PerspectiveCamera, volumetric beam geometry, and interactive pan/tilt fixture kinematics) to help theatre students, DJs, and stage lighting beginners visualize moving-head optical effects "
+  },
+  {
+   "channel": "threejs",
+   "title": "Hold the Home – 3D zombie defense in Three.js where your phone is the controller",
+   "url": "https://holdthehome.com/?from=threejs-forum",
+   "key": "holdthehome.com",
+   "source_url": "https://discourse.threejs.org/t/hold-the-home-3d-zombie-defense-in-three-js-where-your-phone-is-the-controller/97942",
+   "metrics": {
+    "threejs_views": 45,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, I built Hold the Home , a free browser 3D zombie defense game in Three.js for 1 to 4 players. Play: Hold the Home How it works: Open the link on a TV or computer (the big screen runs the Three.js 3D world). Scan the QR code with your phone — the phone becomes your top-down tactical map "
+  },
+  {
+   "channel": "threejs",
+   "title": "ProjectMOTO: motocross physics prototype with three.js and Rapier",
+   "url": "https://thebigsallad.itch.io/projectmoto",
+   "key": "thebigsallad.itch.io/projectmoto",
+   "source_url": "https://discourse.threejs.org/t/projectmoto-motocross-physics-prototype-with-three-js-and-rapier/97943",
+   "metrics": {
+    "threejs_views": 116,
+    "threejs_replies": 2,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-28",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Hey everyone, I’ve been working on a motocross game prototype and figured this crowd would appreciate the browser side of it. It’s made for a controller. The left stick leans the bike and the right stick moves the rider, so scrubs, whips and preloads all come out of the physics instead of canned ani"
+  },
+  {
+   "channel": "threejs",
+   "title": "Tinker Shelf A cozy 3D screw-sorting puzzle with 45 multi-layer clockwork toys (Three.js + WebGL)",
+   "url": "https://playgama.ai/play/f7fu5zpii62rmj",
+   "key": "playgama.ai",
+   "source_url": "https://discourse.threejs.org/t/tinker-shelf-a-cozy-3d-screw-sorting-puzzle-with-45-multi-layer-clockwork-toys-three-js-webgl/98081",
+   "metrics": {
+    "threejs_views": 34,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi Three.js community! I built Tinker Shelf , a browser 3D tactile puzzle game set in a watchmaker’s workshop, playable directly in desktop and mobile browsers: Playgama Tinker Shelf — play instantly in your browser. Published with @PlaygamaCom Have a game of your own? Publish it too. https://playga"
+  },
+  {
+   "channel": "threejs",
+   "title": "A moonlit Three.js scene with interactive water and a bee that won’t stay awake",
+   "url": "https://fwdapps.net/#sleep",
+   "key": "fwdapps.net",
+   "source_url": "https://discourse.threejs.org/t/a-moonlit-three-js-scene-with-interactive-water-and-a-bee-that-won-t-stay-awake/98112",
+   "metrics": {
+    "threejs_views": 27,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I built a nighttime version of my homepage where the FWD logo sits half in the water. Move your mouse across the surface and the ripples break up the reflections of the moon and the colored letters. My favorite detail is the bee. It leaves the little logo in the corner, wobbles across the screen lik"
+  },
+  {
+   "channel": "threejs",
+   "title": "Europa Clipper: a true-scale, painted 3D story of NASA's mission to Jupiter",
+   "url": "https://journeytoeuropa.com",
+   "key": "journeytoeuropa.com",
+   "source_url": "https://discourse.threejs.org/t/europa-clipper-a-true-scale-painted-3d-story-of-nasas-mission-to-jupiter/97926",
+   "metrics": {
+    "threejs_views": 75,
+    "threejs_replies": 2,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey everyone! I recently became a little obsessed with NASA’s Europa Clipper mission and thought it would be fun to build an interactive experience around its journey to Jupiter. With the Earth flyby coming up next week, I figured now was a good time to share it. journeytoeuropa.com You can follow t"
+  },
+  {
+   "channel": "threejs",
+   "title": "Tashi Temple — a Three.js mountain temple you can explore",
+   "url": "https://tashitemple.com/go/threejs",
+   "key": "tashitemple.com",
+   "source_url": "https://discourse.threejs.org/t/tashi-temple-a-three-js-mountain-temple-you-can-explore/98180",
+   "metrics": {
+    "threejs_views": 91,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I’m the developer behind Tashi Temple, a small Three.js browser game set in a mountain temple inspired by the Himalayas. I wanted the first interaction to make sense without a long explanation. At the prayer wheel, you can see the hand meet the drum, then see the lettering start to move. At the lake"
+  },
+  {
+   "channel": "threejs",
+   "title": "I built a browser-based 3D motion graphics editor using Three.js: Gizmos Studio",
+   "url": "https://gizmos.studio",
+   "key": "gizmos.studio",
+   "source_url": "https://discourse.threejs.org/t/i-built-a-browser-based-3d-motion-graphics-editor-using-three-js-gizmos-studio/97935",
+   "metrics": {
+    "threejs_views": 88,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey everyone! For the past six months, I’ve been working on Gizmos, a browser-based tool that allows anyone to create cinematic 3D promotional videos without needing experience in 3D modeling or animation. The idea is simple: choose a handcrafted 3D template, customize it with your own content, and "
+  },
+  {
+   "channel": "threejs",
+   "title": "RipSilk — Real-time 3D Sheer Fabric Tension, Procedural Tearing & Web Audio Binaural ASMR",
+   "url": "https://ripsilk.com/",
+   "key": "ripsilk.com",
+   "source_url": "https://discourse.threejs.org/t/ripsilk-real-time-3d-sheer-fabric-tension-procedural-tearing-web-audio-binaural-asmr/98079",
+   "metrics": {
+    "threejs_views": 82,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi Three.js community! I built RipSilk , a 60fps interactive 3D sheer fabric tension, procedural tearing &amp; binaural ASMR browser studio built with TypeScript, Three.js, custom GLSL shaders, and Web Audio API. Live demo (free, works on desktop &amp; mobile, headphones recommended ): RipSilk RipSi"
+  },
+  {
+   "channel": "threejs",
+   "title": "Procedural 3D Card Shaders (Metal, Holographic Foil, Spot UV) + Live Emboss & Deboss Relief in Three.js",
+   "url": "https://demo.prexaya.com/store/products/vip-membership-card?designer=true",
+   "key": "demo.prexaya.com",
+   "source_url": "https://discourse.threejs.org/t/procedural-3d-card-shaders-metal-holographic-foil-spot-uv-live-emboss-deboss-relief-in-three-js/98178",
+   "metrics": {
+    "threejs_views": 62,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "04-card-3d-emboss-deboss-shader-zoom-desktop 1600×900 185 KB We built a real-time 3D VIP &amp; Business Card Studio in Three.js that synchronizes a live 2D HTML5 design canvas directly onto physically-based 3D card geometry so print buyers can inspect relief and material finishes in the browser befo"
+  },
+  {
+   "channel": "threejs",
+   "title": "Pokémon Trail — a free 3D browser adventure built with Three.js",
+   "url": "https://pokemontrail.com/",
+   "key": "pokemontrail.com",
+   "source_url": "https://discourse.threejs.org/t/pokemon-trail-a-free-3d-browser-adventure-built-with-three-js/98139",
+   "metrics": {
+    "threejs_views": 65,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I built Pokémon Trail , a free, unofficial 3D Pokémon fan game using Three.js / WebGL . It is playable now directly in the browser, with no download or signup. Play: https://pokemontrail.com/ Gameplay trailer: https://www.youtube.com/watch?v=oNRCER-dmi8 You play as your Pokémon, explore"
+  },
+  {
+   "channel": "threejs",
+   "title": "CatLife 3D – Cozy 3D Virtual Cat Simulation Game Built with Three.js",
+   "url": "https://catlife3d.com",
+   "key": "catlife3d.com",
+   "source_url": "https://discourse.threejs.org/t/catlife-3d-cozy-3d-virtual-cat-simulation-game-built-with-three-js/98077",
+   "metrics": {
+    "threejs_views": 61,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I wanted to share a web-based 3D project I’ve been building with Three.js: CatLife 3D — a cozy virtual cat simulation game that runs directly in the browser without any installs. Live Demo: https://catlife3d.com Key Features Cat Adoption &amp; Personalities: Adopt your own virtual cat, "
+  },
+  {
+   "channel": "threejs",
+   "title": "G-ser Portfolio - Little World",
+   "url": "https://geyser-dive.vercel.app",
+   "key": "geyser-dive.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/g-ser-portfolio-little-world/98143",
+   "metrics": {
+    "threejs_views": 58,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "js universe by conversing with Claude Code and fine-tuning everything through my own creative eye and experience",
+   "desc": "For the past 4 months, I have spent my days and nights crafting a project meant to redefine my role as an art director: my new portfolio, https://geyser-dive.vercel.app For a long time, I wanted to reconnect with the raw pleasure of experimentation. So I imagined a small interactive 3D planet, sligh"
+  },
+  {
+   "channel": "threejs",
+   "title": "3D Interactive Christmas Tree - Add a bouble and leave a message.",
+   "url": "https://elevatenorth.studio/christmas-tree/",
+   "key": "elevatenorth.studio",
+   "source_url": "https://discourse.threejs.org/t/3d-interactive-christmas-tree-add-a-bouble-and-leave-a-message/98273",
+   "metrics": {
+    "threejs_views": 57,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A small seasonal one: a Christmas tree you can decorate and leave a message on, built with three.js for our studio site. Pick from 12 colours, drag baubles onto the tree, and leave a message on each one (140 characters, run through a profanity filter). You get 10 baubles each. Drag to orbit, scroll "
+  },
+  {
+   "channel": "threejs",
+   "title": "3D Dice Rolling App",
+   "url": "https://dice3d.app/",
+   "key": "dice3d.app",
+   "source_url": "https://discourse.threejs.org/t/3d-dice-rolling-app/98174",
+   "metrics": {
+    "threejs_views": 55,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "Hi, I know there have been quite a few iterations of 3D dice rolling apps over the years, but here is my version… It uses Rapier for the physics, and although I am using AI extensively these days, I w",
+   "desc": "Hi, I know there have been quite a few iterations of 3D dice rolling apps over the years, but here is my version… It uses Rapier for the physics, and although I am using AI extensively these days, I wouldn’t describe this as vibe coded as I did a lot of the coding work manually. I also modelled the "
+  },
+  {
+   "channel": "threejs",
+   "title": "I built a 3D Formula-style racing game in the browser (with online multiplayer) and the bugs nearly broke me",
+   "url": "https://apex-gp9.vercel.app",
+   "key": "apex-gp9.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/i-built-a-3d-formula-style-racing-game-in-the-browser-with-online-multiplayer-and-the-bugs-nearly-broke-me/98083",
+   "metrics": {
+    "threejs_views": 54,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "file_000000008c3881f48ddc333a53d7d696 1920×806 361 KB I wanted to see how far a browser could go as a racing game: real 3D cars, tyre wear, DRS, weather, a championship, and online races with friends. No install, no app store, just a link. **Play it here:** [apex-gp9.vercel.app]( https://apex-gp9.ve"
+  },
+  {
+   "channel": "threejs",
+   "title": "My Earth Toy: a 3D toy globe for kids, built with my two boys",
+   "url": "https://myearthtoy.com",
+   "key": "myearthtoy.com",
+   "source_url": "https://discourse.threejs.org/t/my-earth-toy-a-3d-toy-globe-for-kids-built-with-my-two-boys/98176",
+   "metrics": {
+    "threejs_views": 49,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all! I made a free, playable 3D globe for kids with my two sons, and I’d love feedback from this community. My Earth Toy My Earth Toy Free interactive 3D globe for kids: zoom in to find 830+ landmarks and 470 animal species, ride planes, ships and trains, and play geography games, a flag quiz and"
+  },
+  {
+   "channel": "threejs",
+   "title": "Interactive 360° 3D Engineering Portfolio & Live WebGL Business Studio (R3F + Next.js)",
+   "url": "https://shameem-3d-portfolio.vercel.app",
+   "key": "shameem-3d-portfolio.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/interactive-360-3d-engineering-portfolio-live-webgl-business-studio-r3f-next-js/98267",
+   "metrics": {
+    "threejs_views": 48,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey everyone! I wanted to share my interactive 360° WebGL portfolio and live 3D studio built with Three.js , React Three Fiber , Drei , and Next.js 15 : Live Demo: https://shameem-3d-portfolio.vercel.app What It Is Instead of a traditional scrolling resume or static agency page, visitors explore a u"
+  },
+  {
+   "channel": "threejs",
+   "title": "Music videos drawn with code in three.js on WebGPU: four looks, one seed per song",
+   "url": "https://jaredwuliger.studio/how-its-drawn",
+   "key": "jaredwuliger.studio",
+   "source_url": "https://discourse.threejs.org/t/music-videos-drawn-with-code-in-three-js-on-webgpu-four-looks-one-seed-per-song/98177",
+   "metrics": {
+    "threejs_views": 47,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. I make music videos in the browser with three.js on WebGPU. Every frame is drawn with code. There is no generative AI anywhere in the visuals. How it works, at a high level: The whole song is analyzed before the first frame. The beat, the bass, the vocals and the big moments are mapped ahead"
+  },
+  {
+   "channel": "threejs",
+   "title": "SaaSCity — Interactive 60fps isometric 3D startup city (~2,000 buildings, static batching + three-mesh-bvh)",
+   "url": "https://saascity.io/saascity",
+   "key": "saascity.io",
+   "source_url": "https://discourse.threejs.org/t/saascity-interactive-60fps-isometric-3d-startup-city-2-000-buildings-static-batching-three-mesh-bvh/98170",
+   "metrics": {
+    "threejs_views": 49,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey everyone! Sharing SaaSCity , an interactive 3D isometric startup city built with Three.js (0.182) and React Three Fiber v9 inside Next.js 16. Live demo: SaaSCity Map | The Interactive SaaS Directory | SaaSCity.io What it does Instead of a flat list, ~2,000 live indie SaaS products are rendered a"
+  },
+  {
+   "channel": "threejs",
+   "title": "45-player Battle Royale hero shooter built in Three.js, runs in the browser",
+   "url": "https://www.chaosunloaded.com/",
+   "key": "chaosunloaded.com",
+   "source_url": "https://discourse.threejs.org/t/45-player-battle-royale-hero-shooter-built-in-three-js-runs-in-the-browser/98271",
+   "metrics": {
+    "threejs_views": 50,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Built on Three.js with a 60 Hz Node server: Battle Royale in squads of 3 (45 players) and Deathmatch, 8 Champions with abilities, 30 guns. No download, no sign-up. Play: https://www.chaosunloaded.com Still in testing, so I’d love feedback on how it runs on your machine and how it feels. Happy to ans"
+  },
+  {
+   "channel": "threejs",
+   "title": "The Quiet Room: a shared rainy window where every light is a real visitor sitting still",
+   "url": "https://quiet.uncoverroads.com/",
+   "key": "quiet.uncoverroads.com",
+   "source_url": "https://discourse.threejs.org/t/the-quiet-room-a-shared-rainy-window-where-every-light-is-a-real-visitor-sitting-still/98172",
+   "metrics": {
+    "threejs_views": 51,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. I built The Quiet Room, a small multiplayer “do nothing” experiment in three.js. You sit at a rainy window at night, and each warm light in the glass is a real person sitting still somewhere right now. Move your mouse, press a key, touch the screen or switch tabs and your light goes out. At "
+  },
+  {
+   "channel": "threejs",
+   "title": "Seek and Find with Tea in Hand: a town built from 1,056,091 stitches",
+   "url": "https://artienovaofficial.com/thegallery/seek-making/",
+   "key": "artienovaofficial.com",
+   "source_url": "https://discourse.threejs.org/t/seek-and-find-with-tea-in-hand-a-town-built-from-1-056-091-stitches/97940",
+   "metrics": {
+    "threejs_views": 44,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "Mind you, this is not a film or an AI generated mock",
+   "desc": "seek-and-find-01-the-bridge-and-church 1920×875 578 KB This is my first post. It’s just something I thought I would share. 1,056,091 stitches. More than 500 hours. Seek and Find with Tea in Hand is a twelve minute immersive walkthrough. It is built in three.js and runs live on my website, if you car"
+  },
+  {
+   "channel": "threejs",
+   "title": "ALKALIO: a 3D chemistry lab you can play in the browser, with a walkable WebXR lab and a phone-controlled class quiz",
+   "url": "https://alkalio.com/?s=threejs",
+   "key": "alkalio.com",
+   "source_url": "https://discourse.threejs.org/t/alkalio-a-3d-chemistry-lab-you-can-play-in-the-browser-with-a-walkable-webxr-lab-and-a-phone-controlled-class-quiz/98076",
+   "metrics": {
+    "threejs_views": 28,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. ALKALIO is a chemistry lab game I built for school pupils: you choose and set up the apparatus yourself, follow the method and the safety rules, and make something real, like a flame test, a red cabbage indicator or a titration read off the burette. 190 levels in the Greek edition and 176 in"
+  },
+  {
+   "channel": "threejs",
+   "title": "I hooked a little 3D city up to (fake) bank data: savings grow a tower, the café fills up, a plane takes off at 100%",
+   "url": "https://finville.app",
+   "key": "finville.app",
+   "source_url": "https://discourse.threejs.org/t/i-hooked-a-little-3d-city-up-to-fake-bank-data-savings-grow-a-tower-the-cafe-fills-up-a-plane-takes-off-at-100/98168",
+   "metrics": {
+    "threejs_views": 40,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all! I’m building a money app where your finances show up as a city, and this is the web version I made for the landing page. Every building is tied to a number. The savings balance sets how tall the tower is, coffee spending sets how crowded the café is, loan progress sets how far along the coll"
+  },
+  {
+   "channel": "threejs",
+   "title": "Quiet multiplayer spaces in three.js: Jingxin Mountain Temple and Chapel",
+   "url": "https://jingxin.nightwhisper.me/",
+   "key": "jingxin.nightwhisper.me",
+   "source_url": "https://discourse.threejs.org/t/quiet-multiplayer-spaces-in-three-js-jingxin-mountain-temple-and-chapel/97938",
+   "metrics": {
+    "threejs_views": 39,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone — I’m sharing two free browser-based three.js spaces from NightWhisper in Tainan, Taiwan: Jingxin Mountain Temple and Jingxin Chapel. They are fictional environments for quiet reflection and cultural experience, not representations of real religious institutions. The interface is current"
+  },
+  {
+   "channel": "threejs",
+   "title": "curate.tours – draw a floorplan, hang the work, walk the exhibition (React Three Fiber)",
+   "url": "https://curate.tours/demo",
+   "key": "curate.tours",
+   "source_url": "https://discourse.threejs.org/t/curate-tours-draw-a-floorplan-hang-the-work-walk-the-exhibition-react-three-fiber/98088",
+   "metrics": {
+    "threejs_views": 38,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. I’m Tom, a photographer in the UK, and I built curate.tours so artists and small galleries can make walkable 3D exhibitions in the browser without touching 3D software. You draw a multi-room floorplan to real measurements, hang paintings, photography and video with frames and wall labels, pl"
+  },
+  {
+   "channel": "threejs",
+   "title": "The Other Side — An Online Art Exhibition by Li Changzhe",
+   "url": "https://www.zhengqijiqiren.cn/",
+   "key": "zhengqijiqiren.cn",
+   "source_url": "https://discourse.threejs.org/t/the-other-side-an-online-art-exhibition-by-li-changzhe/98276",
+   "metrics": {
+    "threejs_views": 38,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, I’m Li Changzhe (李常喆), a visual artist. I’d like to share The Other Side, an interactive art website I created with three.js. The website is also the exhibition space for my work. You can visit it here: https://www.zhengqijiqiren.cn/ image 2559×1599 219 KB I wanted to make an exhibition"
+  },
+  {
+   "channel": "threejs",
+   "title": "Living Ukiyo-e: animating Hokusai’s Great Wave without losing its silhouette",
+   "url": "https://allovince.github.io/living_ukiyoe/",
+   "key": "allovince.github.io/living_ukiyoe",
+   "source_url": "https://discourse.threejs.org/t/living-ukiyo-e-animating-hokusai-s-great-wave-without-losing-its-silhouette/98141",
+   "metrics": {
+    "threejs_views": 37,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An interactive Three.js interpretation of Hokusai’s Under the Wave off Kanagawa . The main crest’s silhouette barely moves; motion stays inside the blue linework and across the separated sea, boats and sky. I built a small Wave Lab to adjust the movement rather than turn the print into an ordinary r"
+  },
+  {
+   "channel": "threejs",
+   "title": "Site in One: 32 website demos running live in WebGL, each built by a coding agent from a written spec",
+   "url": "https://siteinone.app/prompts",
+   "key": "siteinone.app",
+   "source_url": "https://discourse.threejs.org/t/site-in-one-32-website-demos-running-live-in-webgl-each-built-by-a-coding-agent-from-a-written-spec/98106",
+   "metrics": {
+    "threejs_views": 37,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. A friend and I make Site in One, a library of website prompts for AI coding tools. Each prompt comes with the site it builds, running live. 27 of the 32 are real-time Three.js scenes and the others are full-screen shaders or a particle system. The stack is Next.js with Three.js and GSAP, and"
+  },
+  {
+   "channel": "threejs",
+   "title": "SkyDive Infinity | A browser-based 3D skydiving game",
+   "url": "https://skydiveinfinity.vercel.app/",
+   "key": "skydiveinfinity.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/skydive-infinity-a-browser-based-3d-skydiving-game/98069",
+   "metrics": {
+    "threejs_views": 35,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Play here: https://skydiveinfinity.vercel.app/ I built a lightweight 3D skydiving game that runs directly in the browser. Inspired by an old game I used to play on my Nokia S60 os.(Forgot the name) A few gameplay features: Collect power-ups like jetpacks and updrafts Fly through rings to score point"
+  },
+  {
+   "channel": "threejs",
+   "title": "DAYSCAPE — a draggable globe covered in landscape photographs",
+   "url": "https://dayscape-gallery.vercel.app/",
+   "key": "dayscape-gallery.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/dayscape-a-draggable-globe-covered-in-landscape-photographs/98269",
+   "metrics": {
+    "threejs_views": 34,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I built DAYSCAPE to give my landscape photo archive a different way to browse. Drag the globe, then tap a photo to open its page and view it full-screen. The Three.js globe uses curved image tiles arranged in latitude bands. There are fewer tiles near the poles, and raycasting handles photo selectio"
+  },
+  {
+   "channel": "threejs",
+   "title": "MeshTailor: fit clothes and gear onto any 3D body in the browser",
+   "url": "https://khelevaster-ship-it.github.io/MeshTailor/",
+   "key": "khelevaster-ship-it.github.io/meshtailor",
+   "source_url": "https://discourse.threejs.org/t/meshtailor-fit-clothes-and-gear-onto-any-3d-body-in-the-browser/98266",
+   "metrics": {
+    "threejs_views": 33,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "I designed and tested it, and Claude wrote the code",
+   "desc": "MeshTailor is a free, MIT browser tool built on three.js. You give it clothing pieces cut from a model plus a body, and it rebuilds the pieces as clean garments, drapes them onto the body, and exports a rigged GLB. MeshTailor: a tunic fitted onto a body, with pin notes 1600×956 93.9 KB How the cloth"
+  },
+  {
+   "channel": "threejs",
+   "title": "Queen’s Domain Atlas: following one collectible from an overhead plan into a textured 3D world",
+   "url": "https://queensdomainatlas.com/?view=3d&area=garden&category=skulls&scope=area&marker=collect%3Askull%3A215F211D-4E9AE940-9F64E7BB-2AD3CFF1",
+   "key": "queensdomainatlas.com",
+   "source_url": "https://discourse.threejs.org/t/queen-s-domain-atlas-following-one-collectible-from-an-overhead-plan-into-a-textured-3d-world/98121",
+   "metrics": {
+    "threejs_views": 33,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I made a Three.js atlas for Queen’s Domain because an overhead dot can tell you which corner of a room to search and still send you to the wrong floor. The browser starts at the wrecked boat with the game’s scenery in view. The map has two independent views: a flat plan for seeing connections and a "
+  },
+  {
+   "channel": "threejs",
+   "title": "The Human Archive; an anonymous museum of memories as stars (R3F + three.js)",
+   "url": "https://archive.psyixel.com",
+   "key": "archive.psyixel.com",
+   "source_url": "https://discourse.threejs.org/t/the-human-archive-an-anonymous-museum-of-memories-as-stars-r3f-three-js/98136",
+   "metrics": {
+    "threejs_views": 31,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An interactive night sky where each anonymous memory is a light: a dust field, a telescope reticle on hover, diffraction spikes on a chosen star, and a camera that glides to a memory when you open it. Built with Next.js, React Three Fiber and GSAP; stars and dust are point clouds drawn by custom sha"
+  },
+  {
+   "channel": "threejs",
+   "title": "A personal site set on a real-time shoreline (sunset/night toggle, playable cassette player)",
+   "url": "https://n8steele.com",
+   "key": "n8steele.com",
+   "source_url": "https://discourse.threejs.org/t/a-personal-site-set-on-a-real-time-shoreline-sunset-night-toggle-playable-cassette-player/97931",
+   "metrics": {
+    "threejs_views": 32,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. I wanted my personal site to be a place instead of a page, so the whole thing lives inside one real-time scene: a beach at sunset, with a cassette player sitting on the sand. Live: https://n8steele.com What’s in it A shoreline with animated waves, foam and ripples, lit by a procedural sky. A"
+  },
+  {
+   "channel": "threejs",
+   "title": "Northbound — a Christmas sleigh delivery game built with Three.js",
+   "url": "https://santagameonline.com/game?play=1",
+   "key": "santagameonline.com",
+   "source_url": "https://discourse.threejs.org/t/northbound-a-christmas-sleigh-delivery-game-built-with-three-js/98067",
+   "metrics": {
+    "threejs_views": 32,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I built Northbound, a browser game where you play as Santa on Christmas Eve. You pack five presents, fly your sleigh over Snowbell Hollow, then land and deliver each gift on foot before the 12-minute timer runs out. You can play as a guest on desktop with a keyboard and mouse: Santa Game Online 3D S"
+  },
+  {
+   "channel": "threejs",
+   "title": "Snooker Rivals — a multiplayer browser snooker game built with Three.js",
+   "url": "https://snookerrivals.com/",
+   "key": "snookerrivals.com",
+   "source_url": "https://discourse.threejs.org/t/snooker-rivals-a-multiplayer-browser-snooker-game-built-with-three-js/98087",
+   "metrics": {
+    "threejs_views": 31,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, I’m Matt, the developer of Snooker Rivals. Long time Java engineer, first time working with Three.js at production You can play for free in a compatible PC, Android or iPhone browser, with no download needed. Invite a friend using a private room link or code, join a public table, practi"
+  },
+  {
+   "channel": "threejs",
+   "title": "[Update] MetaStar AI NPC SDK for Three.js: Transparent Business Model (Zero API Cost) + 20% Developer Revenue Share",
+   "url": "https://metastar.world/sdk/v1/docs",
+   "key": "metastar.world",
+   "source_url": "https://discourse.threejs.org/t/update-metastar-ai-npc-sdk-for-three-js-transparent-business-model-zero-api-cost-20-developer-revenue-share/97934",
+   "metrics": {
+    "threejs_views": 29,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "Looking back at my first post, I realized I made a mistake in how I explained it: telling fellow developers  “I’m a solo dev and I’ll cover 100% of your LLM API bills for free”  probably sounded eithe",
+   "desc": "Hi Three.js community! This is a follow-up to my [previous post introducing the MetaStar AI NPC SDK] Looking back at my first post, I realized I made a mistake in how I explained it: telling fellow developers “I’m a solo dev and I’ll cover 100% of your LLM API bills for free” probably sounded either"
+  },
+  {
+   "channel": "threejs",
+   "title": "Amber Oil Timer — eleven real-time liquid hourglasses",
+   "url": "https://bunnychen.top/demos/oil-timer/",
+   "key": "bunnychen.top",
+   "source_url": "https://discourse.threejs.org/t/amber-oil-timer-eleven-real-time-liquid-hourglasses/97921",
+   "metrics": {
+    "threejs_views": 29,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Eleven hourglasses share one liquid model. Flip one and the oil breaks at the metering neck, runs through wheels, pins or a spiral, and settles into a reservoir that keeps its own waves. Play: BunnyChen Oil Timer oil-timer-01-switchback 1600×1200 145 KB Switchback: drops hop down four rows of trays."
+  },
+  {
+   "channel": "threejs",
+   "title": "CARNYAC landing page",
+   "url": "https://carnyac.com/",
+   "key": "carnyac.com",
+   "source_url": "https://discourse.threejs.org/t/carnyac-landing-page/98086",
+   "metrics": {
+    "threejs_views": 28,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The landing page at https://carnyac.com/ is a three.js scene. It shows a ship in a slipstream, with engine plumes and a trailing wake, against stars and nebula. The ship travels from planet to planet. Each stop is one planet, with oceans, clouds, and a moon. A live feed of that planet appears on the"
+  },
+  {
+   "channel": "threejs",
+   "title": "Rift Hunter — a free 3D hack-and-slash roguelite in three.js with 4-player co-op and PvP duels (desktop + mobile)",
+   "url": "https://ugiomin31-ops.itch.io/three-gates-night",
+   "key": "ugiomin31-ops.itch.io/three-gates-night",
+   "source_url": "https://discourse.threejs.org/t/rift-hunter-a-free-3d-hack-and-slash-roguelite-in-three-js-with-4-player-co-op-and-pvp-duels-desktop-mobile/98128",
+   "metrics": {
+    "threejs_views": 27,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. I’m a solo developer from Korea and this is my first post here. Rift Hunter is a free hack-and-slash roguelite that runs in the browser on desktop and phones, with no install and no login. Play: Rift Hunter (균열 헌터) by ugiomin31-ops What it is You step through gates torn open across a Korean "
+  },
+  {
+   "channel": "threejs",
+   "title": "Fable-Kawaii-3D: 3,822 cozy procedural Three.js 3D miniature dioramas",
+   "url": "https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS",
+   "key": "huggingface.co/datasets/liumindmind/fable-kawaii-3d-threejs",
+   "source_url": "https://discourse.threejs.org/t/fable-kawaii-3d-3-822-cozy-procedural-three-js-3d-miniature-dioramas/98110",
+   "metrics": {
+    "threejs_views": 27,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "Fable-Kawaii-3D: 3,822 cozy procedural Three",
+   "desc": "Hi everyone! Wanted to share a little open-source collection my small team and I put together: Fable-Kawaii-3D-ThreeJS — 3,822 cozy, figurine-style 3D miniature dioramas written purely in self-contained single-file Three.js HTML. Zero external GLTF/OBJ models or texture images — all rounded shapes, "
+  },
+  {
+   "channel": "threejs",
+   "title": "Good Enough Racing Simulator - GERS Demo",
+   "url": "https://www.youtube.com/watch?v=R1mbfQ0erTE",
+   "key": "youtube.com/watch/r1mbfq0erte",
+   "source_url": "https://discourse.threejs.org/t/good-enough-racing-simulator-gers-demo/98406",
+   "metrics": {
+    "threejs_views": 19,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "With Fable 5.2 + Opus 5.5 plus Pixelfork GDK (WIP)",
+   "desc": "Hello, Video: https://www.youtube.com/watch?v=R1mbfQ0erTE Started this project on 21 November, and developed until 25 November. With Fable 5.2 + Opus 5.5 plus Pixelfork GDK (WIP). Name of the game: Good Enough Racing Simulator - GERS. And looking for curious players for my game. If you are intereste"
+  },
+  {
+   "channel": "threejs",
+   "title": "Spring & Dune: walkable 3D art exhibitions built with Three.js",
+   "url": "https://art.springdune.club/?lang=en",
+   "key": "art.springdune.club",
+   "source_url": "https://discourse.threejs.org/t/spring-dune-walkable-3d-art-exhibitions-built-with-three-js/98126",
+   "metrics": {
+    "threejs_views": 26,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi, I’m Po-Hao Wang, the artist and creator behind Spring &amp; Dune Online Art Center. I built it with Three.js so visitors can walk through a dedicated room for each series in their browser. The order and spacing of works are part of the exhibition. Explore the galleries: Spring &amp; Dune Online "
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-05",
+ "channel": "fable52",
+ "count": 5,
+ "passed": 0,
+ "error": "",
+ "leads": [
+  {
+   "channel": "fable52",
+   "title": "Saltline",
+   "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "key": "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "source_url": "https://fable52.games/play/saltline-fable-5-2-fps",
+   "metrics": {
+    "fable52_plays": 7853,
+    "fable52_featured": true,
+    "x_views": 4302522,
+    "github_stars": 276,
+    "hn_points": 71,
+    "hn_comments": 90,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-20",
+   "ai_hint": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback",
+   "desc": "The original one-prompt FPS: cut three uplink relays in a rainy container port while drones and robot dogs hunt you.",
+   "image": "https://fable52.games/thumbs/saltline-fable-5-2-fps.jpg",
+   "author": "Felix Rieseberg",
+   "author_url": "https://x.com/felixrieseberg/status/2119925633564463609",
+   "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+   "topics": [
+    "3D FPS",
+    "Three.js",
+    "WebGL",
+    "Web Audio API",
+    "Procedural",
+    "Single File"
+   ],
+   "mirror_url": "https://realcodebear.github.io/saltline-fable-5.2/",
+   "origin": {
+    "how": "作者帖子里的链接",
+    "x": "https://x.com/felixrieseberg/status/2119925633564463609",
+    "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+    "hn": "https://news.ycombinator.com/item?id=50444850",
+    "x_text": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback.\n\nEverything in this game is from scratch: models, sounds, textures. ~$550 at API pricing, ~2.7M output and 445M input tokens, heavily cached. Took 8 hours!\n\nPlay it here: https://claude.ai/artifact/BGY1SztrAYcJQHSsnHH",
+    "x_kind": "author"
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "晶塔守卫",
+   "url": "https://zhgarylu.github.io/everyday-game/",
+   "key": "zhgarylu.github.io/everyday-game",
+   "source_url": "https://fable52.games/play/crystal-tower-defense",
+   "metrics": {
+    "fable52_plays": 126,
+    "fable52_featured": false,
+    "github_stars": 3,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-15",
+   "ai_hint": "11 个网页小游戏全部由 Claude Fable 5.2 制作，打开就能玩",
+   "desc": "Tower defence on four maps: nine towers along the road, six big abilities, twenty waves a map, unlocked one at a time.",
+   "image": "https://fable52.games/thumbs/crystal-tower-defense.jpg",
+   "author": "zhgarylu",
+   "author_url": "https://github.com/zhgarylu",
+   "repo": "https://github.com/zhgarylu/everyday-game",
+   "topics": [
+    "Tower Defense",
+    "Strategy",
+    "Three.js",
+    "WebGL",
+    "中文"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/zhgarylu/everyday-game",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "飞车 3D",
+   "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d/index.html",
+   "key": "lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d",
+   "source_url": "https://fable52.games/play/feiche-3d",
+   "metrics": {
+    "fable52_plays": 375,
+    "fable52_featured": false,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-09",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Opus 5.5 制作",
+   "desc": "A fan-made 3D kart racer in the style of QQ Speed: drift charging, mini-boosts, double boosts, nitro and item races on four tracks.",
+   "image": "https://fable52.games/thumbs/feiche-3d.jpg",
+   "author": "riba2534",
+   "author_url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d/index.html",
+   "repo": "",
+   "topics": [
+    "Racing",
+    "Three.js",
+    "Fan-made",
+    "Single File"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Open Skies",
+   "url": "https://fable52.games/play/flight-simulator-nfljgw",
+   "key": "fable52.games/play/flight-simulator-nfljgw",
+   "source_url": "https://fable52.games/play/flight-simulator-nfljgw",
+   "metrics": {
+    "fable52_plays": 208,
+    "fable52_featured": false,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-13",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Fable 5.2 制作",
+   "desc": "Fly anywhere on Earth: real airports, real terrain and live weather, with a flight school that teaches you one skill at a time",
+   "image": "https://fable52.games/thumbs/flight-simulator-nfljgw.jpg",
+   "author": "ari neuwirth",
+   "author_url": "",
+   "repo": "",
+   "topics": [
+    "Flight Simulator",
+    "Three.js",
+    "Real-World Data",
+    "Simulation"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Graveyard Shift",
+   "url": "https://zombies.ethanplus.ai",
+   "key": "zombies.ethanplus.ai",
+   "source_url": "https://fable52.games/play/graveyard-shift",
+   "metrics": {
+    "fable52_plays": 398,
+    "fable52_featured": false,
+    "x_views": 988,
+    "github_stars": 14,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-11",
+   "ai_hint": "I asked Claude Fable 5.2 to build me a zombies game and it spit this out",
+   "desc": "Round-based zombie survival at a roadside diner and gas station: board the windows, earn points, buy guns off the wall and get the power back on.",
+   "image": "https://fable52.games/thumbs/graveyard-shift.jpg",
+   "author": "Ethan",
+   "author_url": "https://x.com/ethanplusai",
+   "repo": "https://github.com/ethanplusai/zombies",
+   "topics": [
+    "FPS",
+    "Zombies",
+    "Survival",
+    "Three.js"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "https://x.com/ethanplusai/status/2120602190201127250",
+    "repo": "https://github.com/ethanplusai/zombies",
+    "hn": "",
+    "x_text": "I asked Claude Fable 5.2 to build me a zombies game and it spit this out. \n\nRuns from a single HTML file in the browser. Works on desktop and mobile.",
+    "x_kind": "author"
+   },
+   "passes": false
+  }
+ ]
+}

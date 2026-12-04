@@ -1447,5 +1447,67 @@
    }
   },
   "x": {}
+ },
+ {
+  "date": "2026-12-05",
+  "mode": "crawl",
+  "collect": {
+   "hn": {
+    "count": 171,
+    "passed": 12,
+    "error": ""
+   },
+   "threejs": {
+    "count": 50,
+    "passed": 1,
+    "error": ""
+   },
+   "github": {
+    "count": 101,
+    "passed": 11,
+    "error": ""
+   },
+   "itch": {
+    "count": 36,
+    "passed": 2,
+    "error": ""
+   },
+   "awesome": {
+    "count": 0,
+    "passed": 0,
+    "error": ""
+   },
+   "spawn": {
+    "count": 20,
+    "passed": 1,
+    "error": ""
+   },
+   "verse8": {
+    "count": 41,
+    "passed": 1,
+    "error": ""
+   },
+   "astrocade": {
+    "count": 20,
+    "passed": 4,
+    "error": ""
+   },
+   "rosebud": {
+    "count": 15,
+    "passed": 0,
+    "error": ""
+   },
+   "wavedash": {
+    "count": 1,
+    "passed": 0,
+    "error": ""
+   },
+   "fable52": {
+    "count": 5,
+    "passed": 0,
+    "error": ""
+   }
+  },
+  "x": {}
  }
 ]
