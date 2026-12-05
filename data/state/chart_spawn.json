@@ -1,6 +1,6 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "keys": [
   "spawn.co/@retro/underground-warfare",
   "spawn.co/@izkimar/escape-from-stranglethorn",
@@ -9,19 +9,19 @@
   "spawn.co/@izkimar/league-of-spawn",
   "spawn.co/@izkimar/diablo-survivors",
   "spawn.co/@stranger4ever95/steal-an-egg",
+  "spawn.co/@leon/small-magic",
   "spawn.co/@saratogaxp/block-summit",
   "spawn.co/@yisus/die-again",
-  "spawn.co/@leon/small-magic",
   "spawn.co/@robot/mog",
-  "spawn.co/@fracture/glint",
   "spawn.co/@poisoncode/shogun-s-fate",
+  "spawn.co/@fracture/glint",
   "spawn.co/@bigyahu/win7-simulator",
+  "spawn.co/@j/orrow",
   "spawn.co/@kevin/spawn-turismo",
   "spawn.co/@yuidev/flickshot",
   "spawn.co/@op_nico_main/man-vs-many",
   "spawn.co/@lukasgame/pho-co-hen",
-  "spawn.co/@tiger/hot-drop",
-  "spawn.co/@gfta/inkblade"
+  "spawn.co/@tiger/hot-drop"
  ],
  "seen": {
   "spawn.co/@tiger/dust-2-dm": "2026-11-12",
@@ -52,6 +52,7 @@
   "spawn.co/@lukasgame/pho-co-hen": "2026-11-26",
   "spawn.co/@bigyahu/win7-simulator": "2026-11-28",
   "spawn.co/@saratogaxp/block-summit": "2026-12-03",
-  "spawn.co/@leon/small-magic": "2026-12-05"
+  "spawn.co/@leon/small-magic": "2026-12-05",
+  "spawn.co/@j/orrow": "2026-12-06"
  }
 }

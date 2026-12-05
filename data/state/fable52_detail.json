@@ -2310,7 +2310,7 @@
    "repo": {
     "url": "https://github.com/noclipepe/red-clay-chase",
     "created": "2026-11-25",
-    "stars": 1,
+    "stars": 4,
     "homepage": "https://noclipepe.com/chase/",
     "desc": "GTA-style police chase in the browser, built entirely by Claude Fable 5.2. No engine, zero assets. Play: noclipepe.com/chase",
     "owner": "noclipepe"
@@ -2321,7 +2321,7 @@
    "mirror": false,
    "published": "2026-11-25",
    "ai_hint": "GTA-style police chase in the browser, built entirely by Claude Fable 5.2",
-   "checked": "2026-12-01"
+   "checked": "2026-12-06"
   }
  },
  "dusk-depths": {

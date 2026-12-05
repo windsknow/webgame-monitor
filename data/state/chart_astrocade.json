@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "keys": [
-  "astrocade.com/games/crash-the-plane/01m8a14yv8zk7fby6t78fx8vzr",
-  "astrocade.com/games/meat-converter-pizza/01m8kfaqs2t4fkbd7nk1xe9n7v",
-  "astrocade.com/games/pickaxe-swing-smasher/01m7jtgp8ycgvk3q2vkhg8msc0",
-  "astrocade.com/games/snowball-rush-3d/01m7ah6aq74q5kz52nq2vgwy83",
-  "astrocade.com/games/dunkin-baking-creator/01m8dgzxwg3sdkex3yaf6k6a11",
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
+  "astrocade.com/games/squishy-balloon-slime-diy-asmr/01m72wbam0g8sw7rfd9g9ethjx",
+  "astrocade.com/games/minecraft-billionaire-cruise-ship/01m7mxwsb8f3rny5p4vd2px29y",
+  "astrocade.com/games/what-if-doomsday-survival/01m5ey4fjrdpmxe2zvbqmtae0s",
+  "astrocade.com/games/salami-to-slice/01m8e1k7k6mw74h3q06adq1mry",
+  "astrocade.com/games/snowball-rush-3d/01m7ah6aq74q5kz52nq2vgwy83",
+  "astrocade.com/games/pani-puri-cooking-creator/01m68y5n6azb6jj0zaz76ayyvp",
+  "astrocade.com/games/smash-for-millions/01m7nkb37xgd9mrerh970apd42",
+  "astrocade.com/games/crime-spider-man-01/01m6k83snqbz2raqhs8nj0rvhm",
+  "astrocade.com/games/steal-an-egg/01m8rzktspfaw9rbjwq0433pmm",
+  "astrocade.com/games/gold-road/01m4g9ptcj4pdzq7t2f1gm2dqf",
+  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+  "astrocade.com/games/doors-the-haunted-hotel/01m7h5zd4ef1h6zqn42k3kp4k8",
+  "astrocade.com/games/sky-jumper/01m5h961ay8w7rc1xgx93hr8bc",
   "astrocade.com/games/cupcake-master/01m8jxf9360yvqb2t50n5rrkxe",
   "astrocade.com/games/parrypip/01m5qw9bpt58yprdkj87s09k3z",
-  "astrocade.com/games/squid-game-season-1/01m7apvgja23g1kb9zrcsfqw0y",
-  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
-  "astrocade.com/games/ocean-rescue-mission/01m80qcwnzearerfvb2zr6xwmz",
-  "astrocade.com/games/steal-an-egg/01m8rzktspfaw9rbjwq0433pmm",
-  "astrocade.com/games/squid-game/01m5kqt30tezfjk3j5b6b4vtvk",
-  "astrocade.com/games/pizza-ready/01m7pz6w3rfqvz1dfqjw8kh7g4",
-  "astrocade.com/games/dubai-clash-transformers-robot-battle/01m7q7jgyrj5t8a6sk8ab9g2z1",
-  "astrocade.com/games/usa-kid-school/01m8bymhx5f5gvf9q0arfzetj3",
-  "astrocade.com/games/fishing-days/01ksxxdfvgw0005qrd609mwvet",
-  "astrocade.com/games/hidden-kitty-hunt/01m7heeysy4ggjg9szk92096zf",
-  "astrocade.com/games/pirana-fish-vs-black-cobra/01m8grh7x5avvepw7q2mdwnad1",
-  "astrocade.com/games/daily-decisions/01k89mvksvmp2kyzbhn3g44a4g"
+  "astrocade.com/games/skyward-isles-the-golden-voyage/01m6way4xqaw4khznzmkkz96yc",
+  "astrocade.com/games/launch-astro/01m0rdn4hvdnwkbf2vk796h98p",
+  "astrocade.com/games/character-pops/01m210xrykfcdak547je4j86m4",
+  "astrocade.com/games/cozy-ramen-kitchen/01m8fp29qqg7ec08w92akz4x90"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -146,6 +146,9 @@
   "astrocade.com/games/snowball-rush-3d/01m7ah6aq74q5kz52nq2vgwy83": "2026-12-05",
   "astrocade.com/games/dunkin-baking-creator/01m8dgzxwg3sdkex3yaf6k6a11": "2026-12-05",
   "astrocade.com/games/parrypip/01m5qw9bpt58yprdkj87s09k3z": "2026-12-05",
-  "astrocade.com/games/steal-an-egg/01m8rzktspfaw9rbjwq0433pmm": "2026-12-05"
+  "astrocade.com/games/steal-an-egg/01m8rzktspfaw9rbjwq0433pmm": "2026-12-05",
+  "astrocade.com/games/salami-to-slice/01m8e1k7k6mw74h3q06adq1mry": "2026-12-06",
+  "astrocade.com/games/gold-road/01m4g9ptcj4pdzq7t2f1gm2dqf": "2026-12-06",
+  "astrocade.com/games/skyward-isles-the-golden-voyage/01m6way4xqaw4khznzmkkz96yc": "2026-12-06"
  }
 }
