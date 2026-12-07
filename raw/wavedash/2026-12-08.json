@@ -1,0 +1,25 @@
+{
+ "date": "2026-12-08",
+ "channel": "wavedash",
+ "count": 1,
+ "passed": 0,
+ "error": "",
+ "leads": [
+  {
+   "channel": "wavedash",
+   "title": "SumbaSurf",
+   "url": "https://wavedash.com/games/sumbasurf",
+   "key": "wavedash.com/games/sumbasurf",
+   "source_url": "https://wavedash.com/",
+   "metrics": {
+    "wavedash_rank": 1,
+    "wavedash_playing": 96,
+    "chart_new_entry": false
+   },
+   "published": "",
+   "ai_hint": "",
+   "desc": "",
+   "passes": false
+  }
+ ]
+}
