@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "keys": [
-  "astrocade.com/games/tnt-world/01m8dsc3h6nt2fyyfgmh7km6aa",
-  "astrocade.com/games/slay-stream/01m6kb2a6f1an5phbtn5dr3byp",
-  "astrocade.com/games/1-dive-deeper/01m7ycc61c1qgd8garhyzqntnb",
-  "astrocade.com/games/giant-salami-pizza-factory/01m8e1mnaqjnc3gvp23pdmeb0a",
-  "astrocade.com/games/police-life-rp/01m6vfc4vp5201jdt3eg2r5r9w",
-  "astrocade.com/games/what-if-doomsday-survival/01m5ey4fjrdpmxe2zvbqmtae0s",
-  "astrocade.com/games/skiteels-master/01m90p84bwxj8h13ywpz3dj6vb",
-  "astrocade.com/games/pani-puri-cooking-creator/01m68y5n6azb6jj0zaz76ayyvp",
+  "astrocade.com/games/minecraft-warfare/01m90379dm73bxcn6tdezdb37b",
+  "astrocade.com/games/ape-city-egg-evolution/01m98c09pcyb5ar2f7b0fxyf8p",
   "astrocade.com/games/cupcake-master/01m8jxf9360yvqb2t50n5rrkxe",
-  "astrocade.com/games/fruit-hero-simulator/01m88meaqc4380gnxb90cz0w4q",
-  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+  "astrocade.com/games/meat-converter-pizza/01m86kx2mpqv2nf8jbhc5mcv6w",
+  "astrocade.com/games/skiteels-master/01m90p84bwxj8h13ywpz3dj6vb",
+  "astrocade.com/games/chess-play/01kyk65h0vkgy4mp1jgxvx1jeb",
+  "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
+  "astrocade.com/games/1-muscle-per-step/01m93yftdp2g209xfts5td8q90",
+  "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
+  "astrocade.com/games/billionaire-sheru-bhai/01m8hfh1ycjf6zbjww0b7w78wp",
+  "astrocade.com/games/ninja-warriors-hidden-village/01m8dr3qez8j4yt72hswch278g",
+  "astrocade.com/games/free-fire-india/01m7wr4farrqs33f94xjc11b5h",
+  "astrocade.com/games/sky-guard-beach-rescue/01m72pbpq53msmg5359tzv1vff",
   "astrocade.com/games/the-last-look/01m8xvdhhq1zc4xz22qd87sa0h",
-  "astrocade.com/games/parrypip/01m5qw9bpt58yprdkj87s09k3z",
-  "astrocade.com/games/beach-lifeguard/01m572227gm9tt5ry2fnzp0b88",
-  "astrocade.com/games/chess-3d/01m7w01sg4yxptebf738bw0vgc",
-  "astrocade.com/games/dune-interceptor-border-force/01m7amvnp3wd0nncgseng1c26q",
-  "astrocade.com/games/squid-game-with-your-girlfriend/01m7n081n9trh8r786gb3jvbfr",
-  "astrocade.com/games/my-store-mall-simulator/01m898mheq95vw0qjs3x6pk9vj",
-  "astrocade.com/games/steal-a-pokémon/01m7d5m91yrkg1sn5tc8myg98w",
-  "astrocade.com/games/moms-lockdown-snapshot-mystery/01m92rg5e9xsm1z2pvrghg96ze"
+  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+  "astrocade.com/games/huiyaan-water-park-3d/01m5z5jbb9k7grs9x3vn0019qp",
+  "astrocade.com/games/crash-the-plane/01m8a14yv8zk7fby6t78fx8vzr",
+  "astrocade.com/games/fruit-hero-simulator/01m88meaqc4380gnxb90cz0w4q",
+  "astrocade.com/games/mine-cart-jam/01m5xes4mc7dsydcnh9r0tkzky",
+  "astrocade.com/games/snowball-rush-frozen-race/01m6kbgjcva3a0fn4k63bvt0ax"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -158,6 +158,9 @@
   "astrocade.com/games/giant-salami-pizza-factory/01m8e1mnaqjnc3gvp23pdmeb0a": "2026-12-08",
   "astrocade.com/games/police-life-rp/01m6vfc4vp5201jdt3eg2r5r9w": "2026-12-08",
   "astrocade.com/games/the-last-look/01m8xvdhhq1zc4xz22qd87sa0h": "2026-12-08",
-  "astrocade.com/games/chess-3d/01m7w01sg4yxptebf738bw0vgc": "2026-12-08"
+  "astrocade.com/games/chess-3d/01m7w01sg4yxptebf738bw0vgc": "2026-12-08",
+  "astrocade.com/games/chess-play/01kyk65h0vkgy4mp1jgxvx1jeb": "2026-12-09",
+  "astrocade.com/games/crash-the-plane/01m8a14yv8zk7fby6t78fx8vzr": "2026-12-09",
+  "astrocade.com/games/snowball-rush-frozen-race/01m6kbgjcva3a0fn4k63bvt0ax": "2026-12-09"
  }
 }

@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-09",
+ "channel": "spawn",
+ "count": 20,
+ "passed": 0,
+ "error": "",
+ "leads": [
+  {
+   "channel": "spawn",
+   "title": "UNDERGROUND WARFARE",
+   "url": "https://www.spawn.co/@retro/underground-warfare",
+   "key": "spawn.co/@retro/underground-warfare",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 1,
+    "spawn_plays": 489052,
+    "spawn_likes": 8944,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-31",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "The free underground rapper web game. Nettspend, Nine Vicious, Xaviersobased, Tezzus, Osamason and 40+ more rappers fight it out with guns, fists and finishers, online in your browser.",
+   "image": "https://spawnfile.io/dev/character-assets/1793816087834-og-image-6f0dfb55-39d4-497b-acef-57184e95750c-1793816087833.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Escape from Stranglethorn",
+   "url": "https://www.spawn.co/@izkimar/escape-from-stranglethorn",
+   "key": "spawn.co/@izkimar/escape-from-stranglethorn",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 2,
+    "spawn_plays": 95641,
+    "spawn_likes": 628,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-23",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You venture into Stranglethorn's jungle with nine Human classes, gathering valuables and facing fierce enemies. Survive the extraction ritual and haul your treasure back to Booty Bay.",
+   "image": "https://spawnfile.io/dev/character-assets/1792797109042-og-image-62a36fb8-f014-4d5b-a73c-c57c9e6c6307-1792797109041.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Chimera Vocal Synth",
+   "url": "https://www.spawn.co/@smallzero/chimera-vocal-synth",
+   "key": "spawn.co/@smallzero/chimera-vocal-synth",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 3,
+    "spawn_plays": 23994,
+    "spawn_likes": 553,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-11",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You sculpt a living voice instrument with five distinct modes. Play notes, speak words, sing melodies, beatbox rhythms, or discover the animal voices hidden inside the chimera.",
+   "image": "https://spawnfile.io/dev/character-assets/1794373463537-og-image-08baa834-ac70-4314-80d6-3057bfa168fa-1794373463537.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Fabling Park",
+   "url": "https://www.spawn.co/@smallzero/fabling-park",
+   "key": "spawn.co/@smallzero/fabling-park",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 4,
+    "spawn_plays": 11886,
+    "spawn_likes": 326,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-31",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're the owner of Fabling Park, a magical zoo where you fence habitats, adopt 40 original creatures called Fablings, hire staff, and keep guests smiling.",
+   "image": "https://spawnfile.io/dev/character-assets/1793499782325-og-image-d9e0564d-f04e-4d83-b1a9-9210dc72da7e-1793499782325.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "League of Spawn",
+   "url": "https://www.spawn.co/@izkimar/league-of-spawn",
+   "key": "spawn.co/@izkimar/league-of-spawn",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 5,
+    "spawn_plays": 14584,
+    "spawn_likes": 316,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-05",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Lead your squad across the sky-mesa in this third-person MOBA. Aim every spell, push three lanes toward the enemy Nexus, and claim victory through teamwork and skill.",
+   "image": "https://spawnfile.io/dev/character-assets/1791233923073-og-image-375ad8f6-9902-4a36-8886-ab4db2995ece-1791233923073.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Diablo Survivors",
+   "url": "https://www.spawn.co/@izkimar/diablo-survivors",
+   "key": "spawn.co/@izkimar/diablo-survivors",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 6,
+    "spawn_plays": 7176,
+    "spawn_likes": 231,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-20",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You pick a hero at the campfire and step through the portal into a relentless horde. Dodge, cast, and claim blessings as the dead close in—can you survive until Andariel rises at 7:00?",
+   "image": "https://spawnfile.io/dev/character-assets/1792535542419-og-image-499b35bb-5ef2-48ea-8a2b-622a36938b43-1792535542419.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Small Magic",
+   "url": "https://www.spawn.co/@leon/small-magic",
+   "key": "spawn.co/@leon/small-magic",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 7,
+    "spawn_plays": 5508,
+    "spawn_likes": 205,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-28",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're a retired wizard in a painted meadow with fire, frost, black holes, and time itself at your fingertips. Topple towers, freeze lakes, cut mountains in half—nothing stops your magic.",
+   "image": "https://spawnfile.io/dev/character-assets/1795880212540-og-image-d74c0ef4-61d6-4278-bf24-616e22faf081-1795880212540.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Steal an Egg",
+   "url": "https://www.spawn.co/@stranger4ever95/steal-an-egg",
+   "key": "spawn.co/@stranger4ever95/steal-an-egg",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 8,
+    "spawn_plays": 3276,
+    "spawn_likes": 176,
+    "chart_new_entry": false
+   },
+   "published": "2026-09-28",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Sprint across a toy-brick field to snatch eggs from nests, dash back to safety before guardians catch you, and hatch your haul into adorable companions.",
+   "image": "https://spawnfile.io/dev/character-assets/1794997747926-og-image-3e0daa85-ab3a-48e2-bae4-3898a87c97a7-1794997747926.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Block Summit",
+   "url": "https://www.spawn.co/@saratogaxp/block-summit",
+   "key": "spawn.co/@saratogaxp/block-summit",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 9,
+    "spawn_plays": 445,
+    "spawn_likes": 153,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-17",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You are one red block ascending ten pixel worlds—from frozen peaks to the burning mountain, crystal caves to the void itself.",
+   "image": "https://spawnfile.io/dev/character-assets/1794929255716-og-image-d8717abd-c555-42fc-9914-1df537f2ffd4-1794929255716.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Orrow",
+   "url": "https://www.spawn.co/@j/orrow",
+   "key": "spawn.co/@j/orrow",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 10,
+    "spawn_plays": 6927,
+    "spawn_likes": 144,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-29",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You saddle your steed and ride into a waiting darkness, following salt roads and deepwood paths toward something that has been watching. Every hoof-fall echoes with dread and purpose.",
+   "image": "https://spawnfile.io/dev/character-assets/1795920964293-og-image-6c5d8e54-2e04-4636-b7d9-0125a44f3cfb-1795920964293.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "DIE AGAIN",
+   "url": "https://www.spawn.co/@yisus/die-again",
+   "key": "spawn.co/@yisus/die-again",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 11,
+    "spawn_plays": 1413,
+    "spawn_likes": 143,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-13",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "150 salas troll. Un ninja canijo, una puerta y un contador de muertes que te pierde el respeto.",
+   "image": "https://spawnfile.io/dev/character-assets/1794582280031-og-image-e09bd079-1df6-4841-822e-f2404301c218-1794582280031.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "MOG",
+   "url": "https://www.spawn.co/@robot/mog",
+   "key": "spawn.co/@robot/mog",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 12,
+    "spawn_plays": 12377,
+    "spawn_likes": 127,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-11",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Meet challengers in the tournament lobby, step through the great gate, and throw hands in the ring. Master combo chains, break shields, and claim victory against rivals and CPU opponents.",
+   "image": "https://spawnfile.io/dev/character-assets/1791738791176-og-image-75a210c7-b02a-46fd-b6e8-e6f1e0aacd40-1791738791176.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Win7 Simulator",
+   "url": "https://www.spawn.co/@bigyahu/win7-simulator",
+   "key": "spawn.co/@bigyahu/win7-simulator",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 13,
+    "spawn_plays": 3353,
+    "spawn_likes": 124,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-22",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're back at a 2009 Windows 7 desktop, complete with a working file system, classic apps, and all the digital clutter you remember.",
+   "image": "https://spawnfile.io/dev/character-assets/1792677731367-og-image-0580e2b8-e10c-4145-b509-de14ab8fcaeb-1792677731367.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Shogun’s Fate",
+   "url": "https://www.spawn.co/@poisoncode/shogun-s-fate",
+   "key": "spawn.co/@poisoncode/shogun-s-fate",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 14,
+    "spawn_plays": 76259,
+    "spawn_likes": 119,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-26",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You build, recruit, and wage war across a living feudal empire. Every decision—from resource management to military strategy—shapes your path to becoming shogun.",
+   "image": "https://spawnfile.io/dev/character-assets/1793037946582-og-image-62e3a4b6-404d-4567-b233-2ac2b2ef5931-1793037946582.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "GLINT",
+   "url": "https://www.spawn.co/@fracture/glint",
+   "key": "spawn.co/@fracture/glint",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 15,
+    "spawn_plays": 2177,
+    "spawn_likes": 113,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-25",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "A CS + CoD style blocky FPS. Pick an operator, build your class and fight for the shard: Shard Cashout, TDM, FFA, Gun Game, Ranked and Bots Only. Level up, prestige, grind camos and unlock skins.",
+   "image": "https://spawnfile.io/dev/character-assets/1796468497495-og-image-47a181be-0310-40c8-ba28-d2f83b311665-1796468497494.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Spawn Turismo",
+   "url": "https://www.spawn.co/@kevin/spawn-turismo",
+   "key": "spawn.co/@kevin/spawn-turismo",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 16,
+    "spawn_plays": 5473,
+    "spawn_likes": 107,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-16",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're behind the wheel of a Porsche 911 GT3 RS on a winding 2.4 km hillside circuit. Chase the clock in Time Trial to beat your best lap, or race the grid in multiplayer and cross the line first.",
+   "image": "https://spawnfile.io/dev/character-assets/1792181547344-og-image-b2de56e1-8752-4467-b28e-883432465457-1792181547344.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Flickshot",
+   "url": "https://www.spawn.co/@yuidev/flickshot",
+   "key": "spawn.co/@yuidev/flickshot",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 17,
+    "spawn_plays": 2943,
+    "spawn_likes": 106,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-16",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're locked in a fast arena where every headshot counts. Climb the ranked ladder, chase your best score, and prove your aim against players and bots who never stop moving.",
+   "image": "https://spawnfile.io/dev/character-assets/1792162289358-og-image-7bce5421-8c6e-4d12-ac5f-a44be22a23b0-1792162289357.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Man vs Many",
+   "url": "https://www.spawn.co/@op_nico_main/man-vs-many",
+   "key": "spawn.co/@op_nico_main/man-vs-many",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 18,
+    "spawn_plays": 1469,
+    "spawn_likes": 96,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-12",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're pinned to a cabin roof with five bullets and a horde closing in. Loot the fallen, craft better weapons, and hold your ground against the endless infected.",
+   "image": "https://spawnfile.io/dev/character-assets/1794506240475-og-image-60ffd282-9b63-4463-a574-51b851dc7e08-1794506240475.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "PHỐ CÓ HẸN",
+   "url": "https://www.spawn.co/@lukasgame/pho-co-hen",
+   "key": "spawn.co/@lukasgame/pho-co-hen",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 19,
+    "spawn_plays": 1945,
+    "spawn_likes": 89,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-21",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You step out into Hanoi's old quarter streets to meet someone new, grab coffee, share a meal, and create memories together. Every encounter becomes a story you choose to keep or share with the city.",
+   "image": "https://spawnfile.io/dev/character-assets/1795473005524-og-image-5bc18465-6843-428a-9d06-36a19a6ac0e4-1795473005524.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Counter Flame",
+   "url": "https://www.spawn.co/@enixs228567/counter-flame",
+   "key": "spawn.co/@enixs228567/counter-flame",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 20,
+    "spawn_plays": 1967,
+    "spawn_likes": 87,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-28",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're a counter-terrorist or terrorist locked in tactical 5v5 combat across iconic maps. Buy weapons, coordinate with your team, and execute the perfect strategy—every round counts.",
+   "image": "https://spawnfile.io/dev/character-assets/1793211646414-og-image-a98b9b79-6ac7-43d7-a949-48d620224221-1793211646414.webp",
+   "passes": false
+  }
+ ]
+}
