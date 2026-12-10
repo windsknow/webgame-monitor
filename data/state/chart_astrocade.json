@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "keys": [
-  "astrocade.com/games/minecraft-billionaire-toyhouse/01m92y7xq6k6ajgb9rd88d79t6",
-  "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
-  "astrocade.com/games/meat-pizza-tycoon/01m9148jh262knncy9msb2zhvg",
+  "astrocade.com/games/cycling-simulator/01kx5e628vfsws961y0wv0cj69",
+  "astrocade.com/games/minecraft-warfare/01m90379dm73bxcn6tdezdb37b",
+  "astrocade.com/games/giant-salami-pizza-factory/01m8e1mnaqjnc3gvp23pdmeb0a",
+  "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
   "astrocade.com/games/cupcake-master/01m8jxf9360yvqb2t50n5rrkxe",
-  "astrocade.com/games/skiteels-master/01m90p84bwxj8h13ywpz3dj6vb",
-  "astrocade.com/games/ape-city-egg-evolution/01m98c09pcyb5ar2f7b0fxyf8p",
-  "astrocade.com/games/draw-soccer/01m7z0vjr02ewwtczbw2fv2t86",
-  "astrocade.com/games/chess-play/01kyk65h0vkgy4mp1jgxvx1jeb",
-  "astrocade.com/games/crash-the-plane/01m8a14yv8zk7fby6t78fx8vzr",
-  "astrocade.com/games/the-great-snow-heist/01m78qphk1z3e57vh7n6dnq5jd",
-  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
-  "astrocade.com/games/web-city-ultimate-3d/01m5szng54ms0nf73z24kzp5j3",
-  "astrocade.com/games/superpower-hunter/01m8vqb2m9g9kr7r700e7txdtj",
+  "astrocade.com/games/red-suit-hero/01m7qj43ezjaeatywd8t9b2cvw",
+  "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
+  "astrocade.com/games/home-restoration-3d-wash-flip/01m8nad8n50ftasqn5nq5fs7dh",
+  "astrocade.com/games/snowball-rush-3d/01m7ah6aq74q5kz52nq2vgwy83",
   "astrocade.com/games/hole-io-halloween/01m5y4xnfg4rgwgtyv3wmqcfdm",
-  "astrocade.com/games/matchy-fruits/01kpcss7k373ghkhee1r9skakg",
-  "astrocade.com/games/tile-farm-tycoon/01kg7n2mqtaxnsp37p45bdq2ra",
-  "astrocade.com/games/desi-village-tractor/01m8e5qmqkms2k3p97nwmzzg7q",
-  "astrocade.com/games/life-guard-rescue/01m6s7hckh7rwe7jqpsbn7ebpn",
-  "astrocade.com/games/bunny-companion/01m6wtzr7frac5h5v63da04n3n",
-  "astrocade.com/games/astro-mayhem-ultimate-mod-simulator/01m8vhg5gr1hngjq126rzv63zt"
+  "astrocade.com/games/crash-the-plane/01m8a14yv8zk7fby6t78fx8vzr",
+  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+  "astrocade.com/games/speed-halloween-keyboard-escape/01m52ssbdp80pccg3t14g0hdbn",
+  "astrocade.com/games/skiteels-master/01m90p84bwxj8h13ywpz3dj6vb",
+  "astrocade.com/games/squid-game-survival/01m8r5qf30xqweyys54as7rxr4",
+  "astrocade.com/games/chess-play/01kyk65h0vkgy4mp1jgxvx1jeb",
+  "astrocade.com/games/face-cleaning-tycoon/01m3pbewfzn6fhnm9x98q3yajp",
+  "astrocade.com/games/mall-of-america-shopping-date/01m819awnp6dzgtygz5c8xs5zv",
+  "astrocade.com/games/ronaldo-car-vs-sunil-chhetri-car/01m8tvsc76s1s8m95b3av41c32",
+  "astrocade.com/games/brick-breaker/01kg4zc225qhmgwr1asz5zd58y"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -168,6 +168,8 @@
   "astrocade.com/games/ape-city-egg-evolution/01m98c09pcyb5ar2f7b0fxyf8p": "2026-12-10",
   "astrocade.com/games/draw-soccer/01m7z0vjr02ewwtczbw2fv2t86": "2026-12-10",
   "astrocade.com/games/matchy-fruits/01kpcss7k373ghkhee1r9skakg": "2026-12-10",
-  "astrocade.com/games/tile-farm-tycoon/01kg7n2mqtaxnsp37p45bdq2ra": "2026-12-10"
+  "astrocade.com/games/tile-farm-tycoon/01kg7n2mqtaxnsp37p45bdq2ra": "2026-12-10",
+  "astrocade.com/games/home-restoration-3d-wash-flip/01m8nad8n50ftasqn5nq5fs7dh": "2026-12-11",
+  "astrocade.com/games/speed-halloween-keyboard-escape/01m52ssbdp80pccg3t14g0hdbn": "2026-12-11"
  }
 }

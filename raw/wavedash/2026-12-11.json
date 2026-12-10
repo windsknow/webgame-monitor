@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-11",
+ "channel": "wavedash",
+ "count": 2,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "wavedash",
+   "title": "SumbaSurf",
+   "url": "https://wavedash.com/games/sumbasurf",
+   "key": "wavedash.com/games/sumbasurf",
+   "source_url": "https://wavedash.com/",
+   "metrics": {
+    "wavedash_rank": 1,
+    "wavedash_playing": 129,
+    "chart_new_entry": false
+   },
+   "published": "",
+   "ai_hint": "",
+   "desc": "",
+   "passes": false
+  },
+  {
+   "channel": "wavedash",
+   "title": "Blockrz",
+   "url": "https://wavedash.com/games/blockrz",
+   "key": "wavedash.com/games/blockrz",
+   "source_url": "https://wavedash.com/",
+   "metrics": {
+    "wavedash_rank": 2,
+    "wavedash_playing": 3,
+    "chart_new_entry": true
+   },
+   "published": "",
+   "ai_hint": "",
+   "desc": "",
+   "passes": true
+  }
+ ]
+}

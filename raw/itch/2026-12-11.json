@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-11",
+ "channel": "itch",
+ "count": 36,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "itch",
+   "title": "SKINATOR - Official Demo",
+   "url": "https://glowtoxgames.itch.io/skinator",
+   "key": "glowtoxgames.itch.io/skinator",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 1,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-04-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Harvest body parts. Create brutal combos."
+  },
+  {
+   "channel": "itch",
+   "title": "Love is Everywhere",
+   "url": "https://xlyph.itch.io/love-is-everywhere",
+   "key": "xlyph.itch.io/love-is-everywhere",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 2,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-08-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A boy's love story in an Earthquake (Educative  game of how to approach this kind of emergencies)"
+  },
+  {
+   "channel": "itch",
+   "title": "Dark Cards of Candlewood",
+   "url": "https://joystickventures.itch.io/candlewood",
+   "key": "joystickventures.itch.io/candlewood",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 3,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2025-04-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Card battler with the soul of a JRPG ⚔️"
+  },
+  {
+   "channel": "itch",
+   "title": "The Last Court: A Dragon Age Adaptation",
+   "url": "https://datlc.itch.io/the-last-court",
+   "key": "datlc.itch.io/the-last-court",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 4,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2025-08-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "You are the ruler of Serault, an eccentric fiefdom at the farthest ends of Orlais."
+  },
+  {
+   "channel": "itch",
+   "title": "Twisty Infinity",
+   "url": "https://soodarong.itch.io/twisty-infinity",
+   "key": "soodarong.itch.io/twisty-infinity",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 5,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-11-05",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Buy a twisty puzzle, watch it solve itself, and keep going until the cubes fill the universe."
+  },
+  {
+   "channel": "itch",
+   "title": "M.U.P.P.E.T",
+   "url": "https://ajaxdoesshit.itch.io/muppet",
+   "key": "ajaxdoesshit.itch.io/muppet",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 6,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-11-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Always Theirs"
+  },
+  {
+   "channel": "itch",
+   "title": "The Evertree Must Live",
+   "url": "https://thefoxknocks.itch.io/the-evertree-must-live",
+   "key": "thefoxknocks.itch.io/the-evertree-must-live",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 7,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-12-03",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Gather during the day. Battle during the night. A gnorp-like idler/incremental game."
+  },
+  {
+   "channel": "itch",
+   "title": "Vanguard Monsters",
+   "url": "https://jaysgame.itch.io/vanguard-monsters",
+   "key": "jaysgame.itch.io/vanguard-monsters",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 8,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-12-08"
+   },
+   "published": "2021-09-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Roguelite autobattler where you train and evolve a party of monsters to repel the invading forces of the Void."
+  },
+  {
+   "channel": "itch",
+   "title": "Human Kinetics.",
+   "url": "https://masonyaboi.itch.io/human-kinetics",
+   "key": "masonyaboi.itch.io/human-kinetics",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 9,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-10-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A Ragdoll Physics Sim."
+  },
+  {
+   "channel": "itch",
+   "title": "✨ Foxes: Heads & Tails✨",
+   "url": "https://solroo.itch.io/foxes-heads-tails",
+   "key": "solroo.itch.io/foxes-heads-tails",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 10,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2025-01-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A foxy coinflip simulator, try to get the most foxes!"
+  },
+  {
+   "channel": "itch",
+   "title": "Dead Weight",
+   "url": "https://whisper-game.itch.io/dead-weight",
+   "key": "whisper-game.itch.io/dead-weight",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 11,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-09"
+   },
+   "published": "2022-03-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Clean the Carpet",
+   "url": "https://2druin.itch.io/clean-the-carpet",
+   "key": "2druin.itch.io/clean-the-carpet",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 12,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Start with a toothbrush, trade dust for better gear, and clean one ridiculously long carpet"
+  },
+  {
+   "channel": "itch",
+   "title": "KemoGemo!",
+   "url": "https://beryl8027.itch.io/kemogemo",
+   "key": "beryl8027.itch.io/kemogemo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 13,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-12-08"
+   },
+   "published": "2026-09-03",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "This is a puzzle game where you combine and upgrade items to advance your character's level."
+  },
+  {
+   "channel": "itch",
+   "title": "Super Idle Chess",
+   "url": "https://intiti.itch.io/super-idle-chess",
+   "key": "intiti.itch.io/super-idle-chess",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 14,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Incremental Cozy Game"
+  },
+  {
+   "channel": "itch",
+   "title": "Finding Forever: Million Reads Puzzle",
+   "url": "https://aishatugali.itch.io/finding-forever-million-reads-puzzle",
+   "key": "aishatugali.itch.io/finding-forever-million-reads-puzzle",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 15,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Only real Finding Forever fans will crack this one."
+  },
+  {
+   "channel": "itch",
+   "title": "The Wormchelor: A Dating Show for Worms",
+   "url": "https://meiri.itch.io/the-wormchelor",
+   "key": "meiri.itch.io/the-wormchelor",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 16,
+    "itch_days_on_chart": 9,
+    "itch_first_on_chart": "2026-12-01"
+   },
+   "published": "2026-11-27",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Romance 5 wormchelors in this worm dating show simulator!"
+  },
+  {
+   "channel": "itch",
+   "title": "Tiny Worlds Under Glass",
+   "url": "https://okhhen.itch.io/tiny-worlds-under-glass",
+   "key": "okhhen.itch.io/tiny-worlds-under-glass",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 17,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A cozy pixel-art idle game about growing tiny glass worlds, one leaf at a time."
+  },
+  {
+   "channel": "itch",
+   "title": "Pet Sitter Escape",
+   "url": "https://singularitylabs.itch.io/pet-sitter-escape",
+   "key": "singularitylabs.itch.io/pet-sitter-escape",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 18,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The parrot stole the key. Escape the house of very strange pets."
+  },
+  {
+   "channel": "itch",
+   "title": "ScribbleGP",
+   "url": "https://rcatmu.itch.io/scribblegp",
+   "key": "rcatmu.itch.io/scribblegp",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 19,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Top-down Formula racing on a squared notebook page. Up to 4 players on one screen, plus a slot car mode."
+  },
+  {
+   "channel": "itch",
+   "title": "Simulate Cultivation: From Beggar to World Creation",
+   "url": "https://snowarc.itch.io/simulate-cultivation-from-beggar-to-world-creation",
+   "key": "snowarc.itch.io/simulate-cultivation-from-beggar-to-world-creation",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 20,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Gift-Wrap the Moon",
+   "url": "https://hiennguyen-tth.itch.io/gift-wrap-the-moon",
+   "key": "hiennguyen-tth.itch.io/gift-wrap-the-moon",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 21,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Swipe ribbons around the Moon until all 37,936,000 km² are wrapped, with elves, reindeer and comets helping."
+  },
+  {
+   "channel": "itch",
+   "title": "Candy Mountain",
+   "url": "https://peatstack.itch.io/candy-mountain",
+   "key": "peatstack.itch.io/candy-mountain",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 22,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-11-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Eat a mountain. All of it. Start with one Chompling, end with over a hundred of them. Free browser demo."
+  },
+  {
+   "channel": "itch",
+   "title": "Motosierra",
+   "url": "https://siaarg.itch.io/motosierra",
+   "key": "siaarg.itch.io/motosierra",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 23,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Sos el Presidente. Tenés una motosierra. ¿Llegás a los 3 años de gobierno?"
+  },
+  {
+   "channel": "itch",
+   "title": "Captain Denys: Final Approach",
+   "url": "https://captaindenys.itch.io/captain-denys-final-approach",
+   "key": "captaindenys.itch.io/captain-denys-final-approach",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 24,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Master the approach. Earn your wings. Become a legend."
+  },
+  {
+   "channel": "itch",
+   "title": "One More Launch",
+   "url": "https://feliperfeit0.itch.io/one-more-launch",
+   "key": "feliperfeit0.itch.io/one-more-launch",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 25,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A garage rocket, a stubborn grandpa, and 400 km to the Space Station."
+  },
+  {
+   "channel": "itch",
+   "title": "UNSEALED: The Living Vault",
+   "url": "https://mgcraft1765-droid.itch.io/unsealed-the-living-vault",
+   "key": "mgcraft1765-droid.itch.io/unsealed-the-living-vault",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 26,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Crack cursed locks, risk the inner core, and uncover what's trapped inside."
+  },
+  {
+   "channel": "itch",
+   "title": "Tear It Down",
+   "url": "https://game-mastery.itch.io/tear-it-down",
+   "key": "game-mastery.itch.io/tear-it-down",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 27,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Gullrock Light",
+   "url": "https://lanternbaygames.itch.io/gullrock-light",
+   "key": "lanternbaygames.itch.io/gullrock-light",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 28,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Keep the lamp turning, guide ships through the night, and grow a little harbor town. A cozy idle game."
+  },
+  {
+   "channel": "itch",
+   "title": "Push the Front",
+   "url": "https://k3alkos.itch.io/push-the-front",
+   "key": "k3alkos.itch.io/push-the-front",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 29,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Take the trenches one burrow at a time, then storm the horde's nest."
+  },
+  {
+   "channel": "itch",
+   "title": "Every Castle Needs a Wizard",
+   "url": "https://merkgames.itch.io/every-castle-needs-a-wizard",
+   "key": "merkgames.itch.io/every-castle-needs-a-wizard",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 30,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-06",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Pachinko inspired roguelite. Craft your balls"
+  },
+  {
+   "channel": "itch",
+   "title": "Antfection",
+   "url": "https://demf-studios.itch.io/antfection",
+   "key": "demf-studios.itch.io/antfection",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 31,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Infect the insect world, one colony at a time. A free incremental game about a fungal swarm."
+  },
+  {
+   "channel": "itch",
+   "title": "VibeCode Tycoon",
+   "url": "https://chek1t.itch.io/vibecode-tycoon",
+   "key": "chek1t.itch.io/vibecode-tycoon",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 32,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Island watching",
+   "url": "https://marina-sunny-girl.itch.io/island-watching",
+   "key": "marina-sunny-girl.itch.io/island-watching",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 33,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-10"
+   },
+   "published": "2026-04-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Find hidden objects on cozy islands"
+  },
+  {
+   "channel": "itch",
+   "title": "Ten Thousand Rebirths - The Cultivation Game (Demo)",
+   "url": "https://xkaneto.itch.io/ten-thousand-rebirths-the-cultivation-game",
+   "key": "xkaneto.itch.io/ten-thousand-rebirths-the-cultivation-game",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 34,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Free browser demo of an incremental clicker. Cultivate through all seven realms, then be reborn into a new sect."
+  },
+  {
+   "channel": "itch",
+   "title": "Snail Rush",
+   "url": "https://xymoxy.itch.io/snail-rush",
+   "key": "xymoxy.itch.io/snail-rush",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 35,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-05",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Start as a snail, end at light speed: 100 levels, 100 characters, 4 worlds."
+  },
+  {
+   "channel": "itch",
+   "title": "ATOMGRAD-12",
+   "url": "https://wiggyb.itch.io/atomgrad-12",
+   "key": "wiggyb.itch.io/atomgrad-12",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 36,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-11"
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A bleak 16-bit incremental game about running a Soviet nuclear reactor."
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "keys": [
   "spawn.co/@retro/underground-warfare",
   "spawn.co/@izkimar/escape-from-stranglethorn",
@@ -10,18 +10,18 @@
   "spawn.co/@izkimar/diablo-survivors",
   "spawn.co/@leon/small-magic",
   "spawn.co/@stranger4ever95/steal-an-egg",
-  "spawn.co/@saratogaxp/block-summit",
   "spawn.co/@j/orrow",
+  "spawn.co/@saratogaxp/block-summit",
   "spawn.co/@yisus/die-again",
   "spawn.co/@bigyahu/win7-simulator",
   "spawn.co/@poisoncode/shogun-s-fate",
   "spawn.co/@robot/mog",
   "spawn.co/@fracture/glint",
-  "spawn.co/@kevin/spawn-turismo",
   "spawn.co/@yuidev/flickshot",
-  "spawn.co/@op_nico_main/man-vs-many",
   "spawn.co/@j/the-long-road",
-  "spawn.co/@lukasgame/pho-co-hen"
+  "spawn.co/@kevin/spawn-turismo",
+  "spawn.co/@b4157742/lucky-dragon-fishing",
+  "spawn.co/@op_nico_main/man-vs-many"
  ],
  "seen": {
   "spawn.co/@tiger/dust-2-dm": "2026-11-12",
@@ -55,6 +55,7 @@
   "spawn.co/@leon/small-magic": "2026-12-05",
   "spawn.co/@j/orrow": "2026-12-06",
   "spawn.co/@enixs228567/counter-flame": "2026-12-08",
-  "spawn.co/@j/the-long-road": "2026-12-10"
+  "spawn.co/@j/the-long-road": "2026-12-10",
+  "spawn.co/@b4157742/lucky-dragon-fishing": "2026-12-11"
  }
 }
