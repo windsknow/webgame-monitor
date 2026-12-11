@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-12",
+ "channel": "fable52",
+ "count": 5,
+ "passed": 2,
+ "error": "",
+ "leads": [
+  {
+   "channel": "fable52",
+   "title": "Saltline",
+   "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "key": "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "source_url": "https://fable52.games/play/saltline-fable-5-2-fps",
+   "metrics": {
+    "fable52_plays": 8244,
+    "fable52_featured": true,
+    "x_views": 4302522,
+    "github_stars": 276,
+    "hn_points": 71,
+    "hn_comments": 90,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-20",
+   "ai_hint": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback",
+   "desc": "The original one-prompt FPS: cut three uplink relays in a rainy container port while drones and robot dogs hunt you.",
+   "image": "https://fable52.games/thumbs/saltline-fable-5-2-fps.jpg",
+   "author": "Felix Rieseberg",
+   "author_url": "https://x.com/felixrieseberg/status/2119925633564463609",
+   "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+   "topics": [
+    "3D FPS",
+    "Three.js",
+    "WebGL",
+    "Web Audio API",
+    "Procedural",
+    "Single File"
+   ],
+   "mirror_url": "https://realcodebear.github.io/saltline-fable-5.2/",
+   "origin": {
+    "how": "作者帖子里的链接",
+    "x": "https://x.com/felixrieseberg/status/2119925633564463609",
+    "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+    "hn": "https://news.ycombinator.com/item?id=50444850",
+    "x_text": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback.\n\nEverything in this game is from scratch: models, sounds, textures. ~$550 at API pricing, ~2.7M output and 445M input tokens, heavily cached. Took 8 hours!\n\nPlay it here: https://claude.ai/artifact/BGY1SztrAYcJQHSsnHH",
+    "x_kind": "author"
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "广州漂移",
+   "url": "https://zhgarylu.github.io/everyday-game/",
+   "key": "zhgarylu.github.io/everyday-game",
+   "source_url": "https://fable52.games/play/gz-drift",
+   "metrics": {
+    "fable52_plays": 177,
+    "fable52_featured": false,
+    "github_stars": 4,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-15",
+   "ai_hint": "所有网页小游戏全部由 Claude Fable 5.2 制作，打开就能玩",
+   "desc": "Deliver takeout across a rainy Guangzhou on an e-scooter: thread the ring road, drift for tips, and keep the soup in the box.",
+   "image": "https://fable52.games/thumbs/gz-drift.jpg",
+   "author": "zhgarylu",
+   "author_url": "https://github.com/zhgarylu",
+   "repo": "https://github.com/zhgarylu/everyday-game",
+   "topics": [
+    "Racing",
+    "3D",
+    "Three.js",
+    "Driving",
+    "中文"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/zhgarylu/everyday-game",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "HOLLOWCORE",
+   "url": "https://kevintngo.github.io/hollowcore/",
+   "key": "kevintngo.github.io/hollowcore",
+   "source_url": "https://fable52.games/play/hollowcore",
+   "metrics": {
+    "fable52_plays": 19,
+    "fable52_featured": false,
+    "github_stars": 87,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-09",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Fable 5.2 + Claude Opus 5.5 制作",
+   "desc": "Go nine floors down under a drowned city as Rin, clear each floor's lockdowns and shoot your way to the core that keeps it flooded.",
+   "image": "https://fable52.games/thumbs/hollowcore.jpg",
+   "author": "Kevin Ngo",
+   "author_url": "https://github.com/kevintngo",
+   "repo": "https://github.com/kevintngo/hollowcore",
+   "topics": [
+    "Shooter",
+    "Twin-stick",
+    "Roguelite",
+    "Anime",
+    "Three.js"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/kevintngo/hollowcore",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": true
+  },
+  {
+   "channel": "fable52",
+   "title": "The Last Lantern",
+   "url": "https://kevintngo.github.io/last-lantern/",
+   "key": "kevintngo.github.io/last-lantern",
+   "source_url": "https://fable52.games/play/last-lantern",
+   "metrics": {
+    "fable52_plays": 34,
+    "fable52_featured": false,
+    "github_stars": 79,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-06",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Fable 5.2 + Claude Opus 5.5 制作",
+   "desc": "Raise archer roosts and bombards beside a winding night road, and hold a great lantern burning through eight lands of marching monsters.",
+   "image": "https://fable52.games/thumbs/last-lantern.jpg",
+   "author": "Kevin Ngo",
+   "author_url": "https://github.com/kevintngo",
+   "repo": "https://github.com/kevintngo/last-lantern",
+   "topics": [
+    "Tower Defense",
+    "Strategy",
+    "Hand-drawn",
+    "Fantasy",
+    "Three.js"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/kevintngo/last-lantern",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": true
+  },
+  {
+   "channel": "fable52",
+   "title": "NIGHTSHIFT: Survive the Midnight",
+   "url": "https://eddizege.github.io/nightshift-fable/",
+   "key": "eddizege.github.io/nightshift-fable",
+   "source_url": "https://fable52.games/play/nightshift-fable",
+   "metrics": {
+    "fable52_plays": 348,
+    "fable52_featured": false,
+    "github_stars": 0,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-21",
+   "ai_hint": "NIGHTSHIFT: rainy night highway racer for the browser, built entirely by Claude Fable 5.2 (no human code)",
+   "desc": "An endless rain-soaked highway at midnight: thread traffic for near misses, burn four seconds of nitro at a time, and stay out of the tanker pile-ups.",
+   "image": "https://fable52.games/thumbs/nightshift-fable.jpg",
+   "author": "EddizEge",
+   "author_url": "https://github.com/EddizEge",
+   "repo": "https://github.com/EddizEge/nightshift-fable",
+   "topics": [
+    "Racing",
+    "Driving",
+    "Endless",
+    "Three.js",
+    "WebGL"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/EddizEge/nightshift-fable",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  }
+ ]
+}

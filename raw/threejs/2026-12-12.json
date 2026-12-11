@@ -1,0 +1,809 @@
+{
+ "date": "2026-12-12",
+ "channel": "threejs",
+ "count": 50,
+ "passed": 5,
+ "error": "",
+ "leads": [
+  {
+   "channel": "threejs",
+   "title": "Taco Rush: a first-person 90s restaurant, every model and texture drawn in code (no asset files)",
+   "url": "https://taco-rush.pages.dev/?from=threejs",
+   "key": "taco-rush.pages.dev",
+   "source_url": "https://discourse.threejs.org/t/taco-rush-a-first-person-90s-restaurant-every-model-and-texture-drawn-in-code-no-asset-files/98440",
+   "metrics": {
+    "threejs_views": 122,
+    "threejs_replies": 2,
+    "threejs_likes": 3
+   },
+   "published": "2026-12-04",
+   "passes": true,
+   "ai_hint": "I built this with an AI coding assistant (Claude)",
+   "desc": "Hi all. I’ve been building a browser game with three.js for about two months and would like to show it, and to hear where it breaks. Play (no sign-up, no download; the first load is about 1.4 MB over the wire, sound comes after you tap Play): taco-rush.pages.dev Taco Rush A first-person shift at Tac"
+  },
+  {
+   "channel": "threejs",
+   "title": "Interactive 3D advent calendar of Babbage's Difference Engine No. 2",
+   "url": "https://advent-engine.com",
+   "key": "advent-engine.com",
+   "source_url": "https://discourse.threejs.org/t/interactive-3d-advent-calendar-of-babbages-difference-engine-no-2/98399",
+   "metrics": {
+    "threejs_views": 125,
+    "threejs_replies": 3,
+    "threejs_likes": 4
+   },
+   "published": "2026-12-04",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Live site (free, no ads or sign-in, runs on phones too): https://advent-engine.com I built a 24-day interactive 3D advent calendar that assembles a working desktop-scale miniature of Charles Babbage’s Difference Engine No. 2 right in the browser with Three.js. Each day in December opens a walnut dra"
+  },
+  {
+   "channel": "threejs",
+   "title": "Jongi — a 3D sheet of paper you can walk on, draw on, and hand to friends",
+   "url": "https://jongi.me",
+   "key": "jongi.me",
+   "source_url": "https://discourse.threejs.org/t/jongi-a-3d-sheet-of-paper-you-can-walk-on-draw-on-and-hand-to-friends/98386",
+   "metrics": {
+    "threejs_views": 144,
+    "threejs_replies": 4,
+    "threejs_likes": 4
+   },
+   "published": "2026-12-04",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Hi all — I built a small multiplayer toy where a sheet of paper floats in empty space, and everyone who opens your link drops onto it as a squishy character and draws on it. Live: https://jongi.me (demo sheet: demo2026님의 종이 ) What is actually three.js in it: The paper is a subdivided plane with a cu"
+  },
+  {
+   "channel": "threejs",
+   "title": "PortalGL: keep Three.js aligned with your HTML layout as the page scrolls",
+   "url": "https://www.portalgl.com/",
+   "key": "portalgl.com",
+   "source_url": "https://discourse.threejs.org/t/portalgl-keep-three-js-aligned-with-your-html-layout-as-the-page-scrolls/98675",
+   "metrics": {
+    "threejs_views": 28,
+    "threejs_replies": 0,
+    "threejs_likes": 2
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi! We build sites with a lot of WebGL at JOYCO, and two things kept going wrong: every new 3D card added a WebGL context, and on scroll the canvas lagged a frame behind the page. PortalGL is the piece we pulled out of our own sites to fix that. You give it a div and a scene, and the 3D stays exactl"
+  },
+  {
+   "channel": "threejs",
+   "title": "Tonka3D Tools V5.0 — Six Free Browser-Based 3D Utilities",
+   "url": "https://www.tonka3d.com.br/en/tools/",
+   "key": "tonka3d.com.br",
+   "source_url": "https://discourse.threejs.org/t/tonka3d-tools-v5-0-six-free-browser-based-3d-utilities/98687",
+   "metrics": {
+    "threejs_views": 66,
+    "threejs_replies": 2,
+    "threejs_likes": 2
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’d like to introduce Tonka3D Tools V5.0 , a free collection of six browser-based utilities we’ve developed for working with 3D models. Our goal is to make common 3D tasks easier and more accessible, without requiring users to install additional software. What’s included? 1. 3D Viewer O"
+  },
+  {
+   "channel": "threejs",
+   "title": "FlatAtlas: real-time astronomy on a flat-Earth map",
+   "url": "https://flatatlas.app/?ref=threejs",
+   "key": "flatatlas.app",
+   "source_url": "https://discourse.threejs.org/t/flatatlas-real-time-astronomy-on-a-flat-earth-map/98414",
+   "metrics": {
+    "threejs_views": 50,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey everyone! I’m Dávid from Slovakia and I’ve been building a little side project called FlatAtlas: https://flatatlas.app It’s a browser-based 3D version of the 1892 Gleason flat-Earth map. The Sun, Moon and constellations are calculated from real astronomical data and updated in real time, while t"
+  },
+  {
+   "channel": "threejs",
+   "title": "Grain by Grain: a first-person sand digging game (height-field sand in a float texture)",
+   "url": "https://zoomygames.com/games/grain-by-grain",
+   "key": "zoomygames.com",
+   "source_url": "https://discourse.threejs.org/t/grain-by-grain-a-first-person-sand-digging-game-height-field-sand-in-a-float-texture/98628",
+   "metrics": {
+    "threejs_views": 113,
+    "threejs_replies": 6,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-07",
+   "passes": true,
+   "ai_hint": "The code was written with AI assistance (Claude)",
+   "desc": "Hi all. I’d like to show a browser game I built with three.js (r186) and hear where it runs badly. Play (free, no sign-up, no download): Grain by Grain: Sand Digging Game – Play Free Online diner-buried 1280×720 50.3 KB What it is. A sandstorm has buried a small town. You dig it out in first person:"
+  },
+  {
+   "channel": "threejs",
+   "title": "Dragon World: fly a dragon over 76 km of real mountains, runs on phones",
+   "url": "https://dragonworld.web.app",
+   "key": "dragonworld.web.app",
+   "source_url": "https://discourse.threejs.org/t/dragon-world-fly-a-dragon-over-76-km-of-real-mountains-runs-on-phones/98409",
+   "metrics": {
+    "threejs_views": 43,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, sharing a game I’ve been building with three.js: you pick a dragon and fly over one big streamed map (76 × 65 km) made from open elevation data, with a snow volcano, a cloud sea in the valleys, lakes you can dive into and forests that actually burn. 03-black-dragon-glowing-wings-snow-ridge 1"
+  },
+  {
+   "channel": "threejs",
+   "title": "Flush Your Frustrations — An Interactive Three.js Experience",
+   "url": "https://guchi-toilet.ryoccom.com/",
+   "key": "guchi-toilet.ryoccom.com",
+   "source_url": "https://discourse.threejs.org/t/flush-your-frustrations-an-interactive-three-js-experience/98415",
+   "metrics": {
+    "threejs_views": 43,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I made a little space where you can freely let out your frustrations, built with Three.js. Write whatever’s bothering you on the paper—by hand or by typing—and flush it down the toilet. One feature I particularly wanted to include was a shared counter showing how many frustrations every"
+  },
+  {
+   "channel": "threejs",
+   "title": "Sankaigo Downhill: a ski game on real pistes, built with three.js",
+   "url": "https://sankaigo.com/",
+   "key": "sankaigo.com",
+   "source_url": "https://discourse.threejs.org/t/sankaigo-downhill-a-ski-game-on-real-pistes-built-with-three-js/98684",
+   "metrics": {
+    "threejs_views": 73,
+    "threejs_replies": 2,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I built a browser ski game where the runs are real. Each one follows the piste mapped in OpenStreetMap, and the ground under it comes from open elevation surveys (2 m to 30 m grids, depending on the country). The terrain is drawn as measured, with no smoothing, so the hill steepens and flattens wher"
+  },
+  {
+   "channel": "threejs",
+   "title": "Merry Wish — Interactive 3D Christmas Wish Tree & 3D Musical Holiday Cards in the Browser",
+   "url": "https://merrywish.net",
+   "key": "merrywish.net",
+   "source_url": "https://discourse.threejs.org/t/merry-wish-interactive-3d-christmas-wish-tree-3d-musical-holiday-cards-in-the-browser/98404",
+   "metrics": {
+    "threejs_views": 108,
+    "threejs_replies": 3,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "merrywish_3d_wide 2150×899 349 KB Hi everyone! Sharing a cozy holiday WebGL side project I’ve been polishing for December: Merry Wish ( https://merrywish.net ) — along with its sister wish tree app Wish Upon The Tree ( https://wishuponthetree.com ). The goal was to let anyone spin an interactive 3D "
+  },
+  {
+   "channel": "threejs",
+   "title": "ajacc.io — a whole Mediterranean city rebuilt in three.js from open LiDAR and cadastral data",
+   "url": "https://ajacc.io",
+   "key": "ajacc.io",
+   "source_url": "https://discourse.threejs.org/t/ajacc-io-a-whole-mediterranean-city-rebuilt-in-three-js-from-open-lidar-and-cadastral-data/98779",
+   "metrics": {
+    "threejs_views": 40,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "ajacc.io is a browser reconstruction of Ajaccio, Corsica: the town, the coast out to the Sanguinaires islands and the inland roads. Nothing is hand-modelled street by street. The city is generated by rules from the French mapping agency’s open data (IGN BD TOPO building footprints and heights, LiDAR"
+  },
+  {
+   "channel": "threejs",
+   "title": "Inès Moreau: a portfolio on a paper globe in 3 draw calls, with a lens bend on fast drags",
+   "url": "https://siteinone.app/prompts/ines-moreau",
+   "key": "siteinone.app",
+   "source_url": "https://discourse.threejs.org/t/ines-moreau-a-portfolio-on-a-paper-globe-in-3-draw-calls-with-a-lens-bend-on-fast-drags/98437",
+   "metrics": {
+    "threejs_views": 103,
+    "threejs_replies": 2,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The page is a fictional art director’s portfolio. Sixteen projects and forty-eight plates sit on an endless plane wrapped around a paper globe you can drag in any direction. Drag fast and the plane bends like a lens. Click a plate and the camera flies into it and opens the project. What the prompt f"
+  },
+  {
+   "channel": "threejs",
+   "title": "Motion Clerk: auto-rig a 3D character (body and face) in the browser",
+   "url": "https://motionclerk.com",
+   "key": "motionclerk.com",
+   "source_url": "https://discourse.threejs.org/t/motion-clerk-auto-rig-a-3d-character-body-and-face-in-the-browser/98745",
+   "metrics": {
+    "threejs_views": 90,
+    "threejs_replies": 2,
+    "threejs_likes": 2
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "We’ve been building Motion Clerk , a browser tool that takes a finished 3D character that can’t move and gets it moving. The viewport and the rig editors run on three.js. What’s in the beta Rig Desk / Auto-fit : upload a character and it fits a skeleton template to the mesh, then solves skin weights"
+  },
+  {
+   "channel": "threejs",
+   "title": "My portfolio is a desk you investigate (R3F, case-file theme)",
+   "url": "https://faddzi.com/?ref=discourse-threejs-org",
+   "key": "faddzi.com",
+   "source_url": "https://discourse.threejs.org/t/my-portfolio-is-a-desk-you-investigate-r3f-case-file-theme/98722",
+   "metrics": {
+    "threejs_views": 63,
+    "threejs_replies": 3,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Live: https://faddzi.com/ Hi! I’m still learning three.js &amp; wanted a project that would push me, so I rebuilt my personal site as a 3D desk styled like a classified case file. 1-desk-desktop 1920×1200 245 KB 2-popups 1668×984 285 KB Each object on the desk opens something: Laptop: my work Headph"
+  },
+  {
+   "channel": "threejs",
+   "title": "Good Enough Racing Simulator - GERS Demo",
+   "url": "https://www.youtube.com/watch?v=R1mbfQ0erTE",
+   "key": "youtube.com/watch/r1mbfq0erte",
+   "source_url": "https://discourse.threejs.org/t/good-enough-racing-simulator-gers-demo/98406",
+   "metrics": {
+    "threejs_views": 70,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "With Fable 5.2 + Opus 5.5 plus Pixelfork GDK (WIP)",
+   "desc": "Hello, Video: https://www.youtube.com/watch?v=R1mbfQ0erTE Started this project on 21 November, and developed until 25 November. With Fable 5.2 + Opus 5.5 plus Pixelfork GDK (WIP). Name of the game: Good Enough Racing Simulator - GERS. And looking for curious players for my game. If you are intereste"
+  },
+  {
+   "channel": "threejs",
+   "title": "ALLSTRIKE – an isometric helicopter strike game, every model built in code",
+   "url": "https://allstrike.online/",
+   "key": "allstrike.online",
+   "source_url": "https://discourse.threejs.org/t/allstrike-an-isometric-helicopter-strike-game-every-model-built-in-code/98651",
+   "metrics": {
+    "threejs_views": 61,
+    "threejs_replies": 2,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I’ve been building ALLSTRIKE, a free helicopter action game in the spirit of the 16-bit Strike games, and it runs entirely in the browser with three.js: https://allstrike.online/ allstrike-city 1920×1080 278 KB allstrike-desert 1920×1080 176 KB Some things that might interest people here: No model f"
+  },
+  {
+   "channel": "threejs",
+   "title": "A snow globe that carries a photo in the URL fragment — where should the bytes live?",
+   "url": "https://cundi.neocities.org/snowglobe/three/",
+   "key": "cundi.neocities.org",
+   "source_url": "https://discourse.threejs.org/t/a-snow-globe-that-carries-a-photo-in-the-url-fragment-where-should-the-bytes-live/98698",
+   "metrics": {
+    "threejs_views": 57,
+    "threejs_replies": 3,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A seasonal one, and this time I want to ask rather than show. Christmas snow globe on a wooden table: Santa, a snowman, a tree and gifts inside, snow falling, English UI 2560×1600 272 KB Drop a photo into the page and it becomes the picture inside a glass snow globe on a wooden table: refraction, sn"
+  },
+  {
+   "channel": "threejs",
+   "title": "My Little Aquarium – a cozy 3D fish tank in the browser",
+   "url": "https://mulmung.54321.kr/play.html",
+   "key": "mulmung.54321.kr",
+   "source_url": "https://discourse.threejs.org/t/my-little-aquarium-a-cozy-3d-fish-tank-in-the-browser/98610",
+   "metrics": {
+    "threejs_views": 103,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-07",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’d like to share My Little Aquarium , a relaxing aquarium game made with plain three.js (r187, no framework, ES modules through an import map). Play My Little Aquarium in the browser (no install, no sign-up) You decorate a tank with rocks, driftwood and plants, keep the water clean, an"
+  },
+  {
+   "channel": "threejs",
+   "title": "Office Garden: a cosy isometric 3D office for small teams, every mesh built in code (open source)",
+   "url": "https://gnas-design.github.io/office-garden/",
+   "key": "gnas-design.github.io/office-garden",
+   "source_url": "https://discourse.threejs.org/t/office-garden-a-cosy-isometric-3d-office-for-small-teams-every-mesh-built-in-code-open-source/98417",
+   "metrics": {
+    "threejs_views": 89,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone I’d like to share a small open-source project: Office Garden , a browser 3D virtual office I made for my team of about 30 people. Everyone is a little character at their desk, and when you click a task, wires light up between the people who worked on it. Over time it grew a few extra cor"
+  },
+  {
+   "channel": "threejs",
+   "title": "The Long Watch - base-defence shooter on an alien moon (three.js r187, WebGPU, mobile)",
+   "url": "https://newkrok.com/gamer-zone/long-watch",
+   "key": "newkrok.com",
+   "source_url": "https://discourse.threejs.org/t/the-long-watch-base-defence-shooter-on-an-alien-moon-three-js-r187-webgpu-mobile/98421",
+   "metrics": {
+    "threejs_views": 67,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "AI note: the code was written with Claude, with me directing and play testing",
+   "desc": "Hi everyone! The Long Watch is a third-person base-defence shooter. You guard a colony reactor on a dusty alien moon, and every few minutes the hive sends a wave and every bug on the map marches on it. Play (free, desktop and mobile): newkrok.com/gamer-zone/long-watch Early access this week: signed-"
+  },
+  {
+   "channel": "threejs",
+   "title": "Chop Champ: an idle lumberjack game in three.js with a pixel-art pass",
+   "url": "https://chop-champ.vercel.app",
+   "key": "chop-champ.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/chop-champ-an-idle-lumberjack-game-in-three-js-with-a-pixel-art-pass/98743",
+   "metrics": {
+    "threejs_views": 45,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "AI disclosure: I used AI (Claude) to help write the code",
+   "desc": "Hi all, I’m a student making Chop Champ, an idle lumberjack game that runs in the browser on phones and desktop: https://chop-champ.vercel.app The scene is 3D, then goes through a pixel-art pass: It renders into a small linear render target (colour + depth, no filtering) A fullscreen pass applies AC"
+  },
+  {
+   "channel": "threejs",
+   "title": "Nathan's Wonder Parade — my new 3D theme park game, 100% procedural (no models, no textures, no audio files)",
+   "url": "https://www.youtube.com/watch?v=fh2MWr_pv_g",
+   "key": "youtube.com/watch/fh2mwr_pv_g",
+   "source_url": "https://discourse.threejs.org/t/nathans-wonder-parade-my-new-3d-theme-park-game-100-procedural-no-models-no-textures-no-audio-files/98669",
+   "metrics": {
+    "threejs_views": 58,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’d like to share my new game, Nathan’s Wonder Parade , which is currently in development . It’s a 3D theme park game for kids built with three.js. It isn’t released yet, but it’s far enough along that I wanted to show it here and get early feedback while I can still change things. What"
+  },
+  {
+   "channel": "threejs",
+   "title": "The Lone Oak: realistic grass environment in Three.js inspired by A Knight of the Seven Kingdoms",
+   "url": "https://grassworks.techredux.co/the-lone-oak",
+   "key": "grassworks.techredux.co",
+   "source_url": "https://discourse.threejs.org/t/the-lone-oak-realistic-grass-environment-in-three-js-inspired-by-a-knight-of-the-seven-kingdoms/98401",
+   "metrics": {
+    "threejs_views": 55,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "Then I asked Claude to make artistic changes to match what I wanted instead of keeping it an exact copy",
+   "desc": "I recently watched the show and was mesmerized by the starting scene where Dunk buries Ser Arlan. I watched it a couple of times, and that made me want to recreate the location. I started by finding references of the real location, Hen Mountain in the Mourne Mountains in Northern Ireland, along with"
+  },
+  {
+   "channel": "threejs",
+   "title": "Dog Trail — An Interactive 3D Spherical World",
+   "url": "https://pixi-dog-trail.vercel.app",
+   "key": "pixi-dog-trail.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/dog-trail-an-interactive-3d-spherical-world/98685",
+   "metrics": {
+    "threejs_views": 52,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An interactive 3D experience featuring a playful dog exploring a miniature spherical world. Built with Three.js, WebGL and GSAP, the project combines animated characters, procedural vegetation, dynamic weather, ambient sound and smooth motion. Designed as both a creative web experiment and a customi"
+  },
+  {
+   "channel": "threejs",
+   "title": "A true-scale solar system in three.js: live planet positions, and one unbroken flight out to the Milky Way",
+   "url": "https://swayanta.com/solar-system/",
+   "key": "swayanta.com",
+   "source_url": "https://discourse.threejs.org/t/a-true-scale-solar-system-in-three-js-live-planet-positions-and-one-unbroken-flight-out-to-the-milky-way/98389",
+   "metrics": {
+    "threejs_views": 47,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’ve been building a solar system in three.js and wanted to share it here and hear what you think. Live: Solar System Simulator: Live 3D Map of the Planets Now (free, no sign-up, works on phones but recommended on bigger screens for better experience) all-three-in-one 2400×2030 427 KB W"
+  },
+  {
+   "channel": "threejs",
+   "title": "HowCrowded – 3D city districts from OpenStreetMap with a walkable crowd simulation",
+   "url": "https://howcrowded.app",
+   "key": "howcrowded.app",
+   "source_url": "https://discourse.threejs.org/t/howcrowded-3d-city-districts-from-openstreetmap-with-a-walkable-crowd-simulation/98699",
+   "metrics": {
+    "threejs_views": 50,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, I’m an architect and visualization artist, and this is my first larger three.js project. HowCrowded builds a 3D model of any map section from OpenStreetMap data and fills it with simulated pedestrians. You can view the district from above or switch to a first-person walkthrough at street lev"
+  },
+  {
+   "channel": "threejs",
+   "title": "Nissan Skyline GT-R – Interactive 3D Web Experience with Three.js",
+   "url": "https://rashal5.github.io/3d-visualizer-car-site/",
+   "key": "rashal5.github.io/3d-visualizer-car-site",
+   "source_url": "https://discourse.threejs.org/t/nissan-skyline-gt-r-interactive-3d-web-experience-with-three-js/98818",
+   "metrics": {
+    "threejs_views": 51,
+    "threejs_replies": 1,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hello Three.js community! I’d like to showcase my latest personal project — an interactive 3D automotive web experience inspired by the iconic Nissan Skyline GT-R. The idea behind this project was to combine real-time 3D rendering, cinematic lighting, interactive camera transitions, and modern web d"
+  },
+  {
+   "channel": "threejs",
+   "title": "No Kings Left: a 3D action MMO in the browser (three.js + TypeScript)",
+   "url": "https://nokingsleft.com/devlog/how-a-3d-mmo-runs-in-a-browser-tab/",
+   "key": "nokingsleft.com",
+   "source_url": "https://discourse.threejs.org/t/no-kings-left-a-3d-action-mmo-in-the-browser-three-js-typescript/98791",
+   "metrics": {
+    "threejs_views": 45,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, I’m building No Kings Left, a 3D action MMO that runs in a browser tab. It’s a solo project and still early, but characters, armour, combat, loot and gear upgrades already run, and the first town, Fort Vael, runs on a real game server. The stack is TypeScript, three.js with Vite, and a Preac"
+  },
+  {
+   "channel": "threejs",
+   "title": "Pusula: a cozy fishing game across three seas",
+   "url": "https://designedbyburak.com/pusula/",
+   "key": "designedbyburak.com",
+   "source_url": "https://discourse.threejs.org/t/pusula-a-cozy-fishing-game-across-three-seas/98792",
+   "metrics": {
+    "threejs_views": 44,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Pusula is a fishing and card collecting game I made with three.js. It plays in the browser on desktop and phones: Pusula | Burak Reis Some of the work behind it: Each sea blends into the next with its own color, wave height and sky; the ship samples the waves at four points. The galley’s oars are se"
+  },
+  {
+   "channel": "threejs",
+   "title": "Felt City: a multiplayer open city in one three.js file",
+   "url": "https://replayer.live/feltcity",
+   "key": "replayer.live",
+   "source_url": "https://discourse.threejs.org/t/felt-city-a-multiplayer-open-city-in-one-three-js-file/98402",
+   "metrics": {
+    "threejs_views": 47,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. I’m a poker player, not a studio, and I’ve been building Felt City: Felt City | replayer.live It’s a free open city in the browser. You walk, drive, ride a Sky Tram, take a ferry to a quiet island, and meet other players (chat, emotes, building pieces of the city together). No signup, no dow"
+  },
+  {
+   "channel": "threejs",
+   "title": "APOGEE KEEP — 3D Orbital Star-Station Tower Defense Roguelite in Three.js & WebGL2",
+   "url": "https://antgames.ai/play/apogee-keep/",
+   "key": "antgames.ai",
+   "source_url": "https://discourse.threejs.org/t/apogee-keep-3d-orbital-star-station-tower-defense-roguelite-in-three-js-webgl2/98426",
+   "metrics": {
+    "threejs_views": 42,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "We just released APOGEE KEEP (v1.1.0) , a 3D orbital star-station tower defense roguelite built with Three.js + WebGL2 + TypeScript that runs directly in the browser on desktop and touch devices. APOGEE KEEP — 3D orbital star station above sunlit Earth 1280×720 198 KB Play Live: Free 3D Space Statio"
+  },
+  {
+   "channel": "threejs",
+   "title": "My portfolio as an interactive 3D desk",
+   "url": "https://prasetyoam.vercel.app",
+   "key": "prasetyoam.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/my-portfolio-as-an-interactive-3d-desk/98785",
+   "metrics": {
+    "threejs_views": 56,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "Designed by me, coded with Claude Code",
+   "desc": "Hi everyone, i rebuilt my portfolio as a desk you can explore in the browser Live: https://prasetyoam.vercel.app What you can do Look around the desk and pick things up to learn about me Open my work on the desk’s screen. Case studies open in a small retro OS style window, so you never leave the sce"
+  },
+  {
+   "channel": "threejs",
+   "title": "Kamimichi (紙道) — An 8 km 3D trail of 3,776 Japanese torii gates in Three.js",
+   "url": "https://kamimichi.com/en/",
+   "key": "kamimichi.com",
+   "source_url": "https://discourse.threejs.org/t/kamimichi-an-8-km-3d-trail-of-3-776-japanese-torii-gates-in-three-js/98380",
+   "metrics": {
+    "threejs_views": 41,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, I’d like to share Kamimichi (“the paper path”), an 8 km continuous 3D walk through 3,776 Japanese torii gates, cedar woods, bamboo, a koi pond, and changing day/night lighting—running directly in desktop and mobile browsers. Live site: Kamimichi · The paper path · 3,776 Torii Gates (bes"
+  },
+  {
+   "channel": "threejs",
+   "title": "A pink door to the beach — a WebAR portal built with Three.js",
+   "url": "https://tobidase.co.jp/demo#portal",
+   "key": "tobidase.co.jp",
+   "source_url": "https://discourse.threejs.org/t/a-pink-door-to-the-beach-a-webar-portal-built-with-three-js/98706",
+   "metrics": {
+    "threejs_views": 38,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "We built a browser-based portal at TOBIDASE. On a phone, point the rear camera at a patterned patch of floor, wait for the gold placement ring and tap to place the door. Once it opens, choose 「海辺へ入る」 (Enter the beach). Drag to look around, or move your phone if motion access is available. The same p"
+  },
+  {
+   "channel": "threejs",
+   "title": "Survival Angler – a multiplayer 3D fishing game on WebGPURenderer + TSL",
+   "url": "https://survivalangler.com/play/",
+   "key": "survivalangler.com",
+   "source_url": "https://discourse.threejs.org/t/survival-angler-a-multiplayer-3d-fishing-game-on-webgpurenderer-tsl/98774",
+   "metrics": {
+    "threejs_views": 42,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all! I’ve been building Survival Angler, a free fishing game with a light survival layer that runs entirely in the browser, on PC, Chromebook and phones. No download and no account needed to play. Play: Survival Angler — 3D fishing in your browser 1-willow-aerial 1920×1080 259 KB What’s in it: fo"
+  },
+  {
+   "channel": "threejs",
+   "title": "VACUA — Intelligence, made physical.",
+   "url": "https://aureondeveyra.com/projects/vacua/",
+   "key": "aureondeveyra.com",
+   "source_url": "https://discourse.threejs.org/t/vacua-intelligence-made-physical/98773",
+   "metrics": {
+    "threejs_views": 37,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, My new portfolio is live with a new project : Vacua. It is an interactive 3D product showcase for an autonomous floor-cleaning robot. Contains the hardware hero, spatial scan and X-Ray inspection modes, 3x3 exploded CAD breakdown, and a ~7,000-point LiDAR perception loop UI running in ~"
+  },
+  {
+   "channel": "threejs",
+   "title": "Music Artists WebPage",
+   "url": "https://aedmmusic.com/",
+   "key": "aedmmusic.com",
+   "source_url": "https://discourse.threejs.org/t/music-artists-webpage/98689",
+   "metrics": {
+    "threejs_views": 33,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "This website built with three js was created as a representation for a music artist. It is still not finished, but already nice to visit (I believe): ÆDM ÆDM — independent EDM artist ÆDM is an independent artist that creates unique electronic music."
+  },
+  {
+   "channel": "threejs",
+   "title": "Pet Memorial Hall — a walkable Three.js garden for remembering pets",
+   "url": "https://petmemorialhall.com/",
+   "key": "petmemorialhall.com",
+   "source_url": "https://discourse.threejs.org/t/pet-memorial-hall-a-walkable-three-js-garden-for-remembering-pets/98419",
+   "metrics": {
+    "threejs_views": 35,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, We built Pet Memorial Hall , a free browser-based garden for remembering pets. You can walk a small avatar down the path, enter a gallery, read a pet’s story, and light a candle beside the portrait. Explore the garden . The scene uses Three.js. On desktop you can use the keyboard or cli"
+  },
+  {
+   "channel": "threejs",
+   "title": "Rail Speeder — an interactive railway ride built with Three.js",
+   "url": "https://railspeeder.pages.dev/",
+   "key": "railspeeder.pages.dev",
+   "source_url": "https://discourse.threejs.org/t/rail-speeder-an-interactive-railway-ride-built-with-three-js/98392",
+   "metrics": {
+    "threejs_views": 40,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’d like to share Rail Speeder, an interactive railway experience built with Three.js and Angular. It lets users choose railway routes, bridges, and tunnels, then explore them in a 3D motor-trolley ride. The project uses GLB assets, custom scene logic, and browser-based rendering. Live "
+  },
+  {
+   "channel": "threejs",
+   "title": "Word, Please.: a 3D driving word game you reach through a browser word chain (three.js, desktop & phone)",
+   "url": "https://word.bysara.dev/",
+   "key": "word.bysara.dev",
+   "source_url": "https://discourse.threejs.org/t/word-please-a-3d-driving-word-game-you-reach-through-a-browser-word-chain-three-js-desktop-phone/98717",
+   "metrics": {
+    "threejs_views": 36,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Word, Please. looks like a plain 2D English word chain against the computer: each word starts with the last letter of the one before, 15 seconds a turn. The word chain is the way in. Behind it is a 3D game built with three.js: you drive a small car over a board of letter tiles, pick up letters and s"
+  },
+  {
+   "channel": "threejs",
+   "title": "Rewind Video: a procedural 3D video rental store (no textures, no models)",
+   "url": "https://rewind-video-3d.vercel.app/",
+   "key": "rewind-video-3d.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/rewind-video-a-procedural-3d-video-rental-store-no-textures-no-models/98677",
+   "metrics": {
+    "threejs_views": 36,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I built a small walkable video rental store in Three.js. Everything is generated at runtime: the shelves, the signs, and 128 tape covers painted with the 2D canvas API. No image files and no models, so the whole thing is plain HTML and ES modules with no build step. The tapes on the shelves are a si"
+  },
+  {
+   "channel": "threejs",
+   "title": "HakoniwaCity — Type a place name, then walk and run through it in 3D",
+   "url": "https://takafumina.itch.io/hakoniwacity",
+   "key": "takafumina.itch.io/hakoniwacity",
+   "source_url": "https://discourse.threejs.org/t/hakoniwacity-type-a-place-name-then-walk-and-run-through-it-in-3d/98376",
+   "metrics": {
+    "threejs_views": 35,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-04",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I built HakoniwaCity, an open-source Three.js project that turns a place name into a 3D space you can explore. Enter a place name, choose a search result, and build the town. Then use WASD or the arrow keys to walk, hold Shift to run, and press Space to jump. HakoniwaCity uses OpenStree"
+  },
+  {
+   "channel": "threejs",
+   "title": "Be With Me: a pastel cloud-island world where AI-made pet characters live (three.js)",
+   "url": "https://bewithme.co.kr/en/heaven-world?preview",
+   "key": "bewithme.co.kr",
+   "source_url": "https://discourse.threejs.org/t/be-with-me-a-pastel-cloud-island-world-where-ai-made-pet-characters-live-three-js/98749",
+   "metrics": {
+    "threejs_views": 31,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, I’m one of the makers of this project, a small team in Korea. Be With Me is a bright, pastel 3D world built with three.js: five floating continents over a sea of clouds, joined by stone bridges. There’s a village plaza with a fountain, a carousel and a Ferris wheel, a cherry-blossom hill, a "
+  },
+  {
+   "channel": "threejs",
+   "title": "Roll : A marble on a planet",
+   "url": "https://chautari.dev/games/roll/",
+   "key": "chautari.dev",
+   "source_url": "https://discourse.threejs.org/t/roll-a-marble-on-a-planet/98697",
+   "metrics": {
+    "threejs_views": 36,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The goal is simple: roll on the sphere through a maze and beat your time through the challenges. It’s fun and frustrating. It is free and plays in the browser. Use the keyboard, or scan the QR code and tilt your phone to roll the marble. Play it here: Roll: a tilt maze on a tiny planet Hi, my name i"
+  },
+  {
+   "channel": "threejs",
+   "title": "Stillwater: endless generative landscapes with a scene-matched Web Audio soundscape",
+   "url": "https://ruhrabin.github.io/stillwater/",
+   "key": "ruhrabin.github.io/stillwater",
+   "source_url": "https://discourse.threejs.org/t/stillwater-endless-generative-landscapes-with-a-scene-matched-web-audio-soundscape/98778",
+   "metrics": {
+    "threejs_views": 35,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all! I’d like to share Stillwater, an endless, wordless scroll through procedurally generated landscapes, built with three.js r128 and plain GLSL in a single HTML file. Live: Stillwater — Endless Generative 3D Landscapes with Ambient Sound | RuHRabin Code (MIT): GitHub - RuHRabin/stillwater: Endl"
+  },
+  {
+   "channel": "threejs",
+   "title": "Indoor Garden — a sunlit plant room in WebGPURenderer + TSL",
+   "url": "https://indoor-garden-one.vercel.app/",
+   "key": "indoor-garden-one.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/indoor-garden-a-sunlit-plant-room-in-webgpurenderer-tsl/98662",
+   "metrics": {
+    "threejs_views": 38,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "Built with AI assistance (Claude), directed and iterated by me",
+   "desc": "`` Live: https://indoor-garden-one.vercel.app/ A small study in light: a room full of plants with late sun coming through a steel-framed window. It’s one HTML file using three.js r187. There are no models, no textures and no HDRIs — everything is generated in code. What’s in it Lighting One directio"
+  },
+  {
+   "channel": "threejs",
+   "title": "Platform Six — a quiet sea train ride in Three.js and WebGPU",
+   "url": "https://eeggyy123.github.io/Sea-Train-World/",
+   "key": "eeggyy123.github.io/sea-train-world",
+   "source_url": "https://discourse.threejs.org/t/platform-six-a-quiet-sea-train-ride-in-three-js-and-webgpu/98659",
+   "metrics": {
+    "threejs_views": 33,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "codex-clipboard-11aa2e31-aee0-4965-bddc-279829118da3  1920×1008 289 KB",
+   "desc": "I built a quiet sea train ride for the browser, inspired by Spirited Away. You can sit by the window, look down the carriage, or follow the train from outside. The train, water, clouds and islands are generated in code. Photo mode freezes the scene and lets you adjust exposure before saving a PNG. T"
+  },
+  {
+   "channel": "threejs",
+   "title": "Fleur: a meadow of 32,000 instanced stems that parts under the pointer and changes season on scroll",
+   "url": "https://siteinone.app/prompts/fleur",
+   "key": "siteinone.app",
+   "source_url": "https://discourse.threejs.org/t/fleur-a-meadow-of-32-000-instanced-stems-that-parts-under-the-pointer-and-changes-season-on-scroll/98813",
+   "metrics": {
+    "threejs_views": 43,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Fleur is the site of a made-up flower farm in the Drôme that sends a bouquet and a perfume four times a year. The whole page is one real-time meadow of 32,000 instanced blades and flowers (28,000 blades, 4,000 flowers), animated on the GPU. It parts under the pointer, and as you scroll a front rolls"
+  },
+  {
+   "channel": "threejs",
+   "title": "Pure Cube: Interactive 3D Rubik's Cube guide built with Three.js + deterministic state machine",
+   "url": "https://rubik33.xyz/en/",
+   "key": "rubik33.xyz",
+   "source_url": "https://discourse.threejs.org/t/pure-cube-interactive-3d-rubiks-cube-guide-built-with-three-js-deterministic-state-machine/98730",
+   "metrics": {
+    "threejs_views": 32,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "dir-home-en 1440×900 125 KB dir-middle-edges-en 1440×900 206 KB Hi everyone, I built Pure Cube , a static web app using Three.js (0.186.0) and Next.js static export to teach complete beginners how to solve a 3x3 Rubik’s Cube interactively in the browser. Live site: Easiest 3×3 Rubik's Cube Tutorial,"
+  }
+ ]
+}
