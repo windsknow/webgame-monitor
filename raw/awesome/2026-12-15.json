@@ -1,0 +1,513 @@
+{
+ "date": "2026-12-15",
+ "channel": "awesome",
+ "count": 36,
+ "passed": 36,
+ "error": "",
+ "leads": [
+  {
+   "channel": "awesome",
+   "title": "Midway: Open Pacific",
+   "url": "https://midway.threenative.com/",
+   "key": "midway.threenative.com",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude · ThreeNative, Three",
+   "desc": "Fly Battle of the Pacific dogfights and carrier strikes in a 3D flight combat game that runs in the browser and as a native desktop build. Built with Claude · ThreeNative, Three.js."
+  },
+  {
+   "channel": "awesome",
+   "title": "Pusula Arena",
+   "url": "https://cxkki.github.io/pusula-arena/",
+   "key": "cxkki.github.io/pusula-arena",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with OpenAI Codex, ChatGPT · Three",
+   "desc": "Pick a pirate captain and survive six waves in the harbor, or challenge a friend to a best-of-three duel on one keyboard. Built with OpenAI Codex, ChatGPT · Three.js."
+  },
+  {
+   "channel": "awesome",
+   "title": "Red Shelter",
+   "url": "https://labiel1.itch.io/red-shelter",
+   "key": "labiel1.itch.io/red-shelter",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code, Codex · Godot",
+   "desc": "Run through three lanes of a zombie-overrun Brazilian city, loot what fits in your backpack, then turn a hideout into a shelter you defend from weekly hordes. Built with Claude Code, Codex · Godot."
+  },
+  {
+   "channel": "awesome",
+   "title": "Fofr Racing",
+   "url": "https://fofrracing.cz/en",
+   "key": "fofrracing.cz",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · Unity",
+   "desc": "Race cars on tracks rebuilt from real roads, town squares and circuits, against the clock, bots or up to four players online. Free Windows download with a one-track browser demo. Built with Claude Code · Unity."
+  },
+  {
+   "channel": "awesome",
+   "title": "NightClub: Drift & Speed",
+   "url": "https://www.nightclub-driftspeed.xyz/",
+   "key": "nightclub-driftspeed.xyz",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · Three",
+   "desc": "Slide through drift zones and floor it through speed zones on night roads, then race the ghost of any server-verified leaderboard run. Built with Claude Code · Three.js."
+  },
+  {
+   "channel": "awesome",
+   "title": "Blocks Beyond the Stars",
+   "url": "https://www.blocksbeyondthestars.com/",
+   "key": "blocksbeyondthestars.com",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code, Gemini, ChatGPT · Unity",
+   "desc": "Build a spaceship, land on alien planets and explore a blocky open-source universe alone or with friends on your own server. Built with Claude Code, Gemini, ChatGPT · Unity."
+  },
+  {
+   "channel": "awesome",
+   "title": "Dead Sprawl",
+   "url": "https://charlequin.itch.io/dead-sprawl",
+   "key": "charlequin.itch.io/dead-sprawl",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude, Google Flow",
+   "desc": "Roam a wasteland of fallen cities run by street gangs and corporate enclaves, then see a personal ending for every settlement you visited. Built with Claude, Google Flow."
+  },
+  {
+   "channel": "awesome",
+   "title": "Dilly Armadillo and the Case of the Rustled Rain Bell",
+   "url": "https://lost-rabbit-digital.itch.io/dilly-armadillo-and-the-rusted-rain-bell",
+   "key": "lost-rabbit-digital.itch.io/dilly-armadillo-and-the-rusted-rain-bell",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · Godot",
+   "desc": "Help a small armadillo deputy track down the stolen Rain Bell in a one-click cartoon detective adventure. Built with Claude Code · Godot."
+  },
+  {
+   "channel": "awesome",
+   "title": "MONOLITH",
+   "url": "https://monolith-game-dev.itch.io/monolith",
+   "key": "monolith-game-dev.itch.io/monolith",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude · Three",
+   "desc": "First-person horror with no combat: restore power room by room in an endless building, build tools at a fabricator and stay out of the dark where something hunts you. Built with Claude · Three.js."
+  },
+  {
+   "channel": "awesome",
+   "title": "Yohon: Bound Souls",
+   "url": "https://ugiomin31-ops.itch.io/gangho-hero-mockup",
+   "key": "ugiomin31-ops.itch.io/gangho-hero-mockup",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude, GPT Image · HTML5 Canvas",
+   "desc": "Seal spirits with talismans and fight beside them in a Korean-language side-scrolling wuxia online RPG with 14 sects, 210 familiars and four-player parties. Built with Claude, GPT Image · HTML5 Canvas."
+  },
+  {
+   "channel": "awesome",
+   "title": "AI Five Powers: 1942",
+   "url": "https://hayneian000.github.io/five-powers-ai/",
+   "key": "hayneian000.github.io/five-powers-ai",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Play a strategy board game inspired by Axis & Allies in the browser, on the 1942 world board or a smaller America free-for-all, in hot-seat or against LLM generals that negotiate and can break their d",
+   "desc": "Play a strategy board game inspired by Axis & Allies in the browser, on the 1942 world board or a smaller America free-for-all, in hot-seat or against LLM generals that negotiate and can break their deals. Unofficial fan project, not affiliated with Hasbro or Avalon Hill. Built with Muse · TypeScript, Vite."
+  },
+  {
+   "channel": "awesome",
+   "title": "Bannerwake",
+   "url": "https://bannerwake.calebirvin.chatgpt.site/",
+   "key": "bannerwake.calebirvin.chatgpt.site",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with OpenAI Codex, OpenAI image generation · HTML5 Canvas",
+   "desc": "Build a city, choose allies among 24 rival AI rulers and lead your marches to hold two of the three mountain passes guarding the throne. Built with OpenAI Codex, OpenAI image generation · HTML5 Canvas."
+  },
+  {
+   "channel": "awesome",
+   "title": "Bear Wars",
+   "url": "https://bearwars.org/",
+   "key": "bearwars.org",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with AI coding tools · Phaser, TypeScript",
+   "desc": "Turn-based artillery in the spirit of Worms, where teams of bears fire across destructible maps against a bot, on one device or 1v1 online. Built with AI coding tools · Phaser, TypeScript."
+  },
+  {
+   "channel": "awesome",
+   "title": "Forge Mine Idle",
+   "url": "https://lost-rabbit-digital.itch.io/forge-mine-idle",
+   "key": "lost-rabbit-digital.itch.io/forge-mine-idle",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · Godot",
+   "desc": "Buy better tools while a bouncing pickaxe digs an endless shaft for ore, earning even while you are away. Built with Claude Code · Godot."
+  },
+  {
+   "channel": "awesome",
+   "title": "Grauwacht",
+   "url": "https://grauwacht.com/",
+   "key": "grauwacht.com",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · PixiJS",
+   "desc": "Rebuild a ruined castle, hunt 60 beasts and forge gear, then join a guild for 13 raid bosses and castle sieges. Browser and Android, playable as a guest. Built with Claude Code · PixiJS."
+  },
+  {
+   "channel": "awesome",
+   "title": "Paper Generals",
+   "url": "https://papergenerals.com/",
+   "key": "papergenerals.com",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude, Gemini, Codex · Three",
+   "desc": "Play chess or xiangqi on hand-drawn notebook-paper boards against the computer or friends, solve daily puzzles and draw your own pieces. Built with Claude, Gemini, Codex · Three.js, React."
+  },
+  {
+   "channel": "awesome",
+   "title": "Primordium",
+   "url": "https://akinjigames.itch.io/primordium",
+   "key": "akinjigames.itch.io/primordium",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code, Codex, Gemini · Godot",
+   "desc": "Grow one species from a single cell through a sea stage and a 3D creature editor to a tribe on land or under the sea. Free cell stage in the browser, paid Early Access on Windows and macOS. Built with Claude Code, Codex, Gemini · Godot."
+  },
+  {
+   "channel": "awesome",
+   "title": "Rookie Pool",
+   "url": "https://rookie-pool.pages.dev/",
+   "key": "rookie-pool.pages.dev",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with OpenAI Codex · Babylon",
+   "desc": "Play American 8-ball against the computer, share a keyboard for snooker or take three called shots in Pocket Run. Built with OpenAI Codex · Babylon.js, React, Rust/WebAssembly."
+  },
+  {
+   "channel": "awesome",
+   "title": "Simple RTS",
+   "url": "https://simple-rts.com/play",
+   "key": "simple-rts.com",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude, GPT · Unity",
+   "desc": "Gather gold and wood, build a base, train an army and battle an opponent, with online multiplayer and story missions. Built with Claude, GPT · Unity."
+  },
+  {
+   "channel": "awesome",
+   "title": "Tabletop Arena",
+   "url": "https://oblivionknight117.itch.io/tabletop-arena-web",
+   "key": "oblivionknight117.itch.io/tabletop-arena-web",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · Godot",
+   "desc": "Lead gods, heroes and monsters in turn-based miniatures battles on a 3D tabletop, with real dice and figures that weaken as they take hits. Free browser demo. Built with Claude Code · Godot."
+  },
+  {
+   "channel": "awesome",
+   "title": "Zombi Craft",
+   "url": "https://makar200410.github.io/Zombi_craft/play.html",
+   "key": "makar200410.github.io/zombi_craft",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code, OpenAI Codex · Three",
+   "desc": "Build a voxel village with a friend, govern a rival settlement or lead the undead against the player defending the walls. Russian-language interface, solo in the browser. Built with Claude Code, OpenAI Codex · Three.js."
+  },
+  {
+   "channel": "awesome",
+   "title": "Ecosphere Cascade",
+   "url": "https://lost-rabbit-digital.itch.io/ecosphere-cascade",
+   "key": "lost-rabbit-digital.itch.io/ecosphere-cascade",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · Godot",
+   "desc": "Shoot water and grow trees to bring a polluted valley back to life in a bouncy physics puzzler. Built with Claude Code · Godot."
+  },
+  {
+   "channel": "awesome",
+   "title": "Ferro",
+   "url": "https://shabsand.github.io/ferro/play/",
+   "key": "shabsand.github.io/ferro",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · TypeScript, WebGL2",
+   "desc": "Drag a heap of thousands of iron filings into the mould with a magnet, but move too fast and the tail gets left behind. Free browser demo with six levels. Built with Claude Code · TypeScript, WebGL2."
+  },
+  {
+   "channel": "awesome",
+   "title": "Spud Customs",
+   "url": "https://lost-rabbit-digital.itch.io/spud-customs",
+   "key": "lost-rabbit-digital.itch.io/spud-customs",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · Godot",
+   "desc": "Inspect potato passports, stamp them approved or denied, and stop border runners with missiles, in a free browser demo of the paid game. Built with Claude Code · Godot."
+  },
+  {
+   "channel": "awesome",
+   "title": "TAKEN AS READ",
+   "url": "https://csaf.itch.io/taken-as-read",
+   "key": "csaf.itch.io/taken-as-read",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with Claude Code · JavaScript",
+   "desc": "A narrator describes each room and his sentences lie on the floor. Accept one and it becomes true, so a door he called locked really locks, across 15 rooms in five chapters. Built with Claude Code · JavaScript."
+  },
+  {
+   "channel": "awesome",
+   "title": "Puff Hop",
+   "url": "https://puff-hop.calebirvin.chatgpt.site/",
+   "key": "puff-hop.calebirvin.chatgpt.site",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Built with OpenAI Codex, OpenAI image generation · HTML5 Canvas",
+   "desc": "Outrun a giant storm cat in three gold jumps, build a floating home and race a friend's ghost in a free pixel arcade game. Built with OpenAI Codex, OpenAI image generation · HTML5 Canvas."
+  },
+  {
+   "channel": "awesome",
+   "title": "Edgegap agent skills and MCP",
+   "url": "https://github.com/edgegap/llm-agent-skills",
+   "key": "github.com/edgegap/llm-agent-skills",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Agent skills and a hosted MCP server that put a game built with Claude Code, Codex, Cursor, Grok, ChatGPT or Gemini online, with one dedicated game server per match, optional matchmaking and worked br",
+   "desc": "Agent skills and a hosted MCP server that put a game built with Claude Code, Codex, Cursor, Grok, ChatGPT or Gemini online, with one dedicated game server per match, optional matchmaking and worked browser-game samples."
+  },
+  {
+   "channel": "awesome",
+   "title": "Mint",
+   "url": "https://mint.gg/3d-mcp-server",
+   "key": "mint.gg",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Hosted 3D MCP server that lets Claude Code, Cursor or Codex generate and revise textured GLB game assets from text or images, with open-source Three",
+   "desc": "Hosted 3D MCP server that lets Claude Code, Cursor or Codex generate and revise textured GLB game assets from text or images, with open-source Three.js agent skills and 8,500+ free CC0 3D models. Free credits to start."
+  },
+  {
+   "channel": "awesome",
+   "title": "Multiplayer Agent",
+   "url": "https://multiplayeragent.com/",
+   "key": "multiplayeragent.com",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Hosted multiplayer backend and MCP server for games built by AI agents: Claude Code, Codex or Cursor adds rooms, shared state and leaderboards to a browser game with no server to write, then publishes",
+   "desc": "Hosted multiplayer backend and MCP server for games built by AI agents: Claude Code, Codex or Cursor adds rooms, shared state and leaderboards to a browser game with no server to write, then publishes it at a share link. No account needed to start."
+  },
+  {
+   "channel": "awesome",
+   "title": "Pixelbolt",
+   "url": "https://github.com/skulitom/Pixelbolt",
+   "key": "github.com/skulitom/pixelbolt",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；",
+   "desc": "Open-source MCP server and CLI, with a local studio, that lets coding agents make pixel art and sprite animations from editable JSON recipes, inspect each render and fix it, with no npm dependencies."
+  },
+  {
+   "channel": "awesome",
+   "title": "ThreeNative",
+   "url": "https://threenative.com/",
+   "key": "threenative.com",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；",
+   "desc": "Open-source (MIT) Three.js and TypeScript game framework for AI coding agents, with MCP servers for assets, playtests where the agent plays the real build, and native desktop and Android builds."
+  },
+  {
+   "channel": "awesome",
+   "title": "threepilot",
+   "url": "https://github.com/MarkusMeyer1/threepilot-mcp",
+   "key": "github.com/markusmeyer1/threepilot-mcp",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；js games with Claude Code, Cursor, Codex or another AI agent: a working game starter, play-testing with keyboard and touch in a real browser, and export to MP4, GIF, one HTML file or an itch",
+   "desc": "Open-source MCP server and CLI for making three.js games with Claude Code, Cursor, Codex or another AI agent: a working game starter, play-testing with keyboard and touch in a real browser, and export to MP4, GIF, one HTML file or an itch.io zip."
+  },
+  {
+   "channel": "awesome",
+   "title": "AI Browser Games",
+   "url": "https://aibrowsergames.net/",
+   "key": "aibrowsergames.net",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Curated directory of free browser games, most of them built with AI coding tools like Claude Code, Cursor and Codex, each crediting the maker, the AI tools and a creator disclosure link",
+   "desc": "Curated directory of free browser games, most of them built with AI coding tools like Claude Code, Cursor and Codex, each crediting the maker, the AI tools and a creator disclosure link."
+  },
+  {
+   "channel": "awesome",
+   "title": "Front Row",
+   "url": "https://frontrow.games/",
+   "key": "frontrow.games",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；600+ free browser games made with AI coding tools, each with a label naming the AI tool, engine and maker and where each credit came from, browsable by model version, engine and game jam, with publish",
+   "desc": "600+ free browser games made with AI coding tools, each with a label naming the AI tool, engine and maker and where each credit came from, browsable by model version, engine and game jam, with published counts of what the games are made with and Play links to each creator's own page."
+  },
+  {
+   "channel": "awesome",
+   "title": "VibeBoard",
+   "url": "https://vibeboardgames.com/",
+   "key": "vibeboardgames.com",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；",
+   "desc": "Calendar of AI-friendly game jams from any host, plus an archive of 590+ AI-built browser games from past jams, each linking to its creator and browsable by AI tool."
+  },
+  {
+   "channel": "awesome",
+   "title": "VibeGame",
+   "url": "https://vibegames.top/",
+   "key": "vibegames.top",
+   "source_url": "https://github.com/lappemic/awesome-ai-built-games",
+   "metrics": {
+    "awesome_listed": true
+   },
+   "published": "",
+   "passes": true,
+   "ai_hint": "收录于 AI 游戏精选清单（要求大部分代码由 AI 编写）；Curated browser games made with AI coding agents, each on its own page naming the tool, engine and maker, embedded from the creator's official play link",
+   "desc": "Curated browser games made with AI coding agents, each on its own page naming the tool, engine and maker, embedded from the creator's official play link."
+  }
+ ]
+}
