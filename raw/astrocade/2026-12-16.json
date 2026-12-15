@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-16",
+ "channel": "astrocade",
+ "count": 20,
+ "passed": 5,
+ "error": "",
+ "leads": [
+  {
+   "channel": "astrocade",
+   "title": "Sword Swing Chopper",
+   "url": "https://www.astrocade.com/games/sword-swing-chopper/01M7H26HBE86DFEXG7H2FZ9KE2",
+   "key": "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 1,
+    "astrocade_plays": 526481,
+    "astrocade_likes": 10876,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-16",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Swing a ring of swords, chop bamboo and crystal groves, hatch pets, rebirth and conquer 3 worlds!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7ebcc657d9854386a5ee1bdc2c4c6429.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "CARGO Bike Race part 2",
+   "url": "https://www.astrocade.com/games/cargo-bike-race-part-2/01M55GMXMV2T9AZE8K0YB9WM7T",
+   "key": "astrocade.com/games/cargo-bike-race-part-2/01m55gmxmv2t9aze8k0yb9wm7t",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 2,
+    "astrocade_plays": 4030,
+    "astrocade_likes": 74,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-18",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Get ready for an exciting off-road adventure in Dirt Bike Race! 🏁 Ride powerful dirt bikes, race across challenging tracks, overcome obstacles, and test your riding skills on rough terrain. Speed thr",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_cd9c1aa1-de5d-4fce-b454-0b3b437f9e15.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Jollof Rice Master",
+   "url": "https://www.astrocade.com/games/jollof-rice-master/01M9RVTYQ9F9XYFNM9F5D1T2TA",
+   "key": "astrocade.com/games/jollof-rice-master/01m9rvtyq9f9xyfnm9f5d1t2ta",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 3,
+    "astrocade_plays": 43523,
+    "astrocade_likes": 854,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-13",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Pick peppers, chop scotch bonnets, fry a fiery tomato stew and steam the smokiest party jollof — a cozy ASMR cooking game. Serve it with plantain and fried chicken!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/cc295ba8988f48c0a57af991ff4c1979.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Superpower Hunter",
+   "url": "https://www.astrocade.com/games/superpower-hunter/01M8VQB2M9G9KR7R700E7TXDTJ",
+   "key": "astrocade.com/games/superpower-hunter/01m8vqb2m9g9kr7r700e7txdtj",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 4,
+    "astrocade_plays": 10562,
+    "astrocade_likes": 198,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-03",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Fight bosses, open power packs, try new superpowers and build a base that earns cash!",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1796250139848_01M8WDKZ684A0E38C1FJZGE3C7.jpg",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Luxurious Barber",
+   "url": "https://www.astrocade.com/games/luxurious-barber/01M9K8KFZ4A6XKV4RCRE4GD0RR",
+   "key": "astrocade.com/games/luxurious-barber/01m9k8kfz4a6xkv4rcre4gd0rr",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 5,
+    "astrocade_plays": 66666,
+    "astrocade_likes": 1002,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-12",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Snip, shave, dye and style wild 3D hair and beards! Reopen Grandpa Joe's barber shop, serve hilarious customers, upgrade your shop and win the Legendary Barber Competition.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/1920cfa7f3a842aaad97d9ad79045322.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Meat Converter Pizza",
+   "url": "https://www.astrocade.com/games/meat-converter-pizza/01M8KFAQS2T4FKBD7NK1XE9N7V",
+   "key": "astrocade.com/games/meat-converter-pizza/01m8kfaqs2t4fkbd7nk1xe9n7v",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 6,
+    "astrocade_plays": 127775,
+    "astrocade_likes": 2406,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-29",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Slice fresh cuts into sizzling pizzas, serve hungry customers, and upgrade your ovens and conveyor lines as you build a mouthwatering pizza empire.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/41e89593b395488ba221827395361962.jpg",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "MINECRAFT Billionaire hospital",
+   "url": "https://www.astrocade.com/games/minecraft-billionaire-hospital/01M8JRH8Q8RF2QCAKCC05D2JCJ",
+   "key": "astrocade.com/games/minecraft-billionaire-hospital/01m8jrh8q8rf2qcakcc05d2jcj",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 7,
+    "astrocade_plays": 14917,
+    "astrocade_likes": 387,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-29",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "zenithsu_astra!!!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/68da77c31aa74fd5aa0a58660efab9ba.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Army Evolution Rush",
+   "url": "https://www.astrocade.com/games/army-evolution-rush/01M7X6RGGC3N3DZ96XSR3A2N3C",
+   "key": "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 8,
+    "astrocade_plays": 80934,
+    "astrocade_likes": 1548,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Lead a mixed army through five rival kingdoms. Recruit swordsmen, archers, and guardians, choose risky routes, unleash commander powers, and conquer original bosses.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fe9327481174939bb10d445c29b1e9d.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pixel Empires: Conquer the World!",
+   "url": "https://www.astrocade.com/games/pixel-empires-conquer-the-world/01M9226WZHFBA6TMFC56B7Z8HB",
+   "key": "astrocade.com/games/pixel-empires-conquer-the-world/01m9226wzhfba6tmfc56b7z8hb",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 9,
+    "astrocade_plays": 12071,
+    "astrocade_likes": 208,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-05",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Start as a tiny nation on a pixel world map and conquer it all! Send troops, grab land, build cities, ports and silos, make alliances and launch nukes. Own 80% to win!",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1796439637093_01M922AZ35BXKNWQQW3BMVC8Z5.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Fruit Hero Simulator",
+   "url": "https://www.astrocade.com/games/fruit-hero-simulator/01M88MEAQC4380GNXB90CZ0W4Q",
+   "key": "astrocade.com/games/fruit-hero-simulator/01m88meaqc4380gnxb90cz0w4q",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 10,
+    "astrocade_plays": 21816,
+    "astrocade_likes": 576,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-25",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Sail seven seas, eat magic fruits with wild powers, beat bosses and sea monsters, and become the strongest on the seas.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/be20cc24597c4803bfc083e0eb3d0072.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Skiteels Master",
+   "url": "https://www.astrocade.com/games/skiteels-master/01M90P84BWXJ8H13YWPZ3DJ6VB",
+   "key": "astrocade.com/games/skiteels-master/01m90p84bwxj8h13ywpz3dj6vb",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 11,
+    "astrocade_plays": 55720,
+    "astrocade_likes": 824,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-04",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Cook fruity syrup, squeeze fresh fruit, spin on rainbow sugar shells and stamp the S! Run a 16-step Skiteels factory, earn stars and unlock new flavors.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/833a91137b1541549f0d630df1a6706d.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Cheesy Egg Mini Bread Maker",
+   "url": "https://www.astrocade.com/games/cheesy-egg-mini-bread-maker/01M8GAP76B70WX86CK61QPQCQW",
+   "key": "astrocade.com/games/cheesy-egg-mini-bread-maker/01m8gap76b70wx86ck61qpqcqw",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 12,
+    "astrocade_plays": 19462,
+    "astrocade_likes": 288,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-29",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Crack eggs, pour milk, blend the batter and bake golden cheesy mini breads — then pull one apart for the ultimate stretchy cheese reveal! 🧀",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/c21e3bb34d624acd9356d005b4fe32c5.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Madara Shadow Reign 2",
+   "url": "https://www.astrocade.com/games/madara-shadow-reign-2/01M7DGFYS21V3PHWGGE47NN3XQ",
+   "key": "astrocade.com/games/madara-shadow-reign-2/01m7dgfys21v3phwgge47nn3xq",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 13,
+    "astrocade_plays": 9102,
+    "astrocade_likes": 198,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-19",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "🔥 MADARA: SHADOW REIGN\n\nEnter a dangerous Anime City where powerful villains have captured your friends!\n\nPlay as Madara Uchiha, explore the mysterious anime world, fight dangerous enemies,",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bcc43c5766cf42ea94acb34bcfce7ff9.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pizza READY 2",
+   "url": "https://www.astrocade.com/games/pizza-ready-2/01M7SG5SVVQWBYHXA45GV5YPXR",
+   "key": "astrocade.com/games/pizza-ready-2/01m7sg5svvqwbyhxa45gv5ypxr",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 14,
+    "astrocade_plays": 8938,
+    "astrocade_likes": 120,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-20",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Bake, stack and serve pizzas in your own 3D shop! Collect cash, unlock ovens, tables and staff, and grow a tiny pizzeria into a pizza empire. 🍕",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/872d74d46ebf429287800c1177fff028.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "SUPERHERO RAMPAGE",
+   "url": "https://www.astrocade.com/games/superhero-rampage/01M7ZCFXM07ZR9SN3T26RCGZRR",
+   "key": "astrocade.com/games/superhero-rampage/01m7zcfxm07zr9sn3t26rcgzrr",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 15,
+    "astrocade_plays": 734,
+    "astrocade_likes": 3,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-21",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "SUPERHERO RAMPAGE: Go LIVE for a city showdown! Webstrike swings, Brute smashes, and every stunt sends Metro City into a viral frenzy. 🔴🚀",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e96ca4e614d04d058fc14bcfac69abcd.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Conflicto Celestial",
+   "url": "https://www.astrocade.com/games/conflicto-celestial/01KMR75GBANHH3Y062ZQQXDN6S",
+   "key": "astrocade.com/games/conflicto-celestial/01kmr75gbanhh3y062zqqxdn6s",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 16,
+    "astrocade_plays": 5983,
+    "astrocade_likes": 78,
+    "chart_new_entry": false
+   },
+   "published": "2026-03-27",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Command angels or demons in an epic battle! Deploy units, cast spells, and conquer the battlefield in this strategic war game.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_49817f4e-68f3-48ec-b463-e6f449d3929f.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Banana Float",
+   "url": "https://www.astrocade.com/games/banana-float/01M4M7FZBVF3QHPVRD6MPCZG90",
+   "key": "astrocade.com/games/banana-float/01m4m7fzbvf3qhpvrd6mpczg90",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 17,
+    "astrocade_plays": 61382,
+    "astrocade_likes": 1679,
+    "chart_new_entry": true
+   },
+   "published": "2026-10-11",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Mix, bake, and decorate your perfect cupcake in this delightful cooking game!",
+   "image": "https://dzmv1mxivz48k.cloudfront.net/images/Google_104000540061240440497/1791728211852_01M4NN5NWCYJVG65PNK6PGYWDK.46a92816-8354-4e69-81db-6df978387891.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "BUS Drive ultimate travel in odisha",
+   "url": "https://www.astrocade.com/games/bus-drive-ultimate-travel-in-odisha/01M7WBYTXK45EZ1Z3M85MZGPNQ",
+   "key": "astrocade.com/games/bus-drive-ultimate-travel-in-odisha/01m7wbytxk45ez1z3m85mzgpnq",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 18,
+    "astrocade_plays": 206,
+    "astrocade_likes": 4,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-03",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Watch passengers board your bus at a bustling city depot in this detailed 3D simulation experience.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/277e95c37b8249f6baf6a4d7fb622223.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "ASTRO THEFT AUTO: Vice City",
+   "url": "https://www.astrocade.com/games/astro-theft-auto-vice-city/01M9456ZTZ6G5V0WBKXCM0XQ8Y",
+   "key": "astrocade.com/games/astro-theft-auto-vice-city/01m9456ztz6g5v0wbkxcm0xq8y",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 19,
+    "astrocade_plays": 4600,
+    "astrocade_likes": 105,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-06",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Rule neon Vice City as Tommy Verdetti! Cruise Ocean Beach, steal 80s supercars, take over Malibu Club & Vercetti Estate, and survive 5-star chases to Modern Talking.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/59a9aa289e3445cfa5629aa0b1d29726.jpg",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Steal a Pokémon",
+   "url": "https://www.astrocade.com/games/steal-a-pokémon/01M7D5M91YRKG1SN5TC8MYG98W",
+   "key": "astrocade.com/games/steal-a-pokémon/01m7d5m91yrkg1sn5tc8myg98w",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 20,
+    "astrocade_plays": 37544,
+    "astrocade_likes": 650,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-29",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Grab eggs from giant Alpha Pokémon, outrun them home, hatch Pokémon and train on your treadmill to reach rarer biomes!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d8831c11541b471697cdaf85c05db660.webp",
+   "passes": false
+  }
+ ]
+}
