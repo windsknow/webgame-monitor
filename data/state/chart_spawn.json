@@ -1,6 +1,6 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "keys": [
   "spawn.co/@retro/underground-warfare",
   "spawn.co/@mattshumer/aftershock",
@@ -12,16 +12,16 @@
   "spawn.co/@izkimar/diablo-survivors",
   "spawn.co/@j/orrow",
   "spawn.co/@stranger4ever95/steal-an-egg",
-  "spawn.co/@saratogaxp/block-summit",
   "spawn.co/@bigyahu/win7-simulator",
   "spawn.co/@b4157742/lucky-dragon-fishing",
+  "spawn.co/@j/the-long-road",
+  "spawn.co/@saratogaxp/block-summit",
   "spawn.co/@poisoncode/shogun-s-fate",
   "spawn.co/@yisus/die-again",
-  "spawn.co/@j/the-long-road",
   "spawn.co/@robot/mog",
   "spawn.co/@fracture/glint",
-  "spawn.co/@kevin/spawn-turismo",
-  "spawn.co/@yuidev/flickshot"
+  "spawn.co/@jure/fernlight-2",
+  "spawn.co/@kevin/spawn-turismo"
  ],
  "seen": {
   "spawn.co/@tiger/dust-2-dm": "2026-11-12",
@@ -57,6 +57,7 @@
   "spawn.co/@enixs228567/counter-flame": "2026-12-08",
   "spawn.co/@j/the-long-road": "2026-12-10",
   "spawn.co/@b4157742/lucky-dragon-fishing": "2026-12-11",
-  "spawn.co/@mattshumer/aftershock": "2026-12-12"
+  "spawn.co/@mattshumer/aftershock": "2026-12-12",
+  "spawn.co/@jure/fernlight-2": "2026-12-17"
  }
 }
