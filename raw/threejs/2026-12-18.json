@@ -1,0 +1,809 @@
+{
+ "date": "2026-12-18",
+ "channel": "threejs",
+ "count": 50,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "threejs",
+   "title": "Hiroshima Archive: Visualizing the Mushroom Cloud and Black Rain on a 3D Map Built with Navara",
+   "url": "https://hiroshima.mapping.jp/index_en.html",
+   "key": "hiroshima.mapping.jp",
+   "source_url": "https://discourse.threejs.org/t/hiroshima-archive-visualizing-the-mushroom-cloud-and-black-rain-on-a-3d-map-built-with-navara/98991",
+   "metrics": {
+    "threejs_views": 136,
+    "threejs_replies": 1,
+    "threejs_likes": 4
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’d like to share Hiroshima Archive, a digital archive that maps the testimonies and photographs of atomic bomb survivors in Hiroshima. It was built with Navara, an open-source map engine that uses Three.js for rendering, and released this week as a joint research project between Profes"
+  },
+  {
+   "channel": "threejs",
+   "title": "DrivePhysicsLab — Open-source Vehicle Physics SDK for Three.js",
+   "url": "https://wikkiwk.github.io/DrivePhysicsLab/",
+   "key": "wikkiwk.github.io/drivephysicslab",
+   "source_url": "https://discourse.threejs.org/t/drivephysicslab-open-source-vehicle-physics-sdk-for-three-js/98900",
+   "metrics": {
+    "threejs_views": 80,
+    "threejs_replies": 1,
+    "threejs_likes": 3
+   },
+   "published": "2026-12-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’ve been developing DrivePhysicsLab, an open-source vehicle dynamics SDK for JavaScript and Three.js, with an interactive browser-based physics laboratory. Features: Configurable vehicle dynamics and suspension Tire forces, friction ellipse and slip simulation Aerodynamics and wind vis"
+  },
+  {
+   "channel": "threejs",
+   "title": "Tug Theory — Real-time 90 Hz WebGL2 cloth cutting, hair-dryer airflow & procedural 8D–60D knit shader studio (Three.js r174)",
+   "url": "https://playtugtheory.com/simulator/",
+   "key": "playtugtheory.com",
+   "source_url": "https://discourse.threejs.org/t/tug-theory-real-time-90-hz-webgl2-cloth-cutting-hair-dryer-airflow-procedural-8d-60d-knit-shader-studio-three-js-r174/98989",
+   "metrics": {
+    "threejs_views": 271,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-12",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Hi everyone, I’ve been building Tug Theory , a client-side 3D textile &amp; cloth physics studio powered by Three.js r174 and custom WebGL2 GLSL shaders, and just shipped v2.3 . Live Studio (3 free pulls, no signup): https://playtugtheory.com/ Simulator Overview: Browser 3D Cloth, Cutting &amp; Stoc"
+  },
+  {
+   "channel": "threejs",
+   "title": "Interactive 3D Robotic Arm Simulation – Three.js & Blender",
+   "url": "https://rashal5.github.io/robotic-arm-site/",
+   "key": "rashal5.github.io/robotic-arm-site",
+   "source_url": "https://discourse.threejs.org/t/interactive-3d-robotic-arm-simulation-three-js-blender/98993",
+   "metrics": {
+    "threejs_views": 181,
+    "threejs_replies": 5,
+    "threejs_likes": 5
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Screenshot 2026-12-11 114319 1891×878 118 KB Screenshot 2026-12-11 114710 1331×615 185 KB Hi everyone! I would like to share my interactive 3D robotic arm simulation built using Three.js, React Three Fiber, and Blender. The idea behind this project is to explore how industrial robotic systems can be"
+  },
+  {
+   "channel": "threejs",
+   "title": "Claymation kit: stop-motion plasticine scenes in three.js, built from SDF shapes (open source)",
+   "url": "https://fournarin.github.io/claymation/games/pad-hop/",
+   "key": "fournarin.github.io/claymation",
+   "source_url": "https://discourse.threejs.org/t/claymation-kit-stop-motion-plasticine-scenes-in-three-js-built-from-sdf-shapes-open-source/98891",
+   "metrics": {
+    "threejs_views": 69,
+    "threejs_replies": 2,
+    "threejs_likes": 3
+   },
+   "published": "2026-12-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I’ve been building a small kit that makes three.js scenes look like stop-motion clay, and I’d like to share how it works. Play the clay game: Pad Hop Code (MIT): GitHub - fournarin/claymation: An agent skill that makes stop-motion clay scenes, loops, web pages and games in three.js. · GitHub How the"
+  },
+  {
+   "channel": "threejs",
+   "title": "Grid Hour — A multiplayer racing game built with Three.js that loads in ~1.8 MB on mobile",
+   "url": "https://gridhour.gg",
+   "key": "gridhour.gg",
+   "source_url": "https://discourse.threejs.org/t/grid-hour-a-multiplayer-racing-game-built-with-three-js-that-loads-in-1-8-mb-on-mobile/98966",
+   "metrics": {
+    "threejs_views": 82,
+    "threejs_replies": 1,
+    "threejs_likes": 2
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "also used openai codex extensively throughout development, including for debugging physics and load testing",
+   "desc": "image 1920×1080 346 KB hey everyone, a while back i was playing around with levelsio’s flight simulator and wondered how difficult it would be to build something similar for cars. wanted to see how close i could get to something like the older NFS games, while keeping everything playable directly in"
+  },
+  {
+   "channel": "threejs",
+   "title": "Drift Network – a multiplayer drift game in the browser where players build the tracks",
+   "url": "https://playdriftnetwork.com",
+   "key": "playdriftnetwork.com",
+   "source_url": "https://discourse.threejs.org/t/drift-network-a-multiplayer-drift-game-in-the-browser-where-players-build-the-tracks/98987",
+   "metrics": {
+    "threejs_views": 46,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all! I’ve been building Drift Network , a free multiplayer drift game that runs in the browser on three.js. No install, works on desktop and phone. Play: https://playdriftnetwork.com 04-desert-drift-battle 1920×1080 417 KB What you can do Drift around an open island city with other players online"
+  },
+  {
+   "channel": "threejs",
+   "title": "Two Worlds: a portfolio where the 3D world melts into its digital twin, with a narrator who walks a tightrope",
+   "url": "https://ronit-radhanpura.vercel.app",
+   "key": "ronit-radhanpura.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/two-worlds-a-portfolio-where-the-3d-world-melts-into-its-digital-twin-with-a-narrator-who-walks-a-tightrope/98972",
+   "metrics": {
+    "threejs_views": 35,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "A fluid simulation follows the cursor and masks the lit scene into its cyan wireframe twin",
+   "desc": "Hi all! I build the systems behind businesses, so I wanted a portfolio that shows that hidden second world instead of a grid of thumbnails. Live: https://ronit-radhanpura.vercel.app What’s in it: The intro splits the screen along a liquid orange seam. The seam is also the loading bar. While it fills"
+  },
+  {
+   "channel": "threejs",
+   "title": "rocketbox-threejs: the 115 Microsoft Rocketbox avatars as small glTF files, with 25 shared animations and a loader",
+   "url": "https://ch-bas.github.io/rocketbox-threejs/",
+   "key": "ch-bas.github.io/rocketbox-threejs",
+   "source_url": "https://discourse.threejs.org/t/rocketbox-threejs-the-115-microsoft-rocketbox-avatars-as-small-gltf-files-with-25-shared-animations-and-a-loader/99008",
+   "metrics": {
+    "threejs_views": 114,
+    "threejs_replies": 2,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, I converted the Microsoft Rocketbox avatars to optimised .glb files for three.js, along with 25 of their animations, and wrote a small loader for them. Rocketbox is a library of 115 human avatars with facial blendshapes, released by Microsoft under the MIT License in 2020. The sources are FB"
+  },
+  {
+   "channel": "threejs",
+   "title": "Building an Home/Cafe/Office builder and visualizer for everyone",
+   "url": "https://loftcraft.app/design/cafe",
+   "key": "loftcraft.app",
+   "source_url": "https://discourse.threejs.org/t/building-an-home-cafe-office-builder-and-visualizer-for-everyone/98978",
+   "metrics": {
+    "threejs_views": 30,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Link: https://loftcraft.app/design/cafe Unlimited projects on local browswer, no signin needed I have added many features, and there is long way to go"
+  },
+  {
+   "channel": "threejs",
+   "title": "TrueDraft CAD (AGPL-3.0): browser 2D-to-3D floor plan CAD, multi-story cutaway & watertight STL export (Three.js 0.187 + Svelte 5)",
+   "url": "https://www.truedraftcad.com/studio",
+   "key": "truedraftcad.com",
+   "source_url": "https://discourse.threejs.org/t/truedraft-cad-agpl-3-0-browser-2d-to-3d-floor-plan-cad-multi-story-cutaway-watertight-stl-export-three-js-0-187-svelte-5/98893",
+   "metrics": {
+    "threejs_views": 77,
+    "threejs_replies": 4,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone — I’ve been building TrueDraft CAD , an open-source ( GNU AGPL-3.0 ) browser-native 2D/3D architectural floor plan CAD studio, and wanted to share the Three.js geometry pipeline with the Showcase community. Live studio (zero signup): https://www.truedraftcad.com/studio Source code (AGPL-"
+  },
+  {
+   "channel": "threejs",
+   "title": "Brickstory Studio",
+   "url": "https://brickstory-lime.vercel.app/",
+   "key": "brickstory-lime.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/brickstory-studio/98971",
+   "metrics": {
+    "threejs_views": 21,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey folks, I’ve made this and wanted to submit this project to the gallery! image 1887×933 269 KB brickstory-lime.vercel.app Brickstory — monte qualquer coisa, peça por peça Um estúdio 3D de blocos no navegador: monte à mão, ligue luzes e circuitos e grave vídeos da montagem. Grátis."
+  },
+  {
+   "channel": "threejs",
+   "title": "An 11-minute animated horror film rendered entirely with three.js",
+   "url": "https://www.youtube.com/watch?v=EF0xqoSQQcU",
+   "key": "youtube.com/watch/ef0xqosqqcu",
+   "source_url": "https://discourse.threejs.org/t/an-11-minute-animated-horror-film-rendered-entirely-with-three-js/99353",
+   "metrics": {
+    "threejs_views": 21,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I make animated stories for YouTube, and this one is 11:40 of three.js, rendered frame by frame to video instead of running live. The sets are 3D. The characters are SVG billboards with ink outlines, so everything reads as a drawing. Every animation is a pure function of t. No Date, no Math.random, "
+  },
+  {
+   "channel": "threejs",
+   "title": "Drift World — An arcade drifting game set in detailed cartoon recreations of real cities",
+   "url": "https://driftworld.io/",
+   "key": "driftworld.io",
+   "source_url": "https://discourse.threejs.org/t/drift-world-an-arcade-drifting-game-set-in-detailed-cartoon-recreations-of-real-cities/99288",
+   "metrics": {
+    "threejs_views": 37,
+    "threejs_replies": 3,
+    "threejs_likes": 4
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I’m making a browser game in Three.js where you drift through real cities reimagined as cartoon racetracks. Finish a run and you can race your ghost to see where you’re losing time. Play Drift World Red convertible drifting along Victoria Harbour with the Hong Kong skyline and a red-sailed boat at n"
+  },
+  {
+   "channel": "threejs",
+   "title": "OhmYard: 52 interactive cel-shaded Three.js electronics & AC breaker workbenches",
+   "url": "https://ohmyard.com",
+   "key": "ohmyard.com",
+   "source_url": "https://discourse.threejs.org/t/ohmyard-52-interactive-cel-shaded-three-js-electronics-ac-breaker-workbenches/98895",
+   "metrics": {
+    "threejs_views": 39,
+    "threejs_replies": 1,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "gallery-1 1270×760 146 KB Hi everyone! Sharing a browser-native educational WebGL project built with Three.js: OhmYard — an interactive 3D electronics and household electrical safety workbench covering 52 real-time circuit labs. Rendering &amp; Architecture Notes Cel-Shaded Toon + Crease-Angle Ink O"
+  },
+  {
+   "channel": "threejs",
+   "title": "Palaces Through Time — Reconstructing Lost Chinese Palaces with Three.js",
+   "url": "https://glengao1222.github.io/gongque-millennium-community/atlas.html",
+   "key": "glengao1222.github.io/gongque-millennium-community",
+   "source_url": "https://discourse.threejs.org/t/palaces-through-time-reconstructing-lost-chinese-palaces-with-three-js/98996",
+   "metrics": {
+    "threejs_views": 77,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’d like to share a personal project I’ve been working on: Palaces Through Time (宫阙千年) , an interactive digital museum exploring the imperial palaces of ancient China. The goal is to bring lost architectural heritage back to life through historical research, archaeological references, 3"
+  },
+  {
+   "channel": "threejs",
+   "title": "Berlin Syndikat – open-source crime/strategy game on a 3D Berlin generated from OpenStreetMap",
+   "url": "https://damiendrash.github.io/berlin-syndikat/",
+   "key": "damiendrash.github.io/berlin-syndikat",
+   "source_url": "https://discourse.threejs.org/t/berlin-syndikat-open-source-crime-strategy-game-on-a-3d-berlin-generated-from-openstreetmap/98995",
+   "metrics": {
+    "threejs_views": 75,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "Built with heavy help from Claude (AI)",
+   "desc": "Hi everyone! I’d like to share Berlin Syndikat , a browser game built with three.js (r170) and Vite. Play: BERLIN SYNDIKAT – Vom Einzelgänger zur Großfamilie Source (MIT license): GitHub - DamienDrash/berlin-syndikat: Underworld game on the real map of Berlin – runs in the browser (Three.js, OpenStr"
+  },
+  {
+   "channel": "threejs",
+   "title": "Desk & Wall — Walkable 3D Ontario Hardware Loft (Three.js + 12 Vanilla-JS Engines + OpenCASCADE CAD)",
+   "url": "https://deskandwall.com/room/",
+   "key": "deskandwall.com",
+   "source_url": "https://discourse.threejs.org/t/desk-wall-walkable-3d-ontario-hardware-loft-three-js-12-vanilla-js-engines-opencascade-cad/99009",
+   "metrics": {
+    "threejs_views": 72,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Built an interactive Three.js 3D loft to preview two offline hardware pieces we’re machining in Cambridge, Ontario before Batch 1 cuts start: deskandwall.com Desk &amp; Wall — Walk the 3D Hardware Loft Explore our offline walnut, 6061 billet aluminum &amp; C360 brass objects in a live 3D dark-plaste"
+  },
+  {
+   "channel": "threejs",
+   "title": "Nazaré Canyon: switch off the ocean and see why the waves get so big",
+   "url": "https://romandenisov.com/nazare",
+   "key": "romandenisov.com",
+   "source_url": "https://discourse.threejs.org/t/nazare-canyon-switch-off-the-ocean-and-see-why-the-waves-get-so-big/98897",
+   "metrics": {
+    "threejs_views": 54,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I wanted to show my kids why the waves at Nazaré in Portugal get so big. “There’s a canyon under the water” doesn’t work on kids. So I built a page where you can switch the ocean off and look. Live: Nazaré Waves: 3D Canyon Map, Wave Forecast &amp; When to Go map-canyon-drained 1920×1200 215 KB How i"
+  },
+  {
+   "channel": "threejs",
+   "title": "Keeping a decal under the cursor as it moves around a 3D mask",
+   "url": "https://cops.ludicrpg.com/en/masks/spirale-bleue/",
+   "key": "cops.ludicrpg.com",
+   "source_url": "https://discourse.threejs.org/t/keeping-a-decal-under-the-cursor-as-it-moves-around-a-3d-mask/98974",
+   "metrics": {
+    "threejs_views": 47,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "Keeping a decal under the cursor as it moves around a 3D mask",
+   "desc": "I built a 3D mask painter in Three.js for a tabletop game. The tricky part of dragging a decal around the forehead is keeping the exact pixel you grabbed under the cursor. The 35th Blue Spiral | 3D mask for the COPS tabletop RPG A spiral marks the forehead, and dark blue bands curl across the pale b"
+  },
+  {
+   "channel": "threejs",
+   "title": "VbRally – a 2005 car physics project, rebooted as a browser rally game",
+   "url": "https://vroom.vbarcade.fr/",
+   "key": "vroom.vbarcade.fr",
+   "source_url": "https://discourse.threejs.org/t/vbrally-a-2005-car-physics-project-rebooted-as-a-browser-rally-game/99301",
+   "metrics": {
+    "threejs_views": 10,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "Full disclosure:  the reboot was built with Claude (Anthropic’s AI assistant) as a coding partner",
+   "desc": "Hi everyone! I’d like to share VbRally , a retro arcade rally game running entirely in the browser (desktop and mobile): https://vroom.vbarcade.fr A bit of history: this started in 2005 , when my friend ZeBat and I were building a car game in C++. ZeBat wrote the physics: each car is a cube of 8 mas"
+  },
+  {
+   "channel": "threejs",
+   "title": "EXP_05 // Geometric Dimensional Emergence Flowing Light",
+   "url": "https://www.austensor.com/page5",
+   "key": "austensor.com",
+   "source_url": "https://discourse.threejs.org/t/exp-05-geometric-dimensional-emergence-flowing-light/99006",
+   "metrics": {
+    "threejs_views": 42,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Austensor by Ausdata Science Austensor — Computational Art &amp; WebGL Lab by Ausdata Science Austensor is an interactive WebGL art experiment created and maintained by Ausdata Science Pty Ltd, exploring tensor fields and mathematical aesthetics. Flowing Light · Neon Photonic Geodesic 01 / Curatoria"
+  },
+  {
+   "channel": "threejs",
+   "title": "The Peony Pavilion (游園驚夢) — A four-act browser puzzle inspired by Monument Valley",
+   "url": "https://youyuan-song.pages.dev/",
+   "key": "youyuan-song.pages.dev",
+   "source_url": "https://discourse.threejs.org/t/the-peony-pavilion-a-four-act-browser-puzzle-inspired-by-monument-valley/98980",
+   "metrics": {
+    "threejs_views": 42,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Play free on desktop or mobile: https://youyuan-song.pages.dev/ I’m a film art director, and I built this four-act browser puzzle in Three.js. The perspective puzzles of Monument Valley inspired the game , while the story comes from Tang Xianzu’s The Peony Pavilion , a classic of Kunqu opera. The co"
+  },
+  {
+   "channel": "threejs",
+   "title": "Forever Grid V2: an infinite photo grid that bends as you drag ",
+   "url": "https://fwdapps.net/p/fg/",
+   "key": "fwdapps.net",
+   "source_url": "https://discourse.threejs.org/t/forever-grid-v2-an-infinite-photo-grid-that-bends-as-you-drag/98902",
+   "metrics": {
+    "threejs_views": 40,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I’ve been working on a Three.js photo grid you can drag in any direction. The bend follows your drag speed, and each photo shifts a little inside its frame. One detail that took a few tries was getting a horizontal drag on a wide monitor to feel as curved as a vertical one. Each tile can open a coll"
+  },
+  {
+   "channel": "threejs",
+   "title": "Colibrí – A 3D iPad you can draw on, built on a PC in Peru",
+   "url": "https://colibri-m5.cayte-iagemi.chatgpt.site/",
+   "key": "colibri-m5.cayte-iagemi.chatgpt.site",
+   "source_url": "https://discourse.threejs.org/t/colibri-a-3d-ipad-you-can-draw-on-built-on-a-pc-in-peru/98969",
+   "metrics": {
+    "threejs_views": 43,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I’ve never owned an iPad, so I built one with Three.js on my PC in Arequipa, Peru. I wanted to see what would happen if the visitor got to finish the animation. Try Colibrí in your browser · Watch the 23-second film Colibrí, a hummingbird with a golden wing on the virtual iPad Pro 1200×630 115 KB Ch"
+  },
+  {
+   "channel": "threejs",
+   "title": "A rainy pre-dawn car scene as a game's website header, built in three.js",
+   "url": "https://backbymorning.com",
+   "key": "backbymorning.com",
+   "source_url": "https://discourse.threejs.org/t/a-rainy-pre-dawn-car-scene-as-a-games-website-header-built-in-three-js/98899",
+   "metrics": {
+    "threejs_views": 34,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-11",
+   "passes": false,
+   "ai_hint": "The portrait itself is an AI-generated image; the scene, lighting and animation around her are built in code",
+   "desc": "The header of our visual novel’s website is a small real-time scene: you’re in the back seat of a parked car before dawn, rain on the glass, and Ivy, one of the characters, leans in at the passenger window with two coffees. Most of it is built in code with three.js: Wet glass. Spherical beads refrac"
+  },
+  {
+   "channel": "threejs",
+   "title": "An interactive Radeon RX 7800 XT teardown with 2,133 selectable parts",
+   "url": "https://yakotoshi.github.io/radeon-7800-xt-3d/?lang=en&t=42&part=0408",
+   "key": "yakotoshi.github.io/radeon-7800-xt-3d",
+   "source_url": "https://discourse.threejs.org/t/an-interactive-radeon-rx-7800-xt-teardown-with-2-133-selectable-parts/98985",
+   "metrics": {
+    "threejs_views": 33,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "I built this with help from OpenAI Codex",
+   "desc": "Open the model at part 0408 and try Detach , then Resume . The tiny ceramic capacitor goes back onto the PCB, the camera pulls out, and the heatsink continues lifting from the exact point where the tour paused. I wanted to be able to interrupt a 3D teardown and explore something the camera would usu"
+  },
+  {
+   "channel": "threejs",
+   "title": "Drome: a website builder built on three.js",
+   "url": "https://drome.site/",
+   "key": "drome.site",
+   "source_url": "https://discourse.threejs.org/t/drome-a-website-builder-built-on-three-js/98979",
+   "metrics": {
+    "threejs_views": 33,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey, I’m building Drome, a website builder with a visual editor for sites can be rendered entirely in three.js. Drome Drome — Interactive website builder Stop blending in. Build award-quality websites in minutes, with motion and effects, no code. Free to build. How it works: One canvas per site. Tex"
+  },
+  {
+   "channel": "threejs",
+   "title": "Helix: a DNA double helix of 96 instanced beads that unzips and rewrites one letter on scroll",
+   "url": "https://siteinone.app/prompts/helix",
+   "key": "siteinone.app",
+   "source_url": "https://discourse.threejs.org/t/helix-a-dna-double-helix-of-96-instanced-beads-that-unzips-and-rewrites-one-letter-on-scroll/98984",
+   "metrics": {
+    "threejs_views": 32,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "Live demo and prompt page:  Helix: Biotech Website Prompt for Claude Code &amp; Lovable",
+   "desc": "Helix is the site of a made-up gene-editing lab. The hero is a studio-lit double helix: 96 instanced glossy beads and 48 base-pair rungs. It grows in from left to right, pair by pair, leans a little toward the pointer, and names the base pair under it. On scroll the helix does an edit: an eight-base"
+  },
+  {
+   "channel": "threejs",
+   "title": "Globatics: live website visitors on a globe.gl globe, with a 2D canvas overlay drawn in the same frame",
+   "url": "https://globatics.live/share/gai4D1JLTU782tq215Zo1g/live",
+   "key": "globatics.live",
+   "source_url": "https://discourse.threejs.org/t/globatics-live-website-visitors-on-a-globe-gl-globe-with-a-2d-canvas-overlay-drawn-in-the-same-frame/98994",
+   "metrics": {
+    "threejs_views": 31,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "Traffic sources (Google, ChatGPT, Reddit…) are DOM buttons placed around the globe with the source’s logo, so they stay sharp and clickable",
+   "desc": "I’m the maker of Globatics, a web analytics tool where each visit shows up on a globe about a second after it happens. The globe is globe.gl on top of three.js. Here is how it’s put together. Live demo, read-only, real traffic from one of my own sites, visitor identities hidden, no sign-up: Globatic"
+  },
+  {
+   "channel": "threejs",
+   "title": "Side B, a Three.js story where a slider can erase a conversation",
+   "url": "https://lookatshow.ru/side-b/story",
+   "key": "lookatshow.ru",
+   "source_url": "https://discourse.threejs.org/t/side-b-a-three-js-story-where-a-slider-can-erase-a-conversation/98976",
+   "metrics": {
+    "threejs_views": 32,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "I gave GPT-6.3 Astra in ChatGPT one creative prompt and an old HTML deck",
+   "desc": "I gave GPT-6.3 Astra in ChatGPT one creative prompt and an old HTML deck. I asked for a 3D presentation where the audience could do something that mattered. Codex built the original in Russian. The English adaptation came later. Play Side B with sound . In scene 5, move the slider while the tape is "
+  },
+  {
+   "channel": "threejs",
+   "title": "EXP_04 // Geometric Dimensional Emergence Wireframe Depth",
+   "url": "https://www.austensor.com/page4",
+   "key": "austensor.com",
+   "source_url": "https://discourse.threejs.org/t/exp-04-geometric-dimensional-emergence-wireframe-depth/98982",
+   "metrics": {
+    "threejs_views": 27,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Austensor by Ausdata Science Austensor — Computational Art &amp; WebGL Lab by Ausdata Science Austensor is an interactive WebGL art experiment created and maintained by Ausdata Science Pty Ltd, exploring tensor fields and mathematical aesthetics. EXP_04 // Geometric Dimensional Emergence Wireframe D"
+  },
+  {
+   "channel": "threejs",
+   "title": "Somewhere, For You — open-source Three.js world with 9-state sky shader, analytic two-bone IK, and floating-origin space flight",
+   "url": "https://somewhere.ibrahimsultan.com/",
+   "key": "somewhere.ibrahimsultan.com",
+   "source_url": "https://discourse.threejs.org/t/somewhere-for-you-open-source-three-js-world-with-9-state-sky-shader-analytic-two-bone-ik-and-floating-origin-space-flight/99357",
+   "metrics": {
+    "threejs_views": 21,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I open-sourced **Somewhere, For You**, a desktop browser 3D world built with Three.js, React Three Fiber, and TypeScript. You walk an Indian meadow (gulmohar trees, clay diyas that go out in the rain, a chai stall, a mela, peacocks), ride seven horse breeds, fly winged horses or a dragon, and climb "
+  },
+  {
+   "channel": "threejs",
+   "title": "Free in-browser GLB inspector that shows what makes a model heavy",
+   "url": "https://xprtix.com/3d/optimize-glb-for-mobile",
+   "key": "xprtix.com",
+   "source_url": "https://discourse.threejs.org/t/free-in-browser-glb-inspector-that-shows-what-makes-a-model-heavy/98968",
+   "metrics": {
+    "threejs_views": 21,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I built a free tool for the question I kept asking about GLB files: why is this model so heavy, and what should I fix first? You drop in a GLB, glTF, OBJ, STL or PLY file and it shows triangles, draw calls, texture memory and file size against targets you set. It ranks every part by its triangles so"
+  },
+  {
+   "channel": "threejs",
+   "title": "OpenCraft – Zero-Download WebGL Voxel Sandbox (4.19 km² Rome 3D, 1,234+ Blocks) & Browser 3D Schematic Viewer",
+   "url": "https://playopencraft.com/",
+   "key": "playopencraft.com",
+   "source_url": "https://discourse.threejs.org/t/opencraft-zero-download-webgl-voxel-sandbox-4-19-km-rome-3d-1-234-blocks-browser-3d-schematic-viewer/99361",
+   "metrics": {
+    "threejs_views": 21,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I wanted to share OpenCraft , a browser-native 3D voxel sandbox and Minecraft schematic viewer built with Three.js WebGL: Live app (zero login, zero ads): https://playopencraft.com/ 4.19 km² Ancient Rome (AD 320) playable voxel world: Explore Ancient Rome 3D (AD 320) in Your Browser — O"
+  },
+  {
+   "channel": "threejs",
+   "title": "Gitropolis: a 3D city of GitHub developers, now with Blender-built models",
+   "url": "https://gitropolis.space",
+   "key": "gitropolis.space",
+   "source_url": "https://discourse.threejs.org/t/gitropolis-a-3d-city-of-github-developers-now-with-blender-built-models/99359",
+   "metrics": {
+    "threejs_views": 20,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Gitropolis is a 3D city where every developer is a tower, and the tower’s height comes from their public commits. It runs in the browser on three.js: https://gitropolis.space The first version was all boxes and cones from code. Over three days I replaced almost every shape with models built in Blend"
+  },
+  {
+   "channel": "threejs",
+   "title": "I made a microscope slide come alive",
+   "url": "https://buft.io/p/epam2021",
+   "key": "buft.io",
+   "source_url": "https://discourse.threejs.org/t/i-made-a-microscope-slide-come-alive/99338",
+   "metrics": {
+    "threejs_views": 15,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey! I’m Igor. I used to work on a microscope slide viewer for scientists. For my portfolio I wanted to make a slide come alive, so I let the tissue itself draw the map. buft.io EPAM: 30 GB slide viewer — Igor Ostanin Software engineer at EPAM. Map-like navigation, shared annotation, and AI assistan"
+  },
+  {
+   "channel": "threejs",
+   "title": "Bull.io – an 8-player bull brawl in a 3D festival arena",
+   "url": "https://cow.54321.kr/",
+   "key": "cow.54321.kr",
+   "source_url": "https://discourse.threejs.org/t/bull-io-an-8-player-bull-brawl-in-a-3d-festival-arena/99318",
+   "metrics": {
+    "threejs_views": 13,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’d like to share Bull.io , a real-time multiplayer bull brawl made with plain three.js r187 (Vite, no framework). Play Bull.io in the browser (free, no sign-up, phone and PC) Eight bulls start in a sand ring that keeps shrinking and moving. You steer with WASD / a joystick and dash int"
+  },
+  {
+   "channel": "threejs",
+   "title": "smart-ai.es: a 60-page website you navigate as a city",
+   "url": "https://smart-ai.es/",
+   "key": "smart-ai.es",
+   "source_url": "https://discourse.threejs.org/t/smart-ai-es-a-60-page-website-you-navigate-as-a-city/99375",
+   "metrics": {
+    "threejs_views": 12,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, sharing a site we built for our AI subsidiary: https://smart-ai.es/ The home page is a city at dusk. Each building is a section of the site (About, Work, News, Team, Services), and the labels in the scene are real links. Click one and the normal page opens in a panel beside the scene. A few "
+  },
+  {
+   "channel": "threejs",
+   "title": "Harbor Boss: an arcade idle container port in three.js (STS cranes, AGVs on A*, 3.5 MB)",
+   "url": "https://trantriluc.itch.io/harbor-boss",
+   "key": "trantriluc.itch.io/harbor-boss",
+   "source_url": "https://discourse.threejs.org/t/harbor-boss-an-arcade-idle-container-port-in-three-js-sts-cranes-agvs-on-a-3-5-mb/99350",
+   "metrics": {
+    "threejs_views": 12,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Harbor Boss is a free browser game I just released: drive a yard tractor around a real-scale container terminal, pick up the boxes the ship-to-shore crane unloads, haul them to the yard and spend the cash to grow the port (more cranes, AGV drivers, a truck gate, a warehouse, bigger ships). Play: Har"
+  },
+  {
+   "channel": "threejs",
+   "title": "Greenhouse designer CAD app made with threejs",
+   "url": "https://greenhousedesigner.com/",
+   "key": "greenhousedesigner.com",
+   "source_url": "https://discourse.threejs.org/t/greenhouse-designer-cad-app-made-with-threejs/99352",
+   "metrics": {
+    "threejs_views": 12,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I’m sharing a video of the 3D walkarounds and scene configurator from Greenhouse Designer ( https://greenhousedesigner.com/ ), a free browser-based DIY greenhouse planner built with Three.js. What the Walkarounds Show Interior &amp; Exterior Movement: Orbit/zoom around the structure or step inside a"
+  },
+  {
+   "channel": "threejs",
+   "title": "Browser GP: multiplayer Formula-style racing in three.js on 23 real circuits",
+   "url": "https://browsergp.com",
+   "key": "browsergp.com",
+   "source_url": "https://discourse.threejs.org/t/browser-gp-multiplayer-formula-style-racing-in-three-js-on-23-real-circuits/99349",
+   "metrics": {
+    "threejs_views": 12,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Browser GP is a free 3D racing game that runs in the browser: https://browsergp.com Some of how it works, for anyone building something similar: Rendering: three.js. The circuits are built at load time from each track’s centre line and real road widths, then dressed with kerbs, barriers, grandstands"
+  },
+  {
+   "channel": "threejs",
+   "title": "SiteWorld: any website as an explorable 3D city",
+   "url": "https://siteworld.alpt.me",
+   "key": "siteworld.alpt.me",
+   "source_url": "https://discourse.threejs.org/t/siteworld-any-website-as-an-explorable-3d-city/99341",
+   "metrics": {
+    "threejs_views": 10,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I built SiteWorld, which crawls a website and renders it as a 3D city with three.js and React Three Fiber. A link graph decides each page’s importance; a deterministic layout turns it into districts, streets and towers (the same site always builds the same city). Tower height = importan"
+  },
+  {
+   "channel": "threejs",
+   "title": "Voltair Studio: a live day/night sky, a 3D flame logo and a moon landing in a studio portfolio",
+   "url": "https://www.voltairstudio.com/",
+   "key": "voltairstudio.com",
+   "source_url": "https://discourse.threejs.org/t/voltair-studio-a-live-day-night-sky-a-3d-flame-logo-and-a-moon-landing-in-a-studio-portfolio/99334",
+   "metrics": {
+    "threejs_views": 11,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, I’m Bennie, a one-person web studio in the south of the Netherlands. My own site is where I try things out: Voltair Studio | Interactive websites, designed with energy What’s in it (all three.js, inside a Next.js site): A flame logo. Modelled in Blender from my 2D logo, exported as a small G"
+  },
+  {
+   "channel": "threejs",
+   "title": "WunderVox: build, rig and animate voxel characters in the browser",
+   "url": "https://whitemagicworld.com/wundervox",
+   "key": "whitemagicworld.com",
+   "source_url": "https://discourse.threejs.org/t/wundervox-build-rig-and-animate-voxel-characters-in-the-browser/99343",
+   "metrics": {
+    "threejs_views": 9,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all. I’ve just released WunderVox, a voxel character studio built on three.js, and wanted to share it here since three.js does the heavy lifting. What it does: build characters block by block (or voxelise a GLB, or open MagicaVoxel .vox), give them a skeleton, play or create animations, and expor"
+  },
+  {
+   "channel": "threejs",
+   "title": "three.js storyboard: plan your shots in 3D together with an AI",
+   "url": "https://aic.aiakiv.net/plugins/rawdev.threejs-storyboard",
+   "key": "aic.aiakiv.net",
+   "source_url": "https://discourse.threejs.org/t/three-js-storyboard-plan-your-shots-in-3d-together-with-an-ai/99326",
+   "metrics": {
+    "threejs_views": 9,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "Play one shot, or all of them in order",
+   "desc": "Hi everyone, I made three.js storyboard, a tool for planning the shots of a short film, a game scene or an ad in 3D. You and an AI work on the same screen: you point at something and say what should change, and the AI changes the scene. It makes drafts, not finished work. Simple mannequins, boxes an"
+  },
+  {
+   "channel": "threejs",
+   "title": "BANG PAWS: a 5 v 5 animal shooter in three.js, and what made it smooth on phones",
+   "url": "https://shootshootbang.fun/paws",
+   "key": "shootshootbang.fun",
+   "source_url": "https://discourse.threejs.org/t/bang-paws-a-5-v-5-animal-shooter-in-three-js-and-what-made-it-smooth-on-phones/99320",
+   "metrics": {
+    "threejs_views": 9,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Our second three.js game after Turbo Clash: BANG PAWS, a 5 v 5 first-person shooter where cartoon animals fight on fifteen maps built at real sizes. A crate that hides a bunny leaves a bear’s head showing, and only small animals fit under low gaps. It runs in the browser on desktop and phones. The f"
+  },
+  {
+   "channel": "threejs",
+   "title": "Photo phone case designer with a 360° preview (three.js)",
+   "url": "https://rpxcustoms.de/pages/customizer",
+   "key": "rpxcustoms.de",
+   "source_url": "https://discourse.threejs.org/t/photo-phone-case-designer-with-a-360-preview-three-js/99346",
+   "metrics": {
+    "threejs_views": 8,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, we run a small print shop and use three.js in our phone case designer. You upload a photo, place it on the case, and then turn the finished case around before ordering. A few things that mattered for us: The case back and camera area use calibrated studio photos of the real case as textures,"
+  },
+  {
+   "channel": "threejs",
+   "title": "I built a local Three.js render toolkit. Can you try the forest demo?",
+   "url": "https://github.com/versysx/threejs-models#first-render",
+   "key": "github.com/versysx/threejs-models",
+   "source_url": "https://discourse.threejs.org/t/i-built-a-local-three-js-render-toolkit-can-you-try-the-forest-demo/99336",
+   "metrics": {
+    "threejs_views": 9,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "I built  threejs-models , an MIT-licensed CLI and Codex skill for turning editable Three",
+   "desc": "I built threejs-models , an MIT-licensed CLI and Codex skill for turning editable Three.js scenes into PNGs and videos locally. One feature I wanted: checking whether a prop disappears behind another object before rendering the whole shot. Could you try the forest demo in the quick start ? No Codex "
+  },
+  {
+   "channel": "threejs",
+   "title": "Rahwan: a scroll-told horse ride through two worlds (r3f, custom shaders)",
+   "url": "https://rahwan.horse/colophon",
+   "key": "rahwan.horse",
+   "source_url": "https://discourse.threejs.org/t/rahwan-a-scroll-told-horse-ride-through-two-worlds-r3f-custom-shaders/99332",
+   "metrics": {
+    "threejs_views": 8,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "01-egypt-opening 1600×1200 215 KB Live: https://rahwan.horse A self-initiated concept: a site for an invented horse-riding outfit, told by scrolling. It is not a real company, so nothing here is for sale. I built it to see how far a story-led WebGL site can go. What happens One horse walks in, and t"
+  }
+ ]
+}
