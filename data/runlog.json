@@ -2377,5 +2377,67 @@
    }
   },
   "x": {}
+ },
+ {
+  "date": "2026-12-20",
+  "mode": "crawl",
+  "collect": {
+   "hn": {
+    "count": 181,
+    "passed": 8,
+    "error": ""
+   },
+   "threejs": {
+    "count": 50,
+    "passed": 0,
+    "error": ""
+   },
+   "github": {
+    "count": 116,
+    "passed": 18,
+    "error": ""
+   },
+   "itch": {
+    "count": 0,
+    "passed": 0,
+    "error": ""
+   },
+   "awesome": {
+    "count": 0,
+    "passed": 0,
+    "error": ""
+   },
+   "spawn": {
+    "count": 20,
+    "passed": 1,
+    "error": ""
+   },
+   "verse8": {
+    "count": 41,
+    "passed": 0,
+    "error": ""
+   },
+   "astrocade": {
+    "count": 20,
+    "passed": 7,
+    "error": ""
+   },
+   "rosebud": {
+    "count": 15,
+    "passed": 0,
+    "error": ""
+   },
+   "wavedash": {
+    "count": 1,
+    "passed": 0,
+    "error": ""
+   },
+   "fable52": {
+    "count": 5,
+    "passed": 0,
+    "error": ""
+   }
+  },
+  "x": {}
  }
 ]
