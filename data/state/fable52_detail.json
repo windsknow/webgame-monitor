@@ -2423,5 +2423,55 @@
    "ai_hint": "",
    "checked": "2026-12-12"
   }
+ },
+ "eclipse-tokyo-astra": {
+  "play_url": "https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/",
+  "source_repo": "https://github.com/shim0114/eclipse-tokyo",
+  "author_url": "https://github.com/shim0114",
+  "has_prompt": false,
+  "listed": "2026-12-16",
+  "origin": {
+   "x": {},
+   "repo": {
+    "url": "https://github.com/shim0114/eclipse-tokyo",
+    "created": "2026-12-07",
+    "stars": 7,
+    "homepage": "",
+    "desc": "A 3D sword-action game made by vibe-coding",
+    "owner": "shim0114"
+   },
+   "hn": {},
+   "url": "https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/",
+   "how": "合集站给的链接",
+   "mirror": false,
+   "published": "",
+   "ai_hint": "A 3D sword-action game made by vibe-coding",
+   "checked": "2026-12-21"
+  }
+ },
+ "fruit-blade": {
+  "play_url": "https://asv3nd3r.github.io/fruit-blade/?lang=en",
+  "source_repo": "https://github.com/asv3nd3r/fruit-blade",
+  "author_url": "https://github.com/asv3nd3r",
+  "has_prompt": false,
+  "listed": "2026-12-13",
+  "origin": {
+   "x": {},
+   "repo": {
+    "url": "https://github.com/asv3nd3r/fruit-blade",
+    "created": "2026-12-12",
+    "stars": 3,
+    "homepage": "https://asv3nd3r.github.io/fruit-blade/",
+    "desc": "Slice fruit in midair on a rainy mountain pass in Japan. An endless first-person browser game built with GPT-6.3 Astra and Three.js.",
+    "owner": "asv3nd3r"
+   },
+   "hn": {},
+   "url": "https://asv3nd3r.github.io/fruit-blade/",
+   "how": "源码仓库的主页",
+   "mirror": false,
+   "published": "2026-12-12",
+   "ai_hint": "An endless first-person browser game built with GPT-6.3 Astra and Three",
+   "checked": "2026-12-21"
+  }
  }
 }

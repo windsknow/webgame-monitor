@@ -1,0 +1,197 @@
+{
+ "date": "2026-12-21",
+ "channel": "fable52",
+ "count": 5,
+ "passed": 2,
+ "error": "",
+ "leads": [
+  {
+   "channel": "fable52",
+   "title": "Saltline",
+   "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "key": "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "source_url": "https://fable52.games/play/saltline-fable-5-2-fps",
+   "metrics": {
+    "fable52_plays": 8988,
+    "fable52_featured": true,
+    "x_views": 4302522,
+    "github_stars": 276,
+    "hn_points": 71,
+    "hn_comments": 90,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-20",
+   "ai_hint": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback",
+   "desc": "The original one-prompt FPS: cut three uplink relays in a rainy container port while drones and robot dogs hunt you.",
+   "image": "https://fable52.games/thumbs/saltline-fable-5-2-fps.jpg",
+   "author": "Felix Rieseberg",
+   "author_url": "https://x.com/felixrieseberg/status/2119925633564463609",
+   "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+   "topics": [
+    "3D FPS",
+    "Three.js",
+    "WebGL",
+    "Web Audio API",
+    "Procedural",
+    "Single File"
+   ],
+   "mirror_url": "https://realcodebear.github.io/saltline-fable-5.2/",
+   "origin": {
+    "how": "作者帖子里的链接",
+    "x": "https://x.com/felixrieseberg/status/2119925633564463609",
+    "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+    "hn": "https://news.ycombinator.com/item?id=50444850",
+    "x_text": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback.\n\nEverything in this game is from scratch: models, sounds, textures. ~$550 at API pricing, ~2.7M output and 445M input tokens, heavily cached. Took 8 hours!\n\nPlay it here: https://claude.ai/artifact/BGY1SztrAYcJQHSsnHH",
+    "x_kind": "author"
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "雪迹 · Cold Smoke",
+   "url": "https://huisky.xyz/cold-smoke/play",
+   "key": "huisky.xyz",
+   "source_url": "https://fable52.games/play/cold-smoke",
+   "metrics": {
+    "fable52_plays": 411,
+    "fable52_featured": false,
+    "github_stars": 103,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-12",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Fable 5.2 制作",
+   "desc": "Carve an endless mountain that builds itself as you ski, from morning light to aurora, and set your time on today's shared run.",
+   "image": "https://fable52.games/thumbs/cold-smoke.jpg",
+   "author": "huisky",
+   "author_url": "https://github.com/huiskylabs",
+   "repo": "https://github.com/huiskylabs/cold-smoke",
+   "topics": [
+    "Skiing",
+    "Endless",
+    "3D",
+    "WebGL",
+    "中文"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/huiskylabs/cold-smoke",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Eclipse Tokyo · 月蝕トーキョー",
+   "url": "https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/",
+   "key": "eclipse-tokyo-afterglow.funnypenny1.chatgpt.site",
+   "source_url": "https://fable52.games/play/eclipse-tokyo-astra",
+   "metrics": {
+    "fable52_plays": 41,
+    "fable52_featured": false,
+    "github_stars": 7,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-16",
+   "ai_hint": "A 3D sword-action game made by vibe-coding",
+   "desc": "Slash, parry and dodge through six locked-down Tokyo wards, or duel five knights in three forms, to break the Lunar Empire's grip.",
+   "image": "https://fable52.games/thumbs/eclipse-tokyo-astra.jpg",
+   "author": "Yuta Oshima",
+   "author_url": "https://github.com/shim0114",
+   "repo": "https://github.com/shim0114/eclipse-tokyo",
+   "topics": [
+    "Action",
+    "Sword",
+    "3D",
+    "Boss Rush",
+    "日本語"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/shim0114/eclipse-tokyo",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": true
+  },
+  {
+   "channel": "fable52",
+   "title": "Fruit Blade",
+   "url": "https://asv3nd3r.github.io/fruit-blade/",
+   "key": "asv3nd3r.github.io/fruit-blade",
+   "source_url": "https://fable52.games/play/fruit-blade",
+   "metrics": {
+    "fable52_plays": 100,
+    "fable52_featured": false,
+    "github_stars": 3,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-12",
+   "ai_hint": "An endless first-person browser game built with GPT-6.3 Astra and Three",
+   "desc": "Slice fruit out of the air on a rainy mountain road in Gunma, light six lanterns before dawn and beat a guardian every 217 m.",
+   "image": "https://fable52.games/thumbs/fruit-blade.jpg",
+   "author": "asv3nd3r",
+   "author_url": "https://github.com/asv3nd3r",
+   "repo": "https://github.com/asv3nd3r/fruit-blade",
+   "topics": [
+    "Action",
+    "Endless",
+    "Sword",
+    "First Person"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/asv3nd3r/fruit-blade",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": true
+  },
+  {
+   "channel": "fable52",
+   "title": "Graveyard Shift",
+   "url": "https://zombies.ethanplus.ai",
+   "key": "zombies.ethanplus.ai",
+   "source_url": "https://fable52.games/play/graveyard-shift",
+   "metrics": {
+    "fable52_plays": 641,
+    "fable52_featured": false,
+    "x_views": 988,
+    "github_stars": 14,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-11",
+   "ai_hint": "I asked Claude Fable 5.2 to build me a zombies game and it spit this out",
+   "desc": "Round-based zombie survival at a roadside diner and gas station: board the windows, earn points, buy guns off the wall and get the power back on.",
+   "image": "https://fable52.games/thumbs/graveyard-shift.jpg",
+   "author": "Ethan",
+   "author_url": "https://x.com/ethanplusai",
+   "repo": "https://github.com/ethanplusai/zombies",
+   "topics": [
+    "FPS",
+    "Zombies",
+    "Survival",
+    "Three.js"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "https://x.com/ethanplusai/status/2120602190201127250",
+    "repo": "https://github.com/ethanplusai/zombies",
+    "hn": "",
+    "x_text": "I asked Claude Fable 5.2 to build me a zombies game and it spit this out. \n\nRuns from a single HTML file in the browser. Works on desktop and mobile.",
+    "x_kind": "author"
+   },
+   "passes": false
+  }
+ ]
+}
