@@ -2446,7 +2446,7 @@
    "mirror": false,
    "published": "",
    "ai_hint": "A 3D sword-action game made by vibe-coding",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   }
  },
  "fruit-blade": {
@@ -2472,6 +2472,24 @@
    "published": "2026-12-12",
    "ai_hint": "An endless first-person browser game built with GPT-6.3 Astra and Three",
    "checked": "2026-12-21"
+  }
+ },
+ "alpine-rush-tco7eo": {
+  "play_url": "https://alpine-rush-exr.pages.dev/",
+  "source_repo": "",
+  "author_url": "https://github.com/JungleLiu-LHJ/alpine-rush",
+  "has_prompt": false,
+  "listed": "2026-12-15",
+  "origin": {
+   "x": {},
+   "repo": {},
+   "hn": {},
+   "url": "https://alpine-rush-exr.pages.dev/",
+   "how": "合集站给的链接",
+   "mirror": false,
+   "published": "",
+   "ai_hint": "",
+   "checked": "2026-12-22"
   }
  }
 }
