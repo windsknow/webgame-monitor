@@ -1,0 +1,2978 @@
+{
+ "date": "2026-12-23",
+ "channel": "hn",
+ "count": 184,
+ "passed": 13,
+ "error": "",
+ "leads": [
+  {
+   "channel": "hn",
+   "title": "Show HN: A better open-source alternative of Readwise",
+   "url": "https://heycurio.app",
+   "key": "heycurio.app",
+   "source_url": "https://news.ycombinator.com/item?id=50944265",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
+   "url": "https://github.com/FedNazar/KittenRed",
+   "key": "github.com/fednazar/kittenred",
+   "source_url": "https://news.ycombinator.com/item?id=50944081",
+   "metrics": {
+    "hn_points": 82,
+    "hn_comments": 32
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Dotplane, SQL editor with built-in data analysis",
+   "url": "https://dotplane.ai/app",
+   "key": "dotplane.ai",
+   "source_url": "https://news.ycombinator.com/item?id=50944071",
+   "metrics": {
+    "hn_points": 17,
+    "hn_comments": 12
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+   "url": "https://lukstei.com/dsh-plugins/",
+   "key": "lukstei.com",
+   "source_url": "https://news.ycombinator.com/item?id=50943885",
+   "metrics": {
+    "hn_points": 85,
+    "hn_comments": 16
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "User guide for the @lukstei/dsh-plugins workspace suite and utilities for DeepSeek Harness.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Humanoit – Open-source 3D character editor in the browser",
+   "url": "https://github.com/azakhary/humanoit",
+   "key": "github.com/azakhary/humanoit",
+   "source_url": "https://news.ycombinator.com/item?id=50942393",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Turn your keyboard into a mechanical keyboard",
+   "url": "https://onekeystroke.com/sounds/cherry-mx-black",
+   "key": "onekeystroke.com",
+   "source_url": "https://news.ycombinator.com/item?id=50941949",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "I Give Up on Games",
+   "url": "https://ivysly.com/blog/i-give-up-on-games",
+   "key": "ivysly.com",
+   "source_url": "https://news.ycombinator.com/item?id=50941602",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+   "url": "https://whiteboard.build/",
+   "key": "whiteboard.build",
+   "source_url": "https://news.ycombinator.com/item?id=50941287",
+   "metrics": {
+    "hn_points": 69,
+    "hn_comments": 38
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto&#x27;s &quot;whiteboard test&quot;: could you sit down, whiteboard ou",
+   "desc": "Whiteboard turns pull requests into visual, interactive RFCs. Start with the architecture, then click any diagram to zoom down to the diff.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: We ported our full desktop email client to terminal, because why not?",
+   "url": "https://mattermail.app/terminal",
+   "key": "mattermail.app",
+   "source_url": "https://news.ycombinator.com/item?id=50941198",
+   "metrics": {
+    "hn_points": 12,
+    "hn_comments": 5
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Political personality test to show you news in and out of your bubble",
+   "url": "https://pressaudit.org/free-political-personality-test",
+   "key": "pressaudit.org",
+   "source_url": "https://news.ycombinator.com/item?id=50940413",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Gta4-reversed – Clean-room C++20 runtime reimplementation of GTA IV",
+   "url": "https://github.com/master4824/gta4-reversed",
+   "key": "github.com/master4824/gta4-reversed",
+   "source_url": "https://news.ycombinator.com/item?id=50939675",
+   "metrics": {
+    "hn_points": 18,
+    "hn_comments": 7
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+   "url": "https://mightycamera.com/pro",
+   "key": "mightycamera.com",
+   "source_url": "https://news.ycombinator.com/item?id=50939404",
+   "metrics": {
+    "hn_points": 232,
+    "hn_comments": 76
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "1280×800 color global shutter RGB, direct Time-of-Flight LiDAR, 60 Hz onboard VIO, and offline metric depth upscaling up to 1280×800 in one compact board.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Mardo can open a 50 GB Markdown file in less than 200 ms",
+   "url": "https://mardo.app/",
+   "key": "mardo.app",
+   "source_url": "https://news.ycombinator.com/item?id=50938344",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 5
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Turn your photo into a Lego Minifig parts list you can order",
+   "url": "https://t0mg.github.io/selfig/",
+   "key": "t0mg.github.io/selfig",
+   "source_url": "https://news.ycombinator.com/item?id=50938160",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Rebit – A drop-in replacement for React in WebAssembly",
+   "url": "https://rebitjs.com",
+   "key": "rebitjs.com",
+   "source_url": "https://news.ycombinator.com/item?id=50937894",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Omnimodal harness to increase the bandwidth of human-agent interaction",
+   "url": "https://github.com/Bicycle-HQ/bicycle-app",
+   "key": "github.com/bicycle-hq/bicycle-app",
+   "source_url": "https://news.ycombinator.com/item?id=50937887",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 4
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "Hi HN, Bicycle is a Mac app where you talk to your coding agents (Claude Code, Codex, OpenCode, Pi) and they answer back in whatever form explains the work best: a short spoken summary, diagram, diff,",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Mailspring 2.0 – Sandboxed email plugins with local AI",
+   "url": "https://github.com/Foundry376/Mailspring/blob/master/README.md",
+   "key": "github.com/foundry376/mailspring",
+   "source_url": "https://news.ycombinator.com/item?id=50937849",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "(This part does require creating an account, it runs on Sonnet + Claude Managed Agents)<p>People have been asking about AI features in Mailspring for almost two years, and I&#x27;ve always pushed back",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Rome: Rise and Fall – A new C64 strategy game",
+   "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+   "key": "windigoproductions.itch.io/rome-rise-and-fall",
+   "source_url": "https://news.ycombinator.com/item?id=50937697",
+   "metrics": {
+    "hn_points": 249,
+    "hn_comments": 111
+   },
+   "published": "2026-12-17",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Evatype: English Fonts Derived from Neon Genesis Evangelion",
+   "url": "https://evatype.dev/",
+   "key": "evatype.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50937635",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 6
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+   "url": "https://www.impulselabs.ai/",
+   "key": "impulselabs.ai",
+   "source_url": "https://news.ycombinator.com/item?id=50936869",
+   "metrics": {
+    "hn_points": 32,
+    "hn_comments": 3
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "You can use Impulse by connecting to Claude, Codex, or any agent that can use MCP",
+   "desc": "Impulse AI is an autonomous ML engineer agent, #1 on OpenAI",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "I built a property trading MMO to play with friends over the holidays",
+   "url": "https://realpoly.app/",
+   "key": "realpoly.app",
+   "source_url": "https://news.ycombinator.com/item?id=50936814",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Dockazor – a Mac app to run coding agents in parallel",
+   "url": "https://www.dockazor.com/",
+   "key": "dockazor.com",
+   "source_url": "https://news.ycombinator.com/item?id=50936654",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 1
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "It works with multiple agents with your own sign-in and subscription and never calls a model API: Claude Code, Codex, OpenCode, Grok Build, or Antigravity<p>- you can run agents in devcontainers and o",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+   "url": "https://github.com/openspans/openspans",
+   "key": "github.com/openspans/openspans",
+   "source_url": "https://news.ycombinator.com/item?id=50936318",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "Show HN: OpenSpans – Open-source router for AI agent traces, in Rust",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+   "url": "https://openii.gs/",
+   "key": "openii.gs",
+   "source_url": "https://news.ycombinator.com/item?id=50936289",
+   "metrics": {
+    "hn_points": 65,
+    "hn_comments": 18
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "<p>Anyway, this was about one week of work, with two properly siloed Claude instances (Implementor and Lab), using a couple resets",
+   "desc": "",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: My Racing SIM in the Browser",
+   "url": "https://open-racer.com/sim",
+   "key": "open-racer.com",
+   "source_url": "https://news.ycombinator.com/item?id=50936286",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Colour Picker for Mac",
+   "url": "https://apps.apple.com/us/app/desktop-colour-picker/id6815316384?mt=12",
+   "key": "apps.apple.com/us/app/desktop-colour-picker/id6815316384",
+   "source_url": "https://news.ycombinator.com/item?id=50936120",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 4
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Peak, autoresearch for your pull requests",
+   "url": "https://peak.unfoldml.com/",
+   "key": "peak.unfoldml.com",
+   "source_url": "https://news.ycombinator.com/item?id=50935015",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "com&#x2F;trellis</a> , a &quot;LLM@home&quot; type of system where the model is sharded across machines and activations travel encrypted over the internet",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Battle of Kadesh",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+   "key": "en.wikipedia.org",
+   "source_url": "https://news.ycombinator.com/item?id=50934922",
+   "metrics": {
+    "hn_points": 92,
+    "hn_comments": 127
+   },
+   "published": "2026-12-17",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Termpaper, a modern terminal emulator with browser content in the CLI",
+   "url": "https://github.com/hanoixan/termpaper",
+   "key": "github.com/hanoixan/termpaper",
+   "source_url": "https://news.ycombinator.com/item?id=50934382",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 5
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "<p>The parts I care about as a user: tabs and splits (you can pull a split out of a pane&#x27;s edge), sessions that come back with each pane&#x27;s last command typed but not run, the kitty keyboard ",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I read 42,793 Steam demo pages; over 1 in 5 disclose generative AI",
+   "url": "https://github.com/inoion/Stream-Next-Fest",
+   "key": "github.com/inoion/stream-next-fest",
+   "source_url": "https://news.ycombinator.com/item?id=50933884",
+   "metrics": {
+    "hn_points": 10,
+    "hn_comments": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Math 3.0 – Math textbooks with Lean",
+   "url": "https://math3.tamnd.com/",
+   "key": "math3.tamnd.com",
+   "source_url": "https://news.ycombinator.com/item?id=50932503",
+   "metrics": {
+    "hn_points": 20,
+    "hn_comments": 5
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Kycle, a free and open-source window switcher for macOS",
+   "url": "https://kycle.app/",
+   "key": "kycle.app",
+   "source_url": "https://news.ycombinator.com/item?id=50932282",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 7
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: CodeRAG – Ask questions about any GitHub repo with line citations",
+   "url": "https://codrag-xi.vercel.app/",
+   "key": "codrag-xi.vercel.app",
+   "source_url": "https://news.ycombinator.com/item?id=50931255",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Mist – faster than Basalt, smarter than Jev (strings attached)",
+   "url": "https://github.com/intentee/mist",
+   "key": "github.com/intentee/mist",
+   "source_url": "https://news.ycombinator.com/item?id=50930430",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 3
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A browser-based noise meter for classrooms (no audio leaves the device)",
+   "url": "https://noisemeterforclassroom.com/",
+   "key": "noisemeterforclassroom.com",
+   "source_url": "https://news.ycombinator.com/item?id=50930186",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Astrograph; an interactive crafting graph for Astroneer",
+   "url": "https://astrograph.akuk.in/",
+   "key": "astrograph.akuk.in",
+   "source_url": "https://news.ycombinator.com/item?id=50928863",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 0
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Agent Threads",
+   "url": "https://threads.swerdlow.dev/",
+   "key": "threads.swerdlow.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50928016",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "<p>The idea came to me a bit ago when I let a Claude go a little to long unattended on a remote box and when I looked over it was using opentunnel to share the preview with me",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "url": "https://wisdomtable.ai/",
+   "key": "wisdomtable.ai",
+   "source_url": "https://news.ycombinator.com/item?id=50927560",
+   "metrics": {
+    "hn_points": 511,
+    "hn_comments": 166
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "I built this over a few months on my iPad, by talking it through with Claude",
+   "desc": "A playground for life",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "ADHD Simulator- how ADHD feels, according to those who have it",
+   "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+   "key": "straitstimes.com",
+   "source_url": "https://news.ycombinator.com/item?id=50927308",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Arden, open-source, local-first personal agent for Mac",
+   "url": "https://github.com/arden-hq/arden",
+   "key": "github.com/arden-hq/arden",
+   "source_url": "https://news.ycombinator.com/item?id=50927116",
+   "metrics": {
+    "hn_points": 14,
+    "hn_comments": 2
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "you can think of it as free (no subscription for the app itself), opensource alternative to grok bot &#x2F; dots &#x2F; claude duet &#x2F; muse",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: PolyAct – A coding agent that works on multiple tasks in parallel",
+   "url": "https://github.com/ringlochid/polyact-cli",
+   "key": "github.com/ringlochid/polyact-cli",
+   "source_url": "https://news.ycombinator.com/item?id=50926652",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Winakase – Omarchy's Linux desktop running unmodified on Windows",
+   "url": "https://github.com/lipchanskiy/Winakase",
+   "key": "github.com/lipchanskiy/winakase",
+   "source_url": "https://news.ycombinator.com/item?id=50926633",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 2
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Strings, localization for JavaScript: write text where it shows up",
+   "url": "https://strings.okturtles.org/en/",
+   "key": "strings.okturtles.org",
+   "source_url": "https://news.ycombinator.com/item?id=50926082",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Kiri, an open-source Docker Desktop replacement written in Rust",
+   "url": "https://github.com/libracoder/kiri",
+   "key": "github.com/libracoder/kiri",
+   "source_url": "https://news.ycombinator.com/item?id=50925247",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: NYC Subway \"Wrapped\"",
+   "url": "https://data.mta.info/rewind",
+   "key": "data.mta.info",
+   "source_url": "https://news.ycombinator.com/item?id=50924840",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A relief map you can pour water on",
+   "url": "https://tactile.earth/cloudburst/",
+   "key": "tactile.earth",
+   "source_url": "https://news.ycombinator.com/item?id=50924255",
+   "metrics": {
+    "hn_points": 102,
+    "hn_comments": 20
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Make it rain on your hometown and watch the water find its way downhill. Map: © Mapbox, © OpenStreetMap contributors, GEBCO.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Media Search – Offline semantic search for Android (EmbeddingGemma 2)",
+   "url": "https://github.com/sohamw03/media-search",
+   "key": "github.com/sohamw03/media-search",
+   "source_url": "https://news.ycombinator.com/item?id=50923482",
+   "metrics": {
+    "hn_points": 12,
+    "hn_comments": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Pocket Models – Nostalgic Open-World AI Model Catching Game",
+   "url": "https://pocketmodels.riskgaming.com/welcome",
+   "key": "pocketmodels.riskgaming.com",
+   "source_url": "https://news.ycombinator.com/item?id=50922709",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: LUNE / A 1v1 browser FPS built with WebGPU and CF workers",
+   "url": "https://lunefps.com/",
+   "key": "lunefps.com",
+   "source_url": "https://news.ycombinator.com/item?id=50922628",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Takt – Run more coding agents without slowing down your computer",
+   "url": "https://takt.now/",
+   "key": "takt.now",
+   "source_url": "https://news.ycombinator.com/item?id=50922152",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 4
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Relay – Open-source Postman/Bruno alternative for Mac written in Swift",
+   "url": "https://relayhttp.com",
+   "key": "relayhttp.com",
+   "source_url": "https://news.ycombinator.com/item?id=50921514",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 2
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "<p>While Claude was used for the vast majority of the coding, the app icon and non-system ui icons were hand drawn by me in Sketch",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Helio – Low-latency game/desktop streaming over post-quantum WireGuard",
+   "url": "https://helio.mihaicristian.dev/",
+   "key": "helio.mihaicristian.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50921022",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 3
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Megareviewer – Code Review Harness",
+   "url": "https://github.com/markdorofeev/megareviewer",
+   "key": "github.com/markdorofeev/megareviewer",
+   "source_url": "https://news.ycombinator.com/item?id=50920936",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "Runs on your own Claude Code, Codex or opencode, no API key needed",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Pam – Native PHP runtime for servers, desktop and mobile apps",
+   "url": "https://github.com/push-in/pam",
+   "key": "github.com/push-in/pam",
+   "source_url": "https://news.ycombinator.com/item?id=50920485",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 2
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Git Graph Plus – An Actively Maintained Alternative to Git Graph",
+   "url": "https://github.com/the0807/git-graph-plus",
+   "key": "github.com/the0807/git-graph-plus",
+   "source_url": "https://news.ycombinator.com/item?id=50920344",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: ColoTycoon – build and run a hosting datacenter in the browser",
+   "url": "https://colotycoon.com",
+   "key": "colotycoon.com",
+   "source_url": "https://news.ycombinator.com/item?id=50920327",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 3
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Rendermate – Headless cloud video editing and rendering for agents",
+   "url": "https://rendermate.com",
+   "key": "rendermate.com",
+   "source_url": "https://news.ycombinator.com/item?id=50919870",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Solution for Noita's eye messages puzzle",
+   "url": "https://github.com/Amon0x/noita-eyes",
+   "key": "github.com/amon0x/noita-eyes",
+   "source_url": "https://news.ycombinator.com/item?id=50919657",
+   "metrics": {
+    "hn_points": 70,
+    "hn_comments": 8
+   },
+   "published": "2026-12-16",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: stift – a pencil for collaborating with your agent on your codebase",
+   "url": "https://www.stift.ink/",
+   "key": "stift.ink",
+   "source_url": "https://news.ycombinator.com/item?id=50919552",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 4
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I made a Gmail extension that finds out the person behind an email",
+   "url": "https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd",
+   "key": "chromewebstore.google.com",
+   "source_url": "https://news.ycombinator.com/item?id=50919111",
+   "metrics": {
+    "hn_points": 105,
+    "hn_comments": 6
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+   "url": "https://gist.github.com/a-n-d-a-i/50b420f46549f83b943156840f69c08c",
+   "key": "gist.github.com",
+   "source_url": "https://news.ycombinator.com/item?id=50918700",
+   "metrics": {
+    "hn_points": 10,
+    "hn_comments": 3
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "Show HN: General purpose AI agent (coding, bash, web search) in 69 lines of bash",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "ADHD Simulator",
+   "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+   "key": "straitstimes.com",
+   "source_url": "https://news.ycombinator.com/item?id=50918178",
+   "metrics": {
+    "hn_points": 410,
+    "hn_comments": 258
+   },
+   "published": "2026-12-16",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title",
+   "read": "article",
+   "article": {
+    "excerpt": "The ADHD simulator T h e A D H D s i m u l a t o r This is how ADHD feels, according to those who have it. BY AMANDA SHENDRUK , CHLOE JI, GRACE YEOH , ROMAN SVERDAN AND SHANNON TEOH | PUBLISHED: Dec 16, 2026 Scroll down Attention-deficit hyperactivity disorder (ADHD) is more widely discussed than ever, yet still widely misunderstood. Those with this neurodevelopmental condition – including journal"
+   }
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I built a Firecrawl alternative that costs $3 a month",
+   "url": "https://kica.dev",
+   "key": "kica.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50917614",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Positron Flux, the meta layer for engineering and agentic development",
+   "url": "https://positronflux.com/",
+   "key": "positronflux.com",
+   "source_url": "https://news.ycombinator.com/item?id=50917389",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Adblock Tester",
+   "url": "https://wuemeli.com/tools/adblock/",
+   "key": "wuemeli.com",
+   "source_url": "https://news.ycombinator.com/item?id=50917350",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I'm done with GitHub minutes for good. Now I run CI on a spare phone",
+   "url": "https://github.com/mission-kit/mini-runner",
+   "key": "github.com/mission-kit/mini-runner",
+   "source_url": "https://news.ycombinator.com/item?id=50916956",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: An interactive field manual for learning to sail",
+   "url": "https://www.cymothoe.eu/",
+   "key": "cymothoe.eu",
+   "source_url": "https://news.ycombinator.com/item?id=50916895",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
+   "url": "https://television.wiki/",
+   "key": "television.wiki",
+   "source_url": "https://news.ycombinator.com/item?id=50916764",
+   "metrics": {
+    "hn_points": 17,
+    "hn_comments": 19
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts",
+   "url": "https://goldfish.getalby.com/",
+   "key": "goldfish.getalby.com",
+   "source_url": "https://news.ycombinator.com/item?id=50916159",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+   "url": "https://sparkyniner.github.io/undertone/",
+   "key": "sparkyniner.github.io/undertone",
+   "source_url": "https://news.ycombinator.com/item?id=50914988",
+   "metrics": {
+    "hn_points": 128,
+    "hn_comments": 42
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Send encrypted messages by sound with just a speaker and a microphone. Built by Sairaj Balaji.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+   "url": "https://github.com/yazinsai/localgpt",
+   "key": "github.com/yazinsai/localgpt",
+   "source_url": "https://news.ycombinator.com/item?id=50914919",
+   "metrics": {
+    "hn_points": 42,
+    "hn_comments": 14
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: 2027 Military Pay Chart – Basic Pay, Bah and Bas Calculator",
+   "url": "https://2027militarypaychart.com/",
+   "key": "2027militarypaychart.com",
+   "source_url": "https://news.ycombinator.com/item?id=50913787",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A music box for your 2026 GitHub graph",
+   "url": "https://github.burd.in/u/buburdin",
+   "key": "github.burd.in",
+   "source_url": "https://news.ycombinator.com/item?id=50913559",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 0
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "i wanted to one-shot it but spent 2 weeks massaging the details and looking for the right aesthetic, fonts, and sounds",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "The Making of Dungeon Master, a Trailblazing First-Person RPG",
+   "url": "https://www.timeextension.com/features/best-of-2026-the-making-of-dungeon-master-a-truly-trailblazing-first-person-rpg",
+   "key": "timeextension.com",
+   "source_url": "https://news.ycombinator.com/item?id=50970954",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Lambda VPN – A Mac VPN Using AWS Lambda or Google Runner",
+   "url": "https://github.com/jonclegg/lambda-vpn",
+   "key": "github.com/jonclegg/lambda-vpn",
+   "source_url": "https://news.ycombinator.com/item?id=50970920",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 5
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Infinite Christmas Tree Zoom",
+   "url": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
+   "key": "antoinemopa.github.io/tree-2026",
+   "source_url": "https://news.ycombinator.com/item?id=50970661",
+   "metrics": {
+    "hn_points": 17,
+    "hn_comments": 10
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Hyper-Palace 4D – Real-time 4D walkthrough in one HTML file",
+   "url": "https://github.com/jeboldman-rgb/hyper-palace-4d",
+   "key": "github.com/jeboldman-rgb/hyper-palace-4d",
+   "source_url": "https://news.ycombinator.com/item?id=50970312",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Fursoy – 64-Bit OoO RISC-V CPU Booting Alpine Linux on AWS F2 FPGA",
+   "url": "https://fursoy.com/",
+   "key": "fursoy.com",
+   "source_url": "https://news.ycombinator.com/item?id=50969692",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Jazz Report – Live jazz listings across 100 NYC venues",
+   "url": "https://jazz.report/",
+   "key": "jazz.report",
+   "source_url": "https://news.ycombinator.com/item?id=50969201",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Generate clip-art word posters from 2005",
+   "url": "https://postermaker2000.com/",
+   "key": "postermaker2000.com",
+   "source_url": "https://news.ycombinator.com/item?id=50968596",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "Sick of seeing LLM-generated posters everywhere, I took matters in my own hand and built a website that generates posters using an LLM",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Bigboard.games – Turn phones into one game board",
+   "url": "https://bigboard.games/",
+   "key": "bigboard.games",
+   "source_url": "https://news.ycombinator.com/item?id=50968089",
+   "metrics": {
+    "hn_points": 17,
+    "hn_comments": 1
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Your Website Through a Buyer's Eyes",
+   "url": "https://arcglass.io/review/",
+   "key": "arcglass.io",
+   "source_url": "https://news.ycombinator.com/item?id=50967275",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A live map of what your agents are doing",
+   "url": "https://github.com/ktataa/patchbay",
+   "key": "github.com/ktataa/patchbay",
+   "source_url": "https://news.ycombinator.com/item?id=50964416",
+   "metrics": {
+    "hn_points": 28,
+    "hn_comments": 11
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+   "url": "https://narioinc.github.io/sentinel-v2/",
+   "key": "narioinc.github.io/sentinel-v2",
+   "source_url": "https://news.ycombinator.com/item?id=50964253",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 2
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "Show HN: Sentinel – OSS Authorization Platform for Microservices and AI Agents",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Voxel Car Game (WebGL)",
+   "url": "https://nergal.se",
+   "key": "nergal.se",
+   "source_url": "https://news.ycombinator.com/item?id=50963595",
+   "metrics": {
+    "hn_points": 20,
+    "hn_comments": 22
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: ML News – Hacker News for machine learning related content",
+   "url": "https://mlnews.fyi/",
+   "key": "mlnews.fyi",
+   "source_url": "https://news.ycombinator.com/item?id=50962553",
+   "metrics": {
+    "hn_points": 34,
+    "hn_comments": 26
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "ML News Machine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases",
+   "desc": "Machine learning papers, systems deep-dives, and live LLM evals, pricing, and model releases.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+   "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+   "key": "weirdware.io",
+   "source_url": "https://news.ycombinator.com/item?id=50960211",
+   "metrics": {
+    "hn_points": 450,
+    "hn_comments": 284
+   },
+   "published": "2026-12-19",
+   "passes": true,
+   "ai_hint": "55.42 → 56.89 FPS Dec 2 · 09:09–09:32 Async compute, fabric 3 and ordered partial renders reach 59.04 FPS (58.80 mean) A one-shot trial boot of 7.3.0-t2trial1+ ( daily2 + Linux #3443 direct lazy publi",
+   "desc": "",
+   "matched": "title",
+   "read": "article",
+   "article": {
+    "excerpt": "M5 Max / Performance report Cyberpunk 2077 40 GPU cores 128 GB 21 Dec 2026 Linux vs. macOS Average FPS Frame time At 2560 × 1600 High, Linux reached 101.0% of the native macOS frame rate . Each result is the best warm run on the same 16-inch MacBook Pro with Cyberpunk 2077 2.51. Linux · Borealis macOS · Metal Frames per second · higher is better Mean milliseconds per frame · lower is better Preset"
+   }
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
+   "url": "https://agentsplit.net",
+   "key": "agentsplit.net",
+   "source_url": "https://news.ycombinator.com/item?id=50959944",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 0
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Numbers at Play",
+   "url": "https://mathenchant.wordpress.com/2026/12/18/numbers-at-play/",
+   "key": "mathenchant.wordpress.com",
+   "source_url": "https://news.ycombinator.com/item?id=50957908",
+   "metrics": {
+    "hn_points": 13,
+    "hn_comments": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "url": "https://portwatch-vi.xyz/",
+   "key": "portwatch-vi.xyz",
+   "source_url": "https://news.ycombinator.com/item?id=50957790",
+   "metrics": {
+    "hn_points": 730,
+    "hn_comments": 709
+   },
+   "published": "2026-12-18",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
+   "url": "https://tryrumio.com/assets",
+   "key": "tryrumio.com",
+   "source_url": "https://news.ycombinator.com/item?id=50957728",
+   "metrics": {
+    "hn_points": 12,
+    "hn_comments": 3
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+   "url": "https://forkscript.com/",
+   "key": "forkscript.com",
+   "source_url": "https://news.ycombinator.com/item?id=50956987",
+   "metrics": {
+    "hn_points": 33,
+    "hn_comments": 17
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Swappable algebraic effect handlers and isolated multi-shot branching in TypeScript and pure Rust. Patch the live 3D bench and explore 10 interactive VM apps.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Single-file offline HTML tool to watermark and redact ID card scans",
+   "url": "https://github.com/Mecsocse/dni-seguro-pdf",
+   "key": "github.com/mecsocse/dni-seguro-pdf",
+   "source_url": "https://news.ycombinator.com/item?id=50956973",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Linux Client for macOS High-Performance Screen Sharing, built in Rust",
+   "url": "https://getpippin.dev",
+   "key": "getpippin.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50956808",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "key": "github.com/v3sr/chonk.cpp",
+   "source_url": "https://news.ycombinator.com/item?id=50956530",
+   "metrics": {
+    "hn_points": 424,
+    "hn_comments": 122
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "EA Merging with Saudi Arabia's Savvy Games Group to Create Savvy Entertainment",
+   "url": "https://www.pcgamer.com/gaming-industry/ea-is-merging-with-saudi-arabias-savvy-games-group-to-create-savvy-entertainment/",
+   "key": "pcgamer.com",
+   "source_url": "https://news.ycombinator.com/item?id=50956520",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Agent Arena Paper and Data Release",
+   "url": "https://arena.ai/blog/agent-arena-paper",
+   "key": "arena.ai",
+   "source_url": "https://news.ycombinator.com/item?id=50956218",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Cuddle-1 – A full-duplex speech model with memory encoded in audio",
+   "url": "https://taicu.org/cuddle",
+   "key": "taicu.org",
+   "source_url": "https://news.ycombinator.com/item?id=50956174",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 2
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: OCR Arena, the fastest way to benchmark OCR",
+   "url": "https://www.ocrarena.ai",
+   "key": "ocrarena.ai",
+   "source_url": "https://news.ycombinator.com/item?id=50955089",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 2
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Mosaic – a tiny macOS window tiler",
+   "url": "https://onsi.github.io/mosaic/",
+   "key": "onsi.github.io/mosaic",
+   "source_url": "https://news.ycombinator.com/item?id=50954968",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 2
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Kelvin – PCB design in Rust, opens and saves KiCad 10 files",
+   "url": "https://github.com/hridaya423/kelvin",
+   "key": "github.com/hridaya423/kelvin",
+   "source_url": "https://news.ycombinator.com/item?id=50954255",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: 34,846,916 reversible 2D Moore cellular automata, proved in Lean 4",
+   "url": "https://github.com/zerobounds/axiomzero",
+   "key": "github.com/zerobounds/axiomzero",
+   "source_url": "https://news.ycombinator.com/item?id=50953918",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Sapphire, static language with arena-scoped prototypes (Python/Lua)",
+   "url": "https://sapphire-lang.org/playground/",
+   "key": "sapphire-lang.org",
+   "source_url": "https://news.ycombinator.com/item?id=50953720",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Femto – Pico CSS rewritten as vanilla CSS",
+   "url": "https://femto.style",
+   "key": "femto.style",
+   "source_url": "https://news.ycombinator.com/item?id=50953660",
+   "metrics": {
+    "hn_points": 24,
+    "hn_comments": 5
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Frostline – Run iOS Simulator Apps on ARM64 Linux",
+   "url": "https://frostline.sh",
+   "key": "frostline.sh",
+   "source_url": "https://news.ycombinator.com/item?id=50953543",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+   "url": "https://github.com/benkilcoyne10-dev/tactwell",
+   "key": "github.com/benkilcoyne10-dev/tactwell",
+   "source_url": "https://news.ycombinator.com/item?id=50953475",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "It runs an ollama model locally (one that fits your computers specs) and with the use of a claude api key you can connect it to claude chat and what you chat with there leaves to anthropic but nothing",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: An offline AI archive that fits into your storage space",
+   "url": "https://so.verne.sh/",
+   "key": "so.verne.sh",
+   "source_url": "https://news.ycombinator.com/item?id=50952641",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Which way should your coffee lid hole point?",
+   "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+   "key": "suvakov.github.io/vibes",
+   "source_url": "https://news.ycombinator.com/item?id=50952125",
+   "metrics": {
+    "hn_points": 85,
+    "hn_comments": 60
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "To find out whether that is actually optimal, I vibecoded an funny, interactive simulator with Claude",
+   "desc": "",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I built a calendar where to-do list is part of the event",
+   "url": "https://apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
+   "key": "apps.apple.com/ph/app/daily-planner-zesfy/id6479947874",
+   "source_url": "https://news.ycombinator.com/item?id=50951007",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 10
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+   "url": "https://github.com/jordanful/supergif",
+   "key": "github.com/jordanful/supergif",
+   "source_url": "https://news.ycombinator.com/item?id=50950997",
+   "metrics": {
+    "hn_points": 184,
+    "hn_comments": 49
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Interactive map of who's funding whom in AI boom. Rabbit hole goes deep",
+   "url": "https://valuationvertigo.com",
+   "key": "valuationvertigo.com",
+   "source_url": "https://news.ycombinator.com/item?id=50949528",
+   "metrics": {
+    "hn_points": 15,
+    "hn_comments": 4
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: WiseTom, a personal tutor that helps you learn and remember anything",
+   "url": "https://wisetom.com/practice/",
+   "key": "wisetom.com",
+   "source_url": "https://news.ycombinator.com/item?id=50948957",
+   "metrics": {
+    "hn_points": 16,
+    "hn_comments": 7
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "But an answer you read isn&#x27;t something you know, and something you know isn&#x27;t yet something you can do; also, personally, it is never a good way to learn for me in apps like ChatGPT",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+   "url": "https://www.fredrin.com",
+   "key": "fredrin.com",
+   "source_url": "https://news.ycombinator.com/item?id=50948678",
+   "metrics": {
+    "hn_points": 50,
+    "hn_comments": 40
+   },
+   "published": "2026-12-18",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I crawled 999 EU government sites to count ODF vs. Word documents",
+   "url": "https://github.com/inoion/Opendocs-Europe-Index",
+   "key": "github.com/inoion/opendocs-europe-index",
+   "source_url": "https://news.ycombinator.com/item?id=50947879",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+   "url": "https://github.com/jonathanmuller/NoModem",
+   "key": "github.com/jonathanmuller/nomodem",
+   "source_url": "https://news.ycombinator.com/item?id=50947421",
+   "metrics": {
+    "hn_points": 727,
+    "hn_comments": 194
+   },
+   "published": "2026-12-18",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: SQLite's canonical JavaScript/WASM now builds without Emscripten",
+   "url": "https://sqlite.org/forum/forumpost/3609795cdc8d",
+   "key": "sqlite.org",
+   "source_url": "https://news.ycombinator.com/item?id=50947108",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Clackinator – Mechanical keyboard sounds for Mac",
+   "url": "https://clackinator.explosion.fun/",
+   "key": "clackinator.explosion.fun",
+   "source_url": "https://news.ycombinator.com/item?id=50946942",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "And I was like, why the hell is a noise making tool over 300 megabytes?<p>So I had GPT write code for a noise making tool",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Flaremail (FMail) Is Gmail on Cloudflare",
+   "url": "https://flaremail.app/",
+   "key": "flaremail.app",
+   "source_url": "https://news.ycombinator.com/item?id=50946815",
+   "metrics": {
+    "hn_points": 13,
+    "hn_comments": 3
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: AI Code Review – open-source PR reviewer where a verifier argues back",
+   "url": "https://hemanth1999k.github.io/ai-code-review/",
+   "key": "hemanth1999k.github.io/ai-code-review",
+   "source_url": "https://news.ycombinator.com/item?id=50946214",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "<p>Works with Claude, GPT, Gemini or a local model via Ollama",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "\"s&box\" game engine is now free",
+   "url": "https://store.steampowered.com/news/app/590830/view/699909759597283363",
+   "key": "store.steampowered.com/news/app",
+   "source_url": "https://news.ycombinator.com/item?id=50946160",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Duckparq – Datadog at home using single binary and DuckDB and obj store",
+   "url": "https://duckparq.com/",
+   "key": "duckparq.com",
+   "source_url": "https://news.ycombinator.com/item?id=50945873",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Indie dev quits game development after $11 ChatGPT clone copies work",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+   "key": "tomshardware.com",
+   "source_url": "https://news.ycombinator.com/item?id=50996510",
+   "metrics": {
+    "hn_points": 28,
+    "hn_comments": 14
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "Indie dev quits game development after $11 ChatGPT clone copies work",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I trained a tiny 99 KB model to extract articles from messy HTML",
+   "url": "https://webxtract.taekim.dev/",
+   "key": "webxtract.taekim.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50994974",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 2
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "A few side quests later, I ended up with webxtract!<p>Overall I like the idea of deploying tiny models for specific tasks that can run incredibly cheaply on CPU and for free, rather than paying a larg",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A Herdr-inspired browser where everything is a customisable mod",
+   "url": "https://describebrowser.com/",
+   "key": "describebrowser.com",
+   "source_url": "https://news.ycombinator.com/item?id=50994158",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "This means Claude can make changes to the UI extremely easily while keeping the performance of Rust&#x2F;GPUI (<a href=\"https:&#x2F;&#x2F;gpui",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I got tired of GitHub Actions billing so I implemented GitLab's job API",
+   "url": "https://www.araelespinosa.dev/blog/gciwog-gitlab-ci-without-gitlab",
+   "key": "araelespinosa.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50994108",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 2
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "PlayStation deletes Christmas post about games under the tree after backlash",
+   "url": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
+   "key": "tomshardware.com",
+   "source_url": "https://news.ycombinator.com/item?id=50993771",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Chmig – migrate Postgres without WAL access",
+   "url": "https://github.com/ClickHouse/chmig",
+   "key": "github.com/clickhouse/chmig",
+   "source_url": "https://news.ycombinator.com/item?id=50993488",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: macOS WiFi connectivity sucks, I build an app to fix that",
+   "url": "https://github.com/samarkandiy/MacOS-WiFi-optimizer",
+   "key": "github.com/samarkandiy/macos-wifi-optimizer",
+   "source_url": "https://news.ycombinator.com/item?id=50993102",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "The next generation of game development",
+   "url": "https://openai.com/index/next-generation-game-development/",
+   "key": "openai.com",
+   "source_url": "https://news.ycombinator.com/item?id=50990964",
+   "metrics": {
+    "hn_points": 56,
+    "hn_comments": 100
+   },
+   "published": "2026-12-21",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+   "url": "https://github.com/NoyceDev/noyce",
+   "key": "github.com/noycedev/noyce",
+   "source_url": "https://news.ycombinator.com/item?id=50989640",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 2
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "Show HN: Noyce; local first app to switch from Claude Code to Codex in same chat",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Open-source RTS game Beyond All Reason running in the browser",
+   "url": "https://bar.snowtarn.dev/replays",
+   "key": "bar.snowtarn.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50989471",
+   "metrics": {
+    "hn_points": 10,
+    "hn_comments": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Epic Games prohibits AI models to train on their content",
+   "url": "https://legal.epicgames.com/epicgames/tos/preview",
+   "key": "legal.epicgames.com",
+   "source_url": "https://news.ycombinator.com/item?id=50988148",
+   "metrics": {
+    "hn_points": 63,
+    "hn_comments": 65
+   },
+   "published": "2026-12-21",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+   "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+   "key": "sparcero.com",
+   "source_url": "https://news.ycombinator.com/item?id=50987780",
+   "metrics": {
+    "hn_points": 320,
+    "hn_comments": 56
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Prices and transactions that EU and UK venues must publish under MiFID II, collected from every venue we cover and served as plain JSON. Not only shares: ETFs, bonds, warrants, options and futures too. No exchange contracts, free to redistribute and use commercially under certain conditions.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)",
+   "url": "https://github.com/SouKot/HERMES-Studio",
+   "key": "github.com/soukot/hermes-studio",
+   "source_url": "https://news.ycombinator.com/item?id=50986668",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Run any FFmpeg operation in WASM / the browser, now on FFmpeg 9",
+   "url": "https://github.com/ffmpegwasm/ffmpeg.wasm/releases/tag/v0.13.0",
+   "key": "github.com/ffmpegwasm/ffmpeg.wasm",
+   "source_url": "https://news.ycombinator.com/item?id=50985910",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Everyone's building agents. I built a daily sanity checkbox",
+   "url": "https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99",
+   "key": "cozyrocks.com",
+   "source_url": "https://news.ycombinator.com/item?id=50985858",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Epic Games set to ban AI training on its products in ironic twist",
+   "url": "https://www.polygon.com/epic-games-terms-of-service-update-ai-training/",
+   "key": "polygon.com",
+   "source_url": "https://news.ycombinator.com/item?id=50984054",
+   "metrics": {
+    "hn_points": 11,
+    "hn_comments": 4
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A Daily Bible Study Planner for the Faithful",
+   "url": "https://befaithfultoday.com/bible-study-planner",
+   "key": "befaithfultoday.com",
+   "source_url": "https://news.ycombinator.com/item?id=50984030",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 2
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I built an HTML tool that decodes HN comment history",
+   "url": "https://abixb.github.io/hindsight/",
+   "key": "abixb.github.io/hindsight",
+   "source_url": "https://news.ycombinator.com/item?id=50983680",
+   "metrics": {
+    "hn_points": 44,
+    "hn_comments": 31
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "&quot; This tool pulls all your comments, and then builds a prompt that you can paste into any LLM of your choice; it pulls a small sample of relevant comments using a round robin formula",
+   "desc": "Look up a username to get every Hacker News comment in one place. Search them, see how they",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Barry – A new open-source barcode decoding library",
+   "url": "https://s1artie.github.io/barry/",
+   "key": "s1artie.github.io/barry",
+   "source_url": "https://news.ycombinator.com/item?id=50982148",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "<p>So I experimentally invested about $3500 worth of API tokens into (mostly) gpt-6",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Books mentioned on Hacker News in 2026",
+   "url": "https://hn-readings.pages.dev/",
+   "key": "hn-readings.pages.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50981846",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles",
+   "url": "https://stablebar.app/",
+   "key": "stablebar.app",
+   "source_url": "https://news.ycombinator.com/item?id=50981439",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 6
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+   "url": "https://motionscript.dev",
+   "key": "motionscript.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50980645",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 5
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "Show HN: Motionscript – open-source motion graphics for humans and AI agents",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Aleph – A free, open-source outliner",
+   "url": "https://macedotavares.github.io/aleph/",
+   "key": "macedotavares.github.io/aleph",
+   "source_url": "https://news.ycombinator.com/item?id=50980567",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I designed a nonogram-crossword hybrid to improve my kid's handwriting",
+   "url": "https://nounogram.com/",
+   "key": "nounogram.com",
+   "source_url": "https://news.ycombinator.com/item?id=50980259",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 0
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Sourcing All Marian McPartland Piano Jazz Episodes",
+   "url": "https://pianojazz.nyc",
+   "key": "pianojazz.nyc",
+   "source_url": "https://news.ycombinator.com/item?id=50979748",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 2
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "<p>I used an LLM to scrape NPR&#x27;s piano jazz site (slowly) and turn it into a list",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Lode Runner 2099 (now with online vs/coop play)",
+   "url": "https://loderunner2099.techpique.com",
+   "key": "loderunner2099.techpique.com",
+   "source_url": "https://news.ycombinator.com/item?id=50979374",
+   "metrics": {
+    "hn_points": 96,
+    "hn_comments": 38
+   },
+   "published": "2026-12-20",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+   "key": "twitter.com/indiegamejoe/status/2134655237818294442",
+   "source_url": "https://news.ycombinator.com/item?id=50979301",
+   "metrics": {
+    "hn_points": 91,
+    "hn_comments": 100
+   },
+   "published": "2026-12-20",
+   "passes": true,
+   "ai_hint": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Vespin – a Slack style workspace for coding agents",
+   "url": "https://vespin.dev/",
+   "key": "vespin.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50978303",
+   "metrics": {
+    "hn_points": 15,
+    "hn_comments": 17
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "<p>Under the hood, Vespin runs the native Claude Code, Codex, and Antigravity harnesses, so you can bring your own subscriptions or API keys",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+   "url": "https://lilt.work",
+   "key": "lilt.work",
+   "source_url": "https://news.ycombinator.com/item?id=50977707",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 2
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "Show HN: Self-hosted alternative to Muse and Claude Cowork",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+   "url": "https://github.com/hitxueliang/cancel-without-pain",
+   "key": "github.com/hitxueliang/cancel-without-pain",
+   "source_url": "https://news.ycombinator.com/item?id=50977377",
+   "metrics": {
+    "hn_points": 155,
+    "hn_comments": 15
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A City Builder Game",
+   "url": "https://tiberava.online/",
+   "key": "tiberava.online",
+   "source_url": "https://news.ycombinator.com/item?id=50977137",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 2
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I built a narrative game about running a thrift shop in early 2000s",
+   "url": "https://store.steampowered.com/app/2961120/Shop_Crush/",
+   "key": "store.steampowered.com/app/2961120",
+   "source_url": "https://news.ycombinator.com/item?id=50975399",
+   "metrics": {
+    "hn_points": 11,
+    "hn_comments": 2
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM",
+   "url": "https://github.com/xibe-ai/xibe",
+   "key": "github.com/xibe-ai/xibe",
+   "source_url": "https://news.ycombinator.com/item?id=50973935",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 0
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+   "url": "https://github.com/gianklug/esp-dect",
+   "key": "github.com/gianklug/esp-dect",
+   "source_url": "https://news.ycombinator.com/item?id=50972864",
+   "metrics": {
+    "hn_points": 157,
+    "hn_comments": 52
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
+   "url": "https://colormatchinggame.app/",
+   "key": "colormatchinggame.app",
+   "source_url": "https://news.ycombinator.com/item?id=50972852",
+   "metrics": {
+    "hn_points": 17,
+    "hn_comments": 10
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "ChatGZIPT – chat, chess, or rock paper scissors with gzip",
+   "url": "https://chatgzipt.dreamstation.systems/",
+   "key": "chatgzipt.dreamstation.systems",
+   "source_url": "https://news.ycombinator.com/item?id=50972041",
+   "metrics": {
+    "hn_points": 20,
+    "hn_comments": 1
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Building the strongest Scrabble engine through AlphaZero-style self-play",
+   "url": "https://zeroberry.jezng.com/reports/v1-self-play/",
+   "key": "zeroberry.jezng.com",
+   "source_url": "https://news.ycombinator.com/item?id=51013905",
+   "metrics": {
+    "hn_points": 10,
+    "hn_comments": 1
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Self-hosted web scraping engine that bypasses any captcha and challenge",
+   "url": "https://github.com/germondai/trawl",
+   "key": "github.com/germondai/trawl",
+   "source_url": "https://news.ycombinator.com/item?id=51013633",
+   "metrics": {
+    "hn_points": 26,
+    "hn_comments": 9
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Daily Fix – Because imposter syndrome shouldn't end at 5 PM",
+   "url": "https://dailyfix.lol",
+   "key": "dailyfix.lol",
+   "source_url": "https://news.ycombinator.com/item?id=51012857",
+   "metrics": {
+    "hn_points": 10,
+    "hn_comments": 8
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+   "url": "https://github.com/lone-lang/lone",
+   "key": "github.com/lone-lang/lone",
+   "source_url": "https://news.ycombinator.com/item?id=51011417",
+   "metrics": {
+    "hn_points": 34,
+    "hn_comments": 11
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "The Legend of Zelda – Official Trailer [video]",
+   "url": "https://www.youtube.com/watch?v=8_8XxPhEukA",
+   "key": "youtube.com/watch/8_8xxpheuka",
+   "source_url": "https://news.ycombinator.com/item?id=51010661",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 0
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Walk through Apple's first office",
+   "url": "https://www.designshippers.com/apple/#walk",
+   "key": "designshippers.com",
+   "source_url": "https://news.ycombinator.com/item?id=51010356",
+   "metrics": {
+    "hn_points": 45,
+    "hn_comments": 6
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+   "url": "https://github.com/mr-karan/paraph",
+   "key": "github.com/mr-karan/paraph",
+   "source_url": "https://news.ycombinator.com/item?id=51010129",
+   "metrics": {
+    "hn_points": 54,
+    "hn_comments": 9
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Noryvi, a low-RAM Windows web browser",
+   "url": "https://github.com/codomposer/NORYVI",
+   "key": "github.com/codomposer/noryvi",
+   "source_url": "https://news.ycombinator.com/item?id=51009963",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 0
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Counting tree rotations without rotating the tree",
+   "url": "https://enesunal.github.io/19states/",
+   "key": "enesunal.github.io/19states",
+   "source_url": "https://news.ycombinator.com/item?id=51009572",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 1
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Native macOS Immich App",
+   "url": "https://semblense.ricobeck.de",
+   "key": "semblense.ricobeck.de",
+   "source_url": "https://news.ycombinator.com/item?id=51008514",
+   "metrics": {
+    "hn_points": 83,
+    "hn_comments": 22
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Browse, organize and enjoy your Immich photos and videos in a native macOS app. Explore the user guide and sample library.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A working Seiko 7009 mechanical watch in Elm and CAD",
+   "url": "https://arkham.github.io/seiko-7009/",
+   "key": "arkham.github.io/seiko-7009",
+   "source_url": "https://news.ycombinator.com/item?id=51008047",
+   "metrics": {
+    "hn_points": 9,
+    "hn_comments": 3
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: TUI-Test – E2E Testing for CLIs,TUIs,AI Harnesses",
+   "url": "https://github.com/microsoft/tui-test",
+   "key": "github.com/microsoft/tui-test",
+   "source_url": "https://news.ycombinator.com/item?id=51007829",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "Built this project a few years ago for microsoft&#x2F;inshellisense, but reposting as we’ve done a full rewrite, added support for new emulators like ghostty, and are having some great adoption from t",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Access your ESP32 from any browser, anywhere – no cloud, no app",
+   "url": "https://github.com/richlegrand/bitbang-esp32",
+   "key": "github.com/richlegrand/bitbang-esp32",
+   "source_url": "https://news.ycombinator.com/item?id=51007477",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: A benchmark for Libc string/memory functions",
+   "url": "https://github.com/ClickHouse/libcBench",
+   "key": "github.com/clickhouse/libcbench",
+   "source_url": "https://news.ycombinator.com/item?id=51007158",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Bento, an IDE for back end devs in agentic coding era, built in Go",
+   "url": "https://bento.threedots.tech/",
+   "key": "bento.threedots.tech",
+   "source_url": "https://news.ycombinator.com/item?id=51007067",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 3
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "tl;dr: current tooling used by professional developers is either legacy IDEs with subpar agent integration or new tooling built for vibe coders, so we built Bento, a new IDE that allows you to do all ",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+   "url": "https://apollo.rokas.dev/",
+   "key": "apollo.rokas.dev",
+   "source_url": "https://news.ycombinator.com/item?id=51006898",
+   "metrics": {
+    "hn_points": 63,
+    "hn_comments": 34
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Background sound for deep focus, study and work. Ambient music or lofi beats made live in the browser, mixed with real voices from Apollo 11 Mission Control.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Smartest Chess Country – Fast no-login chess ranked by country",
+   "url": "https://smartestchesscountry.vercel.app/",
+   "key": "smartestchesscountry.vercel.app",
+   "source_url": "https://news.ycombinator.com/item?id=51004418",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 2
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Recovering your data from an undocumented file format using only vizbin",
+   "url": "https://github.com/scottvr/vizbin",
+   "key": "github.com/scottvr/vizbin",
+   "source_url": "https://news.ycombinator.com/item?id=51004233",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 1
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Keyvalstore – A simple HTTP based key-value store",
+   "url": "https://keyvalstore.com/",
+   "key": "keyvalstore.com",
+   "source_url": "https://news.ycombinator.com/item?id=51003180",
+   "metrics": {
+    "hn_points": 8,
+    "hn_comments": 3
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Spindle – A turntable wallpaper for macOS, written in Rust",
+   "url": "https://github.com/svviitzerland/spindle",
+   "key": "github.com/svviitzerland/spindle",
+   "source_url": "https://news.ycombinator.com/item?id=51002312",
+   "metrics": {
+    "hn_points": 6,
+    "hn_comments": 3
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I checked 500 US brand websites for a way to reach a human",
+   "url": "https://github.com/inoion/Human-Reach-500",
+   "key": "github.com/inoion/human-reach-500",
+   "source_url": "https://news.ycombinator.com/item?id=51001953",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 1
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "key": "github.com/day50-dev/unrefuse",
+   "source_url": "https://news.ycombinator.com/item?id=51001491",
+   "metrics": {
+    "hn_points": 136,
+    "hn_comments": 24
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "desc": "",
+   "matched": "show_hn"
+  },
+  {
+   "channel": "hn",
+   "title": "RedGem, an open-source 3D game engine scripted in Ruby reached the version 1.0",
+   "url": "https://www.carlospohlod.com/blog/building-a-powerful-3d-game-engine-with-ruby",
+   "key": "carlospohlod.com",
+   "source_url": "https://news.ycombinator.com/item?id=51000069",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 0
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+   "url": "https://mesmer.tools/free-tools/tts-generator",
+   "key": "mesmer.tools",
+   "source_url": "https://news.ycombinator.com/item?id=51000025",
+   "metrics": {
+    "hn_points": 231,
+    "hn_comments": 52
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Ten voices in your browser, no server. Hear them perform a radio play on your own device, race the engine, and get the files.",
+   "matched": "show_hn",
+   "read": "page"
+  },
+  {
+   "channel": "hn",
+   "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+   "url": "https://ai-arena.dev",
+   "key": "ai-arena.dev",
+   "source_url": "https://news.ycombinator.com/item?id=50999939",
+   "metrics": {
+    "hn_points": 5,
+    "hn_comments": 2
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "A rant on the current state of the video games industry",
+   "url": "https://pub.prklinteractive.com/vidya",
+   "key": "pub.prklinteractive.com",
+   "source_url": "https://news.ycombinator.com/item?id=50999892",
+   "metrics": {
+    "hn_points": 7,
+    "hn_comments": 2
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  },
+  {
+   "channel": "hn",
+   "title": "6.3-Astra can play vinyl records with an iPhone camera",
+   "url": "https://twitter.com/MattBeton/status/2135092394458796202",
+   "key": "twitter.com/mattbeton/status/2135092394458796202",
+   "source_url": "https://news.ycombinator.com/item?id=50999569",
+   "metrics": {
+    "hn_points": 53,
+    "hn_comments": 15
+   },
+   "published": "2026-12-22",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "",
+   "matched": "title"
+  }
+ ]
+}

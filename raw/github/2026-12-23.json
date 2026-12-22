@@ -1,0 +1,2213 @@
+{
+ "date": "2026-12-23",
+ "channel": "github",
+ "count": 116,
+ "passed": 21,
+ "error": "",
+ "leads": [
+  {
+   "channel": "github",
+   "title": "opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "key": "github.com/nexu-io/opengame",
+   "alt_keys": [
+    "github.com/nexu-io/opengame"
+   ],
+   "source_url": "https://github.com/nexu-io/opengame",
+   "metrics": {
+    "github_stars": 7472,
+    "github_forks": 1126
+   },
+   "published": "2026-11-25",
+   "passes": true,
+   "ai_hint": "Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix",
+   "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+   "topics": "agent-skills ai-agents ai-game-generator claude-code codex deepseek deepseek-harness dsh game-development game-engine indie-game local-first mcp mini-games playable-ads threejs unity unreal-engine vibe-coding wechat-minigame"
+  },
+  {
+   "channel": "github",
+   "title": "character-creator-4-pipeline",
+   "url": "https://freepatch2.github.io/character-creator-4-pipeline/",
+   "key": "freepatch2.github.io/character-creator-4-pipeline",
+   "alt_keys": [
+    "github.com/freepatch2/character-creator-4-pipeline"
+   ],
+   "source_url": "https://github.com/freepatch2/character-creator-4-pipeline",
+   "metrics": {
+    "github_stars": 396,
+    "github_forks": 0
+   },
+   "published": "2026-12-15",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Character Creator 4 Pipeline is a tool that automates exporting rigged characters and animation assets from Character Creator 4 into game engines.",
+   "topics": "blender character character-creator character-creator-4-2025 character-creator-4-pipeline character-creator-4-pipeline-beginner-guide character-creator-4-pipeline-desktop character-creator-4-pipeline-for-beginners character-creator-4-pipeline-review character-creator-4-pipeline-tutorial character-creator-4-pipeline-windows-11 character-creator-4-x64 character-creator-pipeline-system-requirements controller creator-4 gltf iclone ocr threejs unity-3d"
+  },
+  {
+   "channel": "github",
+   "title": "mixel-desktop",
+   "url": "https://mixel.games",
+   "key": "mixel.games",
+   "alt_keys": [
+    "github.com/mixel-games/mixel-desktop"
+   ],
+   "source_url": "https://github.com/mixel-games/mixel-desktop",
+   "metrics": {
+    "github_stars": 112,
+    "github_forks": 5
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "Open-Source AI Game Studio & 3D Toy Engine (<120MB) — build 2D/3D & multiplayer web games with Claude Code, Codex, Cursor, OpenCode & DeepSeek at 0 credits",
+   "desc": "Open-Source AI Game Studio & 3D Toy Engine (<120MB) — build 2D/3D & multiplayer web games with Claude Code, Codex, Cursor, OpenCode & DeepSeek at 0 credits. 87 craft skills, 3D Designer-Toy Avatars, 3s AI-filled rooms, live tuning, multi-channel export (itch.io, WeChat, TapTap) & 70-80% IAP revshare on mixel.games.",
+   "topics": "3d-avatar agent-skills ai-agents ai-game-engine ai-game-generator claude-code codex deepseek electron game-development html5-game indie-game itch-io local-first mcp multiplayer opencode threejs vibe-coding wechat-minigame"
+  },
+  {
+   "channel": "github",
+   "title": "anime-game-builder",
+   "url": "https://github.com/amirmushichge/anime-game-builder",
+   "key": "github.com/amirmushichge/anime-game-builder",
+   "alt_keys": [
+    "github.com/amirmushichge/anime-game-builder"
+   ],
+   "source_url": "https://github.com/amirmushichge/anime-game-builder",
+   "metrics": {
+    "github_stars": 97,
+    "github_forks": 10
+   },
+   "published": "2026-12-14",
+   "passes": false,
+   "ai_hint": "A Codex skill for playable 3D anime towns",
+   "desc": "A Codex skill for playable 3D anime towns. Art direction, lighting, camera and playtesting from Shiosaka, with Unity, Three.js, Unreal and Blender guides.",
+   "topics": "anime blender codex-skill gamedev threejs unity unreal-engine"
+  },
+  {
+   "channel": "github",
+   "title": "press-it-all",
+   "url": "https://pressitall.pages.dev/",
+   "key": "pressitall.pages.dev",
+   "alt_keys": [
+    "github.com/saturndec/press-it-all"
+   ],
+   "source_url": "https://github.com/saturndec/press-it-all",
+   "metrics": {
+    "github_stars": 45,
+    "github_forks": 16
+   },
+   "published": "2026-12-19",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "An interactive 3D hydraulic press game. Crush 20 objects in 41 setups with real-time WebGL rendering and spatial audio.",
+   "topics": "browser-game hydraulic-press simulation threejs web-audio webassembly webgl"
+  },
+  {
+   "channel": "github",
+   "title": "the-unfinished-hand-online",
+   "url": "https://unfinishedhand.birchapps.com/?lang=en",
+   "key": "unfinishedhand.birchapps.com",
+   "alt_keys": [
+    "github.com/dongnguyenvie/the-unfinished-hand-online"
+   ],
+   "source_url": "https://github.com/dongnguyenvie/the-unfinished-hand-online",
+   "metrics": {
+    "github_stars": 45,
+    "github_forks": 21
+   },
+   "published": "2026-11-28",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "The Unfinished Hand: a hand-drawn, pencil-sketch 3D MMO-lite RPG in the browser. Rust sim compiled to WASM, three.js, Rust game server. Vietnamese and English.",
+   "topics": "browser-game game-server html5-game mmo mmorpg multiplayer online-game rpg rust threejs wasm webgl websocket"
+  },
+  {
+   "channel": "github",
+   "title": "VoxaGame",
+   "url": "https://voxa3d.ai/voxagame/",
+   "key": "voxa3d.ai",
+   "alt_keys": [
+    "github.com/voxaailabs/voxagame"
+   ],
+   "source_url": "https://github.com/VoxaAILabs/VoxaGame",
+   "metrics": {
+    "github_stars": 44,
+    "github_forks": 5
+   },
+   "published": "2026-12-10",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "An open-source AI game studio that turns ideas into playable 2D & 3D games.",
+   "topics": "3d-generation ai-coding ai-coding-agent ai-game ai-game-design ai-game-engine ai-gamedev electron game-development game-development-tools game-engine game-engine-2d game-engine-3d game-generation godot godot-engine godot-game-engine local-first text-to-game threejs"
+  },
+  {
+   "channel": "github",
+   "title": "awesome-gpt-6.3-astra-games",
+   "url": "https://agentplugins.pro/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games",
+   "key": "agentplugins.pro",
+   "alt_keys": [
+    "github.com/jackchen-me/awesome-gpt-6.3-astra-games"
+   ],
+   "source_url": "https://github.com/JackChen-me/awesome-gpt-6.3-astra-games",
+   "metrics": {
+    "github_stars": 43,
+    "github_forks": 2
+   },
+   "published": "2026-12-13",
+   "passes": true,
+   "ai_hint": "Games made with GPT-6.3 Astra: play them in your browser and copy the prompts",
+   "desc": "Games made with GPT-6.3 Astra: play them in your browser and copy the prompts.",
+   "topics": "ai-games awesome-list browser-games codex game-development gpt-6-3-astra gpt-6-astra openai prompts threejs"
+  },
+  {
+   "channel": "github",
+   "title": "vibe-puppet",
+   "url": "https://flowith-ai.github.io/vibe-puppet/",
+   "key": "flowith-ai.github.io/vibe-puppet",
+   "alt_keys": [
+    "github.com/flowith-ai/vibe-puppet"
+   ],
+   "source_url": "https://github.com/flowith-ai/vibe-puppet",
+   "metrics": {
+    "github_stars": 38,
+    "github_forks": 5
+   },
+   "published": "2026-12-10",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "One picture becomes a whole character IP: Nano Banana 3 parts, a code rig with real lip-sync, VTuber films, holo card, 360° world, motion comic, mini game, 2.5D site, stickers — and a trailer built in code.",
+   "topics": "creative-coding flowith lip-sync live2d nano-banana pixijs threejs vtuber"
+  },
+  {
+   "channel": "github",
+   "title": "greenware",
+   "url": "https://greenware.dev",
+   "key": "greenware.dev",
+   "alt_keys": [
+    "github.com/instruktlabs/greenware"
+   ],
+   "source_url": "https://github.com/instruktlabs/greenware",
+   "metrics": {
+    "github_stars": 37,
+    "github_forks": 7
+   },
+   "published": "2026-12-15",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Build revisable 3D game assets and scenes from Python, inspect the results, and export glTF bundles.",
+   "topics": "3d-modeling blender game-development glb gltf godot mcp procedural-generation python roblox threejs unity unreal-engine"
+  },
+  {
+   "channel": "github",
+   "title": "rootcause",
+   "url": "https://github.com/wrong-nebula/rootcause",
+   "key": "github.com/wrong-nebula/rootcause",
+   "alt_keys": [
+    "github.com/wrong-nebula/rootcause"
+   ],
+   "source_url": "https://github.com/wrong-nebula/rootcause",
+   "metrics": {
+    "github_stars": 27,
+    "github_forks": 4
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "Headless pure-Rust procedural nature & world engine for AI agents and game engines (native CLI + zero-dep WASM) 3d ai-agents godot mcp pbr procedural-generation rust threejs unreal-engine wasm",
+   "desc": "Headless pure-Rust procedural nature & world engine for AI agents and game engines (native CLI + zero-dep WASM)",
+   "topics": "3d ai-agents godot mcp pbr procedural-generation rust threejs unreal-engine wasm"
+  },
+  {
+   "channel": "github",
+   "title": "lantern-shallows",
+   "url": "https://github.com/ChetasLua/lantern-shallows",
+   "key": "github.com/chetaslua/lantern-shallows",
+   "alt_keys": [
+    "github.com/chetaslua/lantern-shallows"
+   ],
+   "source_url": "https://github.com/ChetasLua/lantern-shallows",
+   "metrics": {
+    "github_stars": 18,
+    "github_forks": 9
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Single-file WebGL game: wade a bioluminescent alien valley under a ringed giant, read nine kinds of life, then fly the Hesper system. No build step.",
+   "topics": "exploration game procedural-generation threejs web-audio webgl webgl2"
+  },
+  {
+   "channel": "github",
+   "title": "OpenGames",
+   "url": "https://antgames.ai",
+   "key": "antgames.ai",
+   "alt_keys": [
+    "github.com/open-era/opengames"
+   ],
+   "source_url": "https://github.com/open-era/OpenGames",
+   "metrics": {
+    "github_stars": 17,
+    "github_forks": 8
+   },
+   "published": "2026-12-09",
+   "passes": false,
+   "ai_hint": "2d-game-engine 3d-game-engine agent-skills agents-md ai-agents ai-game-development blender browser-games cursor game-engine github-copilot html5-games indie-gamedev open-source-games threejs typescrip",
+   "desc": "One-click, any-harness AI game engine: build studio-quality 2D WebGL2 & 3D Three.js HTML5 browser games in one prompt.",
+   "topics": "2d-game-engine 3d-game-engine agent-skills agents-md ai-agents ai-game-development blender browser-games cursor game-engine github-copilot html5-games indie-gamedev open-source-games threejs typescript webgl2 windsurf"
+  },
+  {
+   "channel": "github",
+   "title": "ai-game-dev-assistant",
+   "url": "https://github.com/DragonKingIO/ai-game-dev-assistant",
+   "key": "github.com/dragonkingio/ai-game-dev-assistant",
+   "alt_keys": [
+    "github.com/dragonkingio/ai-game-dev-assistant"
+   ],
+   "source_url": "https://github.com/DragonKingIO/ai-game-dev-assistant",
+   "metrics": {
+    "github_stars": 17,
+    "github_forks": 0
+   },
+   "published": "2026-12-11",
+   "passes": false,
+   "ai_hint": "agent-skills antigravity babylonjs blender claude-code cocos-creator codex game-audio game-development gltf godot google-colab layaair opencode phaser python retargeting rigging threejs unreal-engine",
+   "desc": "AI 游戏开发助手 · Multi-engine game development for AI coding agents. Build and test with Unreal Engine 5, Godot, Cocos, LayaAir, Three.js, Babylon.js and Phaser. Blender, 3D assets, rigging, game audio and Google Colab GPU workflows in one Agent Skill + Python CLI.",
+   "topics": "agent-skills antigravity babylonjs blender claude-code cocos-creator codex game-audio game-development gltf godot google-colab layaair opencode phaser python retargeting rigging threejs unreal-engine"
+  },
+  {
+   "channel": "github",
+   "title": "uw-simulator",
+   "url": "https://github.com/TheAgencyMGE/uw-simulator",
+   "key": "github.com/theagencymge/uw-simulator",
+   "alt_keys": [
+    "github.com/theagencymge/uw-simulator"
+   ],
+   "source_url": "https://github.com/TheAgencyMGE/uw-simulator",
+   "metrics": {
+    "github_stars": 17,
+    "github_forks": 7
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A multiplayer college campus in your browser: skate, race, work odd jobs, play football and fight giants. Unofficial parody.",
+   "topics": "browser-game game multiplayer nodejs open-world parody rapier socket-io threejs typescript vite webgl"
+  },
+  {
+   "channel": "github",
+   "title": "Tyaicoon",
+   "url": "https://thevilnius.com/",
+   "key": "thevilnius.com",
+   "alt_keys": [
+    "github.com/shalenchanka/tyaicoon"
+   ],
+   "source_url": "https://github.com/shalenchanka/Tyaicoon",
+   "metrics": {
+    "github_stars": 17,
+    "github_forks": 4
+   },
+   "published": "2026-12-15",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Text to City. Research a real place, build its streets and skyline, and explore it in the included 3D game engine with traffic, transit and local stories.",
+   "topics": "ai-agents city-generation game-development game-engine geospatial gtfs lidar openstreetmap procedural-generation python text-to-city threejs"
+  },
+  {
+   "channel": "github",
+   "title": "AssetStudio",
+   "url": "https://assetstudio.vip",
+   "key": "assetstudio.vip",
+   "alt_keys": [
+    "github.com/ling-kong-ran/assetstudio"
+   ],
+   "source_url": "https://github.com/ling-kong-ran/AssetStudio",
+   "metrics": {
+    "github_stars": 17,
+    "github_forks": 1
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "🎮 Open-source AI Agent studio for game assets — generate engine-ready 3D models, skeletal motion, real-time VFX, SFX & UI via MCP for Unity, Godot, Unreal & Blender",
+   "desc": "🎮 Open-source AI Agent studio for game assets — generate engine-ready 3D models, skeletal motion, real-time VFX, SFX & UI via MCP for Unity, Godot, Unreal & Blender.",
+   "topics": "3d-generation 3d-modeling ai-agents animation blender claude-code codex game-assets gamedev generative-ai godot langgraph local-first mcp mcp-server motion-capture threejs unity unreal-engine vfx"
+  },
+  {
+   "channel": "github",
+   "title": "fieldwork",
+   "url": "https://lewodro.github.io/fieldwork/grove.html",
+   "key": "lewodro.github.io/fieldwork",
+   "alt_keys": [
+    "github.com/lewodro/fieldwork"
+   ],
+   "source_url": "https://github.com/lewodro/fieldwork",
+   "metrics": {
+    "github_stars": 16,
+    "github_forks": 2
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Paint living 3D fields and procedural islands in your browser, then export game-ready GLB/glTF, heightmaps and wind for Godot, Unity, Unreal, Blender and three.js. Zero build step, zero runtime dependencies.",
+   "topics": "3d blender creative-coding game-assets game-development glb gltf godot island-generator javascript no-build procedural-generation procedural-terrain terrain-editor threejs unity unreal-engine weather webgl2 world-building"
+  },
+  {
+   "channel": "github",
+   "title": "awesome-astra-games",
+   "url": "https://awesomeastra.games/",
+   "key": "awesomeastra.games",
+   "alt_keys": [
+    "github.com/aigameshq/awesome-astra-games"
+   ],
+   "source_url": "https://github.com/aigameshq/awesome-astra-games",
+   "metrics": {
+    "github_stars": 15,
+    "github_forks": 4
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "Curated directory of 343 AI browser games, 3D WebGL demos & vibe-coded projects from the Astra community, including games made with OpenAI GPT-6.3 Astra and GPT-6 Astra",
+   "desc": "Curated directory of 343 AI browser games, 3D WebGL demos & vibe-coded projects from the Astra community, including games made with OpenAI GPT-6.3 Astra and GPT-6 Astra.",
+   "topics": "ai-browser-games ai-generated-games astra-games awesome-list browser-games gpt-6-3-astra gpt-6-astra threejs vibe-coded-games webgl"
+  },
+  {
+   "channel": "github",
+   "title": "stained-glass-game-vfx",
+   "url": "https://iamtechartist.com/stained-glass-game-vfx/",
+   "key": "iamtechartist.com",
+   "alt_keys": [
+    "github.com/iamtechartist/stained-glass-game-vfx"
+   ],
+   "source_url": "https://github.com/iamtechartist/stained-glass-game-vfx",
+   "metrics": {
+    "github_stars": 11,
+    "github_forks": 8
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Real-time game VFX in three.js (WebGPU + TSL): a stained-glass shield that shatters and re-forms into a sword, rock spikes, mesh slicing, volumetric dust and light shafts. Full source, rigged 3D models and synthesised sound. MIT.",
+   "topics": "3d-models game-vfx gamedev javascript procedural-generation real-time-rendering shaders stained-glass threejs tsl vfx vite webgl webgpu"
+  },
+  {
+   "channel": "github",
+   "title": "make-it-a-game",
+   "url": "https://github.com/LeanEntropy/make-it-a-game",
+   "key": "github.com/leanentropy/make-it-a-game",
+   "alt_keys": [
+    "github.com/leanentropy/make-it-a-game"
+   ],
+   "source_url": "https://github.com/LeanEntropy/make-it-a-game",
+   "metrics": {
+    "github_stars": 10,
+    "github_forks": 1
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "agentic-ai ai ai-coding browser-game claude claude-code codex game-design game-development gamedev gemini generative-ai html5-game one-shot-prompt procedural-generation prompt-engineering threejs vibe",
+   "desc": "One brief that makes coding agents make better games from image+text, not just flat tech demos.",
+   "topics": "agentic-ai ai ai-coding browser-game claude claude-code codex game-design game-development gamedev gemini generative-ai html5-game one-shot-prompt procedural-generation prompt-engineering threejs vibe-coding"
+  },
+  {
+   "channel": "github",
+   "title": "fruit-ninja-ps1",
+   "url": "https://github.com/jimmytherat33/fruit-ninja-ps1",
+   "key": "github.com/jimmytherat33/fruit-ninja-ps1",
+   "alt_keys": [
+    "github.com/jimmytherat33/fruit-ninja-ps1"
+   ],
+   "source_url": "https://github.com/jimmytherat33/fruit-ninja-ps1",
+   "metrics": {
+    "github_stars": 10,
+    "github_forks": 1
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Fruit Ninja PS1 Edition - 8-bit pixel art slicing game built with Three.js",
+   "topics": "8-bit arcade chiptune fruit-ninja game github-pages hand-drawn javascript low-poly pixel-art ps1 retro slicing-game threejs webgl"
+  },
+  {
+   "channel": "github",
+   "title": "polyweaver",
+   "url": "https://thesakibhasan.com",
+   "key": "thesakibhasan.com",
+   "alt_keys": [
+    "github.com/sakib2263/polyweaver"
+   ],
+   "source_url": "https://github.com/Sakib2263/polyweaver",
+   "metrics": {
+    "github_stars": 10,
+    "github_forks": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "Local Blender + Unity 6 studio that makes stylized low-poly, rigged, animated 3D game characters and props with AI agents",
+   "desc": "Local Blender + Unity 6 studio that makes stylized low-poly, rigged, animated 3D game characters and props with AI agents. Free for non-commercial use.",
+   "topics": "ai-agents blender game-assets low-poly mcp threejs unity3d"
+  },
+  {
+   "channel": "github",
+   "title": "Playlog",
+   "url": "https://plog.hiripple.com/",
+   "key": "plog.hiripple.com",
+   "alt_keys": [
+    "github.com/celestialripple/playlog"
+   ],
+   "source_url": "https://github.com/CelestialRipple/Playlog",
+   "metrics": {
+    "github_stars": 10,
+    "github_forks": 0
+   },
+   "published": "2026-12-14",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A self-hosted, cross-platform journal for games, movies and music, with an interactive 3D room.",
+   "topics": "achievements cloudflare-workers docker epic-games game game-library game-tracker gaming nextjs nintendo-switch personal-dashboard playstation self-hosted steam switch threejs xbox"
+  },
+  {
+   "channel": "github",
+   "title": "OpenVFX",
+   "url": "https://openvfx.ai",
+   "key": "openvfx.ai",
+   "alt_keys": [
+    "github.com/open-era/openvfx"
+   ],
+   "source_url": "https://github.com/open-era/OpenVFX",
+   "metrics": {
+    "github_stars": 9,
+    "github_forks": 5
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "3d ai-agents canvas2d game-development game-vfx gamedev gemini-cli-extension llms-txt open-source particles phaser pixijs shaders threejs typescript vfx visual-effects webgl2",
+   "desc": "Ready-made, seekable 2D & 3D TypeScript game visual effects for AI coding agents and browser games (Three.js, WebGL2, Canvas 2D, Phaser, PixiJS).",
+   "topics": "3d ai-agents canvas2d game-development game-vfx gamedev gemini-cli-extension llms-txt open-source particles phaser pixijs shaders threejs typescript vfx visual-effects webgl2"
+  },
+  {
+   "channel": "github",
+   "title": "awesome-opus-5-6-video-and-3d-games",
+   "url": "https://github.com/cheercheung/awesome-opus-5-6-video-and-3d-games",
+   "key": "github.com/cheercheung/awesome-opus-5-6-video-and-3d-games",
+   "alt_keys": [
+    "github.com/cheercheung/awesome-opus-5-6-video-and-3d-games"
+   ],
+   "source_url": "https://github.com/cheercheung/awesome-opus-5-6-video-and-3d-games",
+   "metrics": {
+    "github_stars": 9,
+    "github_forks": 0
+   },
+   "published": "2026-11-25",
+   "passes": false,
+   "ai_hint": "112 Claude Opus 5.6 use cases: short films, animation, 3D games and 3D scenes, each credited to its creator and linked to the original post, with the Opus 5.6 prompts creators published",
+   "desc": "112 Claude Opus 5.6 use cases: short films, animation, 3D games and 3D scenes, each credited to its creator and linked to the original post, with the Opus 5.6 prompts creators published. Curated by EvoLink.",
+   "topics": "3d-games 3d-scenes ai-video animation anthropic awesome-list claude claude-opus claude-opus-5-6 creative-coding game-development opus-5-6 opus-5-6-prompts opus-5-6-use-cases prompts threejs use-cases video"
+  },
+  {
+   "channel": "github",
+   "title": "pinball",
+   "url": "https://shipit-pinball.pages.dev",
+   "key": "shipit-pinball.pages.dev",
+   "alt_keys": [
+    "github.com/interesting-labs/pinball"
+   ],
+   "source_url": "https://github.com/interesting-labs/pinball",
+   "metrics": {
+    "github_stars": 8,
+    "github_forks": 4
+   },
+   "published": "2026-12-06",
+   "passes": false,
+   "ai_hint": "SHIP IT! Pinball: an original web pinball table about vibe coding (three",
+   "desc": "SHIP IT! Pinball: an original web pinball table about vibe coding (three.js + Rapier). Includes a starter table for building your own.",
+   "topics": "game pinball rapier threejs webgl"
+  },
+  {
+   "channel": "github",
+   "title": "project-cid",
+   "url": "https://cid.nihu.in",
+   "key": "cid.nihu.in",
+   "alt_keys": [
+    "github.com/nihannihu/project-cid"
+   ],
+   "source_url": "https://github.com/nihannihu/project-cid",
+   "metrics": {
+    "github_stars": 7,
+    "github_forks": 5
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Project CID — 3D Detective Investigation & Live Co-Op Mystery Game (Case 01: Carriage No. 4) built with React 19, Three.js/R3F, and a 3-Worker Cloudflare Edge architecture.",
+   "topics": "cloudflare-d1 cloudflare-workers detective-game durable-objects game multiplayer react-three-fiber threejs typescript websockets"
+  },
+  {
+   "channel": "github",
+   "title": "on-air-chaos",
+   "url": "https://11i.xyz/kaiserunix/on-air-chaos",
+   "key": "11i.xyz",
+   "alt_keys": [
+    "github.com/kaiserunix/on-air-chaos"
+   ],
+   "source_url": "https://github.com/Kaiserunix/on-air-chaos",
+   "metrics": {
+    "github_stars": 7,
+    "github_forks": 0
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "事故直播中！ON AIR! — 60s 3-Act 90s Japanese TV Chaos Party Game (Real-Time 3D Wig Physics + 6 iuiu Multiplayer Primitives)",
+   "topics": "game-jam html5-game iuiu-jam multiplayer party-game threejs"
+  },
+  {
+   "channel": "github",
+   "title": "awesome-gpt-6.3-astra-games",
+   "url": "https://gameskill.dev/game-feel-skill?utm_source=github&utm_medium=repo_header&utm_campaign=awesome-gpt-6.3-astra-games",
+   "key": "gameskill.dev",
+   "alt_keys": [
+    "github.com/gdfsdjj145/awesome-gpt-6.3-astra-games"
+   ],
+   "source_url": "https://github.com/gdfsdjj145/awesome-gpt-6.3-astra-games",
+   "metrics": {
+    "github_stars": 6,
+    "github_forks": 3
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "md) built with OpenAI GPT-6.3 Astra (gpt-6.3-astra)",
+   "desc": "Curated list of viral games, Blender-Python -> Three.js / WebGPU / C++ / Unreal 3D worlds, reproducible prompts & 60fps Game-Feel Agent Skills (SKILL.md) built with OpenAI GPT-6.3 Astra (gpt-6.3-astra).",
+   "topics": "agent-skills awesome awesome-list blender codex game-development gameskill gpt-6-3 gpt-6-3-astra openai threejs vibe-coding"
+  },
+  {
+   "channel": "github",
+   "title": "xqc-ai-game-studio",
+   "url": "https://github.com/teovg/xqc-ai-game-studio",
+   "key": "github.com/teovg/xqc-ai-game-studio",
+   "alt_keys": [
+    "github.com/teovg/xqc-ai-game-studio"
+   ],
+   "source_url": "https://github.com/teovg/xqc-ai-game-studio",
+   "metrics": {
+    "github_stars": 6,
+    "github_forks": 1
+   },
+   "published": "2026-12-15",
+   "passes": false,
+   "ai_hint": "Codex (Astra) agent skill for game development — 5 plain-English Markdown files (zero code) that build a local visual 3D Game Studio, Pixel Office, Animation Lab, Ideas Canvas, Auto-QA and OBS-safe wo",
+   "desc": "Codex (Astra) agent skill for game development — 5 plain-English Markdown files (zero code) that build a local visual 3D Game Studio, Pixel Office, Animation Lab, Ideas Canvas, Auto-QA and OBS-safe workflow",
+   "topics": "3d-assets agent-skills ai-agents ai-gamedev blender codex codex-skills game-dev game-development gamedev godot threejs twitch unity unreal-engine xqc"
+  },
+  {
+   "channel": "github",
+   "title": "svrljig-auto-theft",
+   "url": "https://svrljig-auto-theft.comanjoni.workers.dev/",
+   "key": "svrljig-auto-theft.comanjoni.workers.dev",
+   "alt_keys": [
+    "github.com/comanjoni/svrljig-auto-theft"
+   ],
+   "source_url": "https://github.com/comanjoni/svrljig-auto-theft",
+   "metrics": {
+    "github_stars": 6,
+    "github_forks": 1
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "ai-generated browser-game driving-game game javascript open-world openstreetmap procedural-generation rapier sentinel-2 serbia threejs vite webgl",
+   "desc": "Open-source browser driving game set in the real streets of Svrljig, Serbia.",
+   "topics": "ai-generated browser-game driving-game game javascript open-world openstreetmap procedural-generation rapier sentinel-2 serbia threejs vite webgl"
+  },
+  {
+   "channel": "github",
+   "title": "high-school-memory",
+   "url": "https://highschool3d.vercel.app/",
+   "key": "highschool3d.vercel.app",
+   "alt_keys": [
+    "github.com/xuyangc74-a11y/high-school-memory"
+   ],
+   "source_url": "https://github.com/xuyangc74-a11y/high-school-memory",
+   "metrics": {
+    "github_stars": 6,
+    "github_forks": 3
+   },
+   "published": "2026-12-06",
+   "passes": false,
+   "ai_hint": "browser-game chinese classroom first-person game high-school react threejs typescript vibe-coding vite webgl",
+   "desc": "第一人称 3D 高中教室，浏览器就能玩（React + Three.js）。A first-person 3D high-school classroom in the browser.",
+   "topics": "browser-game chinese classroom first-person game high-school react threejs typescript vibe-coding vite webgl"
+  },
+  {
+   "channel": "github",
+   "title": "spider-simulator",
+   "url": "https://openwebarcade.com/games/spider-simulator",
+   "key": "openwebarcade.com",
+   "alt_keys": [
+    "github.com/marginsystems/spider-simulator"
+   ],
+   "source_url": "https://github.com/marginsystems/spider-simulator",
+   "metrics": {
+    "github_stars": 6,
+    "github_forks": 1
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "You are a jumping spider and breakfast is the size of a city. Open-source Three.js browser game",
+   "topics": "browser-game educational-game game html5-game javascript open-source-game spider threejs webgl webgl2"
+  },
+  {
+   "channel": "github",
+   "title": "moth-lantern-game-vfx",
+   "url": "https://iamtechartist.github.io/moth-lantern-game-vfx/",
+   "key": "iamtechartist.github.io/moth-lantern-game-vfx",
+   "alt_keys": [
+    "github.com/iamtechartist/moth-lantern-game-vfx"
+   ],
+   "source_url": "https://github.com/iamtechartist/moth-lantern-game-vfx",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 2
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The Moth-Keeper of the Lantern Wood: five real-time moth and lantern game effects in three.js (WebGPU, TSL), with sound made in code. MIT.",
+   "topics": "game-vfx threejs tsl vfx web-audio webgpu"
+  },
+  {
+   "channel": "github",
+   "title": "awesome-ai-game-platforms",
+   "url": "https://github.com/rarelygoeshere/awesome-ai-game-platforms",
+   "key": "github.com/rarelygoeshere/awesome-ai-game-platforms",
+   "alt_keys": [
+    "github.com/rarelygoeshere/awesome-ai-game-platforms"
+   ],
+   "source_url": "https://github.com/rarelygoeshere/awesome-ai-game-platforms",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "Curated directory of AI-native game studios, MCP-enabled hosting arcades, discovery portals, and game jams for vibe-coded games",
+   "desc": "Curated directory of AI-native game studios, MCP-enabled hosting arcades, discovery portals, and game jams for vibe-coded games.",
+   "topics": "ai-agents ai-game-development ai-games awesome awesome-list browser-games claude-code codex cursor game-dev generative-ai html5-game indie-game mcp mcp-server phaser threejs vibe-coding"
+  },
+  {
+   "channel": "github",
+   "title": "chemigo",
+   "url": "https://pamancode.github.io/chemigo/",
+   "key": "pamancode.github.io/chemigo",
+   "alt_keys": [
+    "github.com/pamancode/chemigo"
+   ],
+   "source_url": "https://github.com/pamancode/chemigo",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 0
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Belajar hukum dasar kimia SMA lewat lab 3D, eksperimen, dan 13 game. Jalan di HP, tablet, dan laptop.",
+   "topics": "chemistry education edukasi game indonesia kimia php sma threejs"
+  },
+  {
+   "channel": "github",
+   "title": "DullahanArtisan",
+   "url": "https://github.com/jayzone80/DullahanArtisan",
+   "key": "github.com/jayzone80/dullahanartisan",
+   "alt_keys": [
+    "github.com/jayzone80/dullahanartisan"
+   ],
+   "source_url": "https://github.com/jayzone80/DullahanArtisan",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 2
+   },
+   "published": "2026-11-23",
+   "passes": false,
+   "ai_hint": "agent-skills animation blendshapes cli gamedev gltf indiegame indiegamedev inverse-kinematics llm lowpoly metaballs pbr procedural-audio procedural-generation rigging rust svg terrain threejs",
+   "desc": "Zero-dependency ~2.8 MB Rust CLI game-asset compiler for LLMs: plaintext DSLs for 3D PBR models, rigs & animations, seamless baked textures, eroded terrains, procedural audio/music, and 2D UI SVGs — with built-in visual & acoustic QA.",
+   "topics": "agent-skills animation blendshapes cli gamedev gltf indiegame indiegamedev inverse-kinematics llm lowpoly metaballs pbr procedural-audio procedural-generation rigging rust svg terrain threejs"
+  },
+  {
+   "channel": "github",
+   "title": "aurelia-isle-of-light",
+   "url": "https://ammosu.github.io/aurelia-isle-of-light/",
+   "key": "ammosu.github.io/aurelia-isle-of-light",
+   "alt_keys": [
+    "github.com/ammosu/aurelia-isle-of-light"
+   ],
+   "source_url": "https://github.com/ammosu/aurelia-isle-of-light",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 1
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "js island exploration game, built from an empty folder by an AI coding agent (GPT-6.3 Astra)",
+   "desc": "A procedural Three.js island exploration game, built from an empty folder by an AI coding agent (GPT-6.3 Astra). No external assets.",
+   "topics": "ai-generated browser-game procedural-generation threejs webgl"
+  },
+  {
+   "channel": "github",
+   "title": "Roadforge",
+   "url": "https://github.com/KillNagaThul/Roadforge",
+   "key": "github.com/killnagathul/roadforge",
+   "alt_keys": [
+    "github.com/killnagathul/roadforge"
+   ],
+   "source_url": "https://github.com/KillNagaThul/Roadforge",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 0
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Windows editor for ROADCRAFT (EN/ES): tune vehicles, wheels, suspension and gearbox with a 3D viewer, edit save games, install Nexus mods and re-apply your changes after game updates. Based on Auralis RoadCraft Studio.",
+   "topics": "electron game-editor mod-manager modding roadcraft save-editor spanish threejs vehicle-editor windows"
+  },
+  {
+   "channel": "github",
+   "title": "susuki",
+   "url": "https://susuki.baylel.games",
+   "key": "susuki.baylel.games",
+   "alt_keys": [
+    "github.com/baylel-games/susuki"
+   ],
+   "source_url": "https://github.com/Baylel-Games/susuki",
+   "metrics": {
+    "github_stars": 255,
+    "github_forks": 21
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An agent-friendly game engine for pixel-art games, running on WebGPU. Sprite stacking, in Rust.",
+   "topics": "game-engine pixel-art rust sprite-stacking wasm webgpu wgpu"
+  },
+  {
+   "channel": "github",
+   "title": "rallybench",
+   "url": "https://rallybenchbymatthewabides.xyz",
+   "key": "rallybenchbymatthewabides.xyz",
+   "alt_keys": [
+    "github.com/matthewthedude/rallybench"
+   ],
+   "source_url": "https://github.com/matthewthedude/rallybench",
+   "metrics": {
+    "github_stars": 57,
+    "github_forks": 11
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "Made by Claude Opus, directed by Matthew Abides blender claude game racing-game rally typescript webgpu wgsl",
+   "desc": "One rally stage in your browser: WebGPU, own renderer and physics, no game engine. Made by Claude Opus, directed by Matthew Abides",
+   "topics": "blender claude game racing-game rally typescript webgpu wgsl"
+  },
+  {
+   "channel": "github",
+   "title": "coldwave",
+   "url": "https://coldwave.sh",
+   "key": "coldwave.sh",
+   "alt_keys": [
+    "github.com/coldwave-engine/coldwave"
+   ],
+   "source_url": "https://github.com/Coldwave-Engine/coldwave",
+   "metrics": {
+    "github_stars": 38,
+    "github_forks": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A free game engine for 2D and 3D where every run replays exactly. Source available.",
+   "topics": "2d 3d ai-agents csharp deterministic game-engine gamedev luau mcp replay rust webgpu"
+  },
+  {
+   "channel": "github",
+   "title": "instar",
+   "url": "https://samg-coder.github.io/instar/",
+   "key": "samg-coder.github.io/instar",
+   "alt_keys": [
+    "github.com/samg-coder/instar"
+   ],
+   "source_url": "https://github.com/SamG-Coder/instar",
+   "metrics": {
+    "github_stars": 9,
+    "github_forks": 3
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A real-time strategy game among insects. Rust, WebAssembly and WebGPU, played browser to browser over WebRTC.",
+   "topics": "blender browser-game multiplayer procedural-generation rts rust strategy-game webassembly webgpu webrtc wgpu"
+  },
+  {
+   "channel": "github",
+   "title": "wa-web",
+   "url": "https://github.com/dogukanduran/wa-web",
+   "key": "github.com/dogukanduran/wa-web",
+   "alt_keys": [
+    "github.com/dogukanduran/wa-web"
+   ],
+   "source_url": "https://github.com/dogukanduran/wa-web",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 2
+   },
+   "published": "2026-11-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Static recompilation of Worms Armageddon (GOG v3.8.1) to WebAssembly + WebGPU. Bring your own game files.",
+   "topics": "emscripten reverse-engineering static-recompilation webassembly webgpu worms-armageddon"
+  },
+  {
+   "channel": "github",
+   "title": "riffshift",
+   "url": "https://riffshift.wasd.fly",
+   "key": "riffshift.wasd.fly",
+   "alt_keys": [
+    "github.com/alexz006/riffshift"
+   ],
+   "source_url": "https://github.com/alexz006/riffshift",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Combat racing game in the browser on WebGPU: generated tracks, campaign, online multiplayer, gamepad and touch controls",
+   "topics": "3d browser-game combat-racing game gamepad html5-game javascript mobile-game multiplayer nodejs open-source-game procedural-generation pwa racing-game webgpu webrtc websocket wgsl"
+  },
+  {
+   "channel": "github",
+   "title": "velia",
+   "url": "https://velia.lucidlakelabs.com",
+   "key": "velia.lucidlakelabs.com",
+   "alt_keys": [
+    "github.com/lucid-lake/velia"
+   ],
+   "source_url": "https://github.com/lucid-lake/velia",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 1
+   },
+   "published": "2026-11-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Velia: Lake Tahoe Sim. The real Lake Tahoe in your browser: real terrain, wind and water. Sail it, or swim as Tahoe Tessie, the lake monster. Free. Raw WebGPU, no three.js.",
+   "topics": "browser-game custom-engine game javascript lake-tahoe open-world sailing sailing-game sailing-simulator sailing-software simulator webgpu wgsl"
+  },
+  {
+   "channel": "github",
+   "title": "vilauncher",
+   "url": "https://fluxer.gg/U4KIVqnB",
+   "key": "fluxer.gg",
+   "alt_keys": [
+    "github.com/dazacode/vilauncher"
+   ],
+   "source_url": "https://github.com/dazacode/vilauncher",
+   "metrics": {
+    "github_stars": 1161,
+    "github_forks": 113
+   },
+   "published": "2026-11-27",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "GTA VI multiplayer and mod launcher: one server browser for VI-MP, FasterMP, AmericasM and more, Join with your build, host your own server, and GTA 6 mods through the Keystone mod loader, per build and per mod. Free, open source, Windows, macOS, Linux. Bring your own game.",
+   "topics": "gta gta-6 gta-vi gta6 gta6-modding gta6-mods gta6-multiplayer launcher linux macos mod-launcher mod-loader modding mods multiplayer rockstar-games rust server-browser tauri windows"
+  },
+  {
+   "channel": "github",
+   "title": "keytremor",
+   "url": "https://github.com/ds-kimi/keytremor",
+   "key": "github.com/ds-kimi/keytremor",
+   "alt_keys": [
+    "github.com/ds-kimi/keytremor"
+   ],
+   "source_url": "https://github.com/ds-kimi/keytremor",
+   "metrics": {
+    "github_stars": 805,
+    "github_forks": 68
+   },
+   "published": "2026-12-14",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+   "topics": "accelerometer apple-silicon gyroscope keystroke-inference macbook machine-learning macos privacy pytorch security-research side-channel swift"
+  },
+  {
+   "channel": "github",
+   "title": "swingverse",
+   "url": "https://swingverse.app",
+   "key": "swingverse.app",
+   "alt_keys": [
+    "github.com/earthtojake/swingverse"
+   ],
+   "source_url": "https://github.com/earthtojake/swingverse",
+   "metrics": {
+    "github_stars": 369,
+    "github_forks": 108
+   },
+   "published": "2026-12-13",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Swing between towers through a painted city at sunset. A free browser game in Three.js: explore, or race the clock.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "roblox-game-copier",
+   "url": "https://github.com/isaquiell/roblox-game-copier",
+   "key": "github.com/isaquiell/roblox-game-copier",
+   "alt_keys": [
+    "github.com/isaquiell/roblox-game-copier"
+   ],
+   "source_url": "https://github.com/isaquiell/roblox-game-copier",
+   "metrics": {
+    "github_stars": 221,
+    "github_forks": 0
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Browse, preview, and copy Roblox game files to a new destination with logged actions.",
+   "topics": "assets binary-format decompiled developer-tools gambling-website guide-roblox-game-copier install-roblox-game-copier invision open-source python rewind roblox-game-copier-guide roblox-game-copier-install roblox-game-copier-setup roblox-macro-windows roblox-script-hub-2026 setup-roblox-game-copier software-engineering tycoon"
+  },
+  {
+   "channel": "github",
+   "title": "bhop-browser-game",
+   "url": "https://github.com/avijieetturjo/bhop-browser-game",
+   "key": "github.com/avijieetturjo/bhop-browser-game",
+   "alt_keys": [
+    "github.com/avijieetturjo/bhop-browser-game"
+   ],
+   "source_url": "https://github.com/avijieetturjo/bhop-browser-game",
+   "metrics": {
+    "github_stars": 164,
+    "github_forks": 0
+   },
+   "published": "2026-11-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Bhop Browser Game: A Movement-Focused Bunny Hop Experience Built for Modders",
+   "topics": "auto-strafe cs2ahk movement-mechanics scripting source-engine surf valve webgl"
+  },
+  {
+   "channel": "github",
+   "title": "storm-passage",
+   "url": "https://storm-passage.pages.dev/",
+   "key": "storm-passage.pages.dev",
+   "alt_keys": [
+    "github.com/heldeneye/storm-passage"
+   ],
+   "source_url": "https://github.com/heldeneye/storm-passage",
+   "metrics": {
+    "github_stars": 137,
+    "github_forks": 30
+   },
+   "published": "2026-12-12",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Pilot a small boat through a storm at sea in this 3D browser game built with Three.js and WebGL 2.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "poketide",
+   "url": "https://poketide.com",
+   "key": "poketide.com",
+   "alt_keys": [
+    "github.com/mnilax/poketide"
+   ],
+   "source_url": "https://github.com/Mnilax/poketide",
+   "metrics": {
+    "github_stars": 135,
+    "github_forks": 39
+   },
+   "published": "2026-12-18",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "PokéTide — open-source browser auto-battler in vanilla JavaScript. 1000+ creatures, 30-minute runs, Mega Evolution, co-op. Fork it and make your own game.",
+   "topics": "auto-battler browser-game canvas cloudflare-pages game game-engine html5-game javascript open-source-game pixel-art roguelite survivors-like"
+  },
+  {
+   "channel": "github",
+   "title": "Recreate-AAA",
+   "url": "https://github.com/Recreate-AAA/Recreate-AAA",
+   "key": "github.com/recreate-aaa/recreate-aaa",
+   "alt_keys": [
+    "github.com/recreate-aaa/recreate-aaa"
+   ],
+   "source_url": "https://github.com/Recreate-AAA/Recreate-AAA",
+   "metrics": {
+    "github_stars": 120,
+    "github_forks": 15
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Rebuild a playable browser game from a gameplay recording, with your own coding agent.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "OpenVI",
+   "url": "https://github.com/TheoBIET/OpenVI",
+   "key": "github.com/theobiet/openvi",
+   "alt_keys": [
+    "github.com/theobiet/openvi"
+   ],
+   "source_url": "https://github.com/TheoBIET/OpenVI",
+   "metrics": {
+    "github_stars": 106,
+    "github_forks": 16
+   },
+   "published": "2026-11-24",
+   "passes": false,
+   "ai_hint": "ai-generated datamining file-explorer game-tools grand-theft-auto gta gta-vi gta6 openiv rage-engine react reverse-engineering rpf rpf9 rust tauri typescript",
+   "desc": "Unofficial, open-source file explorer and data-mining toolkit in the spirit of OpenIV. Browse the RPF9 archives of your own install, view models, catalog game data. No decryption, no game files, not affiliated with Rockstar Games. Built entirely by AI.",
+   "topics": "ai-generated datamining file-explorer game-tools grand-theft-auto gta gta-vi gta6 openiv rage-engine react reverse-engineering rpf rpf9 rust tauri typescript"
+  },
+  {
+   "channel": "github",
+   "title": "Demon-slayer-Game-like-street-fighter-2027-",
+   "url": "https://github.com/haseeb45555/Demon-slayer-Game-like-street-fighter-2027-",
+   "key": "github.com/haseeb45555/demon-slayer-game-like-street-fighter-2027-",
+   "alt_keys": [
+    "github.com/haseeb45555/demon-slayer-game-like-street-fighter-2027-"
+   ],
+   "source_url": "https://github.com/haseeb45555/Demon-slayer-Game-like-street-fighter-2027-",
+   "metrics": {
+    "github_stars": 65,
+    "github_forks": 0
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Fan-made Demon Slayer 2D fighting game in the style of Street Fighter — 8 fighters, VS CPU & local 2-player, 60-second rounds, mobile touch controls, custom music and win/lose screens. Runs in your browser, no install needed.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "game-dna",
+   "url": "https://game-dna.pages.dev",
+   "key": "game-dna.pages.dev",
+   "alt_keys": [
+    "github.com/lucemia/game-dna"
+   ],
+   "source_url": "https://github.com/lucemia/game-dna",
+   "metrics": {
+    "github_stars": 64,
+    "github_forks": 5
+   },
+   "published": "2026-11-24",
+   "passes": true,
+   "ai_hint": "agent-skills ai-agents browser-games canvas claude-code codex coding-agent cursor game-design game-development game-feel game-juice gamedev html5-game javascript llm pixel-art prompt-engineering",
+   "desc": "100+ browser-game elements you hand to your coding agent: a small JS module, a prompt, and a playable demo — each cold-tested on games the agent never saw.",
+   "topics": "agent-skills ai-agents browser-games canvas claude-code codex coding-agent cursor game-design game-development game-feel game-juice gamedev html5-game javascript llm pixel-art prompt-engineering"
+  },
+  {
+   "channel": "github",
+   "title": "heliverse-3d-helicopter-simulator-game",
+   "url": "https://heliverse-3d-helicopter-simulator-g.vercel.app",
+   "key": "heliverse-3d-helicopter-simulator-g.vercel.app",
+   "alt_keys": [
+    "github.com/haseeb45555/heliverse-3d-helicopter-simulator-game"
+   ],
+   "source_url": "https://github.com/haseeb45555/heliverse-3d-helicopter-simulator-game",
+   "metrics": {
+    "github_stars": 58,
+    "github_forks": 0
+   },
+   "published": "2026-12-01",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Heliverse — a browser combat helicopter game. Fly an AH-64 Apache over a valley at sunset and break two enemy bases in one 10-minute run. Built with Three.js. No install, just open in your browser and fly.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "Dragon-Ball-Hero-Fighting-Game-2027",
+   "url": "https://dragon-ball-hero-fighting-game-2027.vercel.app",
+   "key": "dragon-ball-hero-fighting-game-2027.vercel.app",
+   "alt_keys": [
+    "github.com/haseeb45555/dragon-ball-hero-fighting-game-2027"
+   ],
+   "source_url": "https://github.com/haseeb45555/Dragon-Ball-Hero-Fighting-Game-2027",
+   "metrics": {
+    "github_stars": 58,
+    "github_forks": 0
+   },
+   "published": "2026-12-18",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Dragon Ball Hero - Free Browser Fighting Game | 9 Fighters, 6 Stages, Best of 3 | Made by Haseeb Ullah",
+   "topics": "anime-game browser-game dragon-ball dragon-ball-z fighting-game goku html5-game javascript-game"
+  },
+  {
+   "channel": "github",
+   "title": "low-sun",
+   "url": "https://low-sun-five.vercel.app",
+   "key": "low-sun-five.vercel.app",
+   "alt_keys": [
+    "github.com/lovisdotio/low-sun"
+   ],
+   "source_url": "https://github.com/lovisdotio/low-sun",
+   "metrics": {
+    "github_stars": 54,
+    "github_forks": 24
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Driving and crash game that runs in a browser tab. Raw WebGL2, no engine.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "OpenFX",
+   "url": "https://openfx.vercel.app/",
+   "key": "openfx.vercel.app",
+   "alt_keys": [
+    "github.com/selimagirel/openfx"
+   ],
+   "source_url": "https://github.com/selimagirel/OpenFX",
+   "metrics": {
+    "github_stars": 50,
+    "github_forks": 8
+   },
+   "published": "2026-12-20",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "A browser-based pixel art studio with 108 customizable effects, weapons, HUDs and game screens. Export PNG sprite sheets, layers and JSON.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "Hillpasstrail",
+   "url": "https://matikanemeika.github.io/Hillpasstrail/",
+   "key": "matikanemeika.github.io/hillpasstrail",
+   "alt_keys": [
+    "github.com/matikanemeika/hillpasstrail"
+   ],
+   "source_url": "https://github.com/MatikaneMeika/Hillpasstrail",
+   "metrics": {
+    "github_stars": 48,
+    "github_forks": 5
+   },
+   "published": "2026-11-27",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Zero-dependency, single-file (~764 KB) native WebGL2 endless rainy mountain rally game — no Three.js, no external assets, fully offline in any modern browser.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "smashdle-daily-answers",
+   "url": "https://github.com/sealquailnet82/smashdle-daily-answers",
+   "key": "github.com/sealquailnet82/smashdle-daily-answers",
+   "alt_keys": [
+    "github.com/sealquailnet82/smashdle-daily-answers"
+   ],
+   "source_url": "https://github.com/sealquailnet82/smashdle-daily-answers",
+   "metrics": {
+    "github_stars": 45,
+    "github_forks": 44
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Smashdle Daily Answers refers to third-party browser scripts and lookup utilities for the Super Smash Bros. daily guessing game Smashdle that inspect client-side JavaScript bundles or daily seed hashes to reveal the target fighter across Classic, Pixel, Silhouette, and Final Smash modes.",
+   "topics": "dota-2 dotadle loldle naruto narutodle one-piece onepiecedle pokedle pokemon smashdle super-smash-bros"
+  },
+  {
+   "channel": "github",
+   "title": "lianqiu-lake",
+   "url": "https://github.com/linqiuu/lianqiu-lake",
+   "key": "github.com/linqiuu/lianqiu-lake",
+   "alt_keys": [
+    "github.com/linqiuu/lianqiu-lake"
+   ],
+   "source_url": "https://github.com/linqiuu/lianqiu-lake",
+   "metrics": {
+    "github_stars": 43,
+    "github_forks": 19
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Lakebound · 练秋湖 | An unofficial 3D campus exploration game for desktop browsers, built with Three.js.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "leonida-unfolded",
+   "url": "https://firtoz.github.io/leonida-unfolded/",
+   "key": "firtoz.github.io/leonida-unfolded",
+   "alt_keys": [
+    "github.com/firtoz/leonida-unfolded"
+   ],
+   "source_url": "https://github.com/firtoz/leonida-unfolded",
+   "metrics": {
+    "github_stars": 35,
+    "github_forks": 2
+   },
+   "published": "2026-11-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An independent browser viewer for exploring Leonida in 3D with your own game files",
+   "topics": "3d-viewer first-person gta6 leonida-unfolded map-viewer rage-engine typescript webgl2"
+  },
+  {
+   "channel": "github",
+   "title": "PORTAL",
+   "url": "https://androidports.games",
+   "key": "androidports.games",
+   "alt_keys": [
+    "github.com/montotech/portal"
+   ],
+   "source_url": "https://github.com/montotech/PORTAL",
+   "metrics": {
+    "github_stars": 34,
+    "github_forks": 1
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "PORTAL is an all-in-one Android ports launcher and library for native game ports. Browse 700+ games with detailed install guides & compatibility reports.",
+   "topics": "android launcher native-port recompilation"
+  },
+  {
+   "channel": "github",
+   "title": "qwen4-games",
+   "url": "https://realcodebear.github.io/qwen4-games/",
+   "key": "realcodebear.github.io/qwen4-games",
+   "alt_keys": [
+    "github.com/realcodebear/qwen4-games"
+   ],
+   "source_url": "https://github.com/realcodebear/qwen4-games",
+   "metrics": {
+    "github_stars": 24,
+    "github_forks": 6
+   },
+   "published": "2026-12-05",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "21 three.js browser games built and improved round by round by Qwen4-35B-A3B. Play free: realcodebear.github.io/qwen4-games",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "conker-decomp",
+   "url": "https://sholdee.github.io/conker-decomp/",
+   "key": "sholdee.github.io/conker-decomp",
+   "alt_keys": [
+    "github.com/sholdee/conker-decomp"
+   ],
+   "source_url": "https://github.com/sholdee/conker-decomp",
+   "metrics": {
+    "github_stars": 24,
+    "github_forks": 1
+   },
+   "published": "2026-11-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Conker's Bad Fur Day (N64) matching decompilation. US, EU, and debug are 100% matched and fully-linked. Each ROM rebuilds byte for byte from one source tree. Conker Explorer views and exports the game's assets in your browser.",
+   "topics": "conker decompilation ido matching-decompilation n64 nintendo-64 reverse-engineering"
+  },
+  {
+   "channel": "github",
+   "title": "aoe2-web",
+   "url": "https://shellbear.me/aoe2/",
+   "key": "shellbear.me",
+   "alt_keys": [
+    "github.com/shellbear/aoe2-web"
+   ],
+   "source_url": "https://github.com/shellbear/aoe2-web",
+   "metrics": {
+    "github_stars": 22,
+    "github_forks": 5
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An unofficial browser reconstruction of the program of Age of Empires II HD (needs your own copy of the game; no game files here)",
+   "topics": "age-of-empires-2 aoe2 browser-game cpp emscripten game-engine webassembly"
+  },
+  {
+   "channel": "github",
+   "title": "firefly-jar",
+   "url": "https://starknightt.github.io/firefly-jar/",
+   "key": "starknightt.github.io/firefly-jar",
+   "alt_keys": [
+    "github.com/starknightt/firefly-jar"
+   ],
+   "source_url": "https://github.com/StarKnightt/firefly-jar",
+   "metrics": {
+    "github_stars": 21,
+    "github_forks": 3
+   },
+   "published": "2026-11-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A cozy first-person browser game: catch fireflies in a jar on a summer evening. three.js + WebGPU.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "aura",
+   "url": "https://aura.itsmello.cloud",
+   "key": "aura.itsmello.cloud",
+   "alt_keys": [
+    "github.com/8765453465/aura"
+   ],
+   "source_url": "https://github.com/8765453465/aura",
+   "metrics": {
+    "github_stars": 21,
+    "github_forks": 0
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A calm, private web browser for Windows — colorful Spaces, built-in ad & tracker blocking, split view, game mode, and Aura Search.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "tcg-arena-card-game",
+   "url": "https://github.com/VolcanoCabin/tcg-arena-card-game",
+   "key": "github.com/volcanocabin/tcg-arena-card-game",
+   "alt_keys": [
+    "github.com/volcanocabin/tcg-arena-card-game"
+   ],
+   "source_url": "https://github.com/VolcanoCabin/tcg-arena-card-game",
+   "metrics": {
+    "github_stars": 19,
+    "github_forks": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "TCG Arena is a free, open-source virtual tabletop simulator for playing trading card games online using custom or community-imported decks and manual rule enforcement. Card game players and designers use it to playtest new strategies, build custom formats, and host matches with friends directly in a browser.",
+   "topics": "card card-game card-games cardgame cards game indie indie-game indie-games indiegame ocg original-card-game tabletop tabletop-game tabletop-games tabletop-gaming tcg tcg-arena tcga"
+  },
+  {
+   "channel": "github",
+   "title": "Virtual-Audio-Routing-Dashboard",
+   "url": "https://github.com/TieJoninCord/Virtual-Audio-Routing-Dashboard",
+   "key": "github.com/tiejonincord/virtual-audio-routing-dashboard",
+   "alt_keys": [
+    "github.com/tiejonincord/virtual-audio-routing-dashboard"
+   ],
+   "source_url": "https://github.com/TieJoninCord/Virtual-Audio-Routing-Dashboard",
+   "metrics": {
+    "github_stars": 19,
+    "github_forks": 0
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Multi-Channel Virtual Audio Routing Helper for Windows 10/11: Organize separate virtual audio buses for game, browser, music, and voice chat cleanly for OBS and streaming.",
+   "topics": "2026 audio-routing desktop-application free-tool obs-studio portable sound-tools streaming virtual-audio windows-11"
+  },
+  {
+   "channel": "github",
+   "title": "open-city-streets",
+   "url": "https://opencitystreets.com/",
+   "key": "opencitystreets.com",
+   "alt_keys": [
+    "github.com/rami-maalouf/open-city-streets"
+   ],
+   "source_url": "https://github.com/rami-maalouf/open-city-streets",
+   "metrics": {
+    "github_stars": 17,
+    "github_forks": 2
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Open City Streets is an open-source browser game. Drive, race and fly through real cities, or help build your hometown.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "CatsEye",
+   "url": "https://catseye-eve.github.io/CatsEye/",
+   "key": "catseye-eve.github.io/catseye",
+   "alt_keys": [
+    "github.com/catseye-eve/catseye"
+   ],
+   "source_url": "https://github.com/CatsEye-EVE/CatsEye",
+   "metrics": {
+    "github_stars": 16,
+    "github_forks": 1
+   },
+   "published": "2026-11-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "EVE Online map of New Eden for the browser and desktop (Windows, macOS, Linux). Live gate camps, ganks, roaming gangs and fights from zKillboard. Gate and capital jump routes through Thera and Turnur. Sovereignty, coalitions, faction warfare. Five-hub market with profit per jump. Fight analysis from game logs. Optional EVE login. 7 languages.",
+   "topics": "electron eve-esi eve-market eve-online eve-online-exploration eve-online-game eve-online-tools eve-sso faction-warfare gate-camp jump-planner killmails new-eden pwa sovereignty starmap thera zkillboard"
+  },
+  {
+   "channel": "github",
+   "title": "Endless-Wars-Game",
+   "url": "https://endless-wars.netlify.app",
+   "key": "endless-wars.netlify.app",
+   "alt_keys": [
+    "github.com/pelikast/endless-wars-game"
+   ],
+   "source_url": "https://github.com/Pelikast/Endless-Wars-Game",
+   "metrics": {
+    "github_stars": 15,
+    "github_forks": 1
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Open-source browser game reimplementing the rules and AI of Advance Wars 1, 2 and Dual Strike. Bring your own ROMs",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "absolutely-anything",
+   "url": "https://github.com/agnogad/absolutely-anything",
+   "key": "github.com/agnogad/absolutely-anything",
+   "alt_keys": [
+    "github.com/agnogad/absolutely-anything"
+   ],
+   "source_url": "https://github.com/agnogad/absolutely-anything",
+   "metrics": {
+    "github_stars": 15,
+    "github_forks": 0
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "One deterministic pure-Rust binary (aa), unified MCP server (stdio+HTTP), and agent harness consolidating lang, any-to-any port, static RE, and browser game verification.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "terminal-mastery-lab",
+   "url": "https://terminal.alejandrobriz.es",
+   "key": "terminal.alejandrobriz.es",
+   "alt_keys": [
+    "github.com/comeranas/terminal-mastery-lab"
+   ],
+   "source_url": "https://github.com/Comeranas/terminal-mastery-lab",
+   "metrics": {
+    "github_stars": 12,
+    "github_forks": 4
+   },
+   "published": "2026-11-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "⚡ Interactive in-browser Linux/Unix terminal simulator to learn, practice, and master the shell from beginner to DevOps. 100% Free & Open Source.",
+   "topics": "bas devop educatio game good-first-issues javascrip linux terminal terminalshell"
+  },
+  {
+   "channel": "github",
+   "title": "kvv-game",
+   "url": "https://kvv.tin.codes",
+   "key": "kvv.tin.codes",
+   "alt_keys": [
+    "github.com/tinsever/kvv-game"
+   ],
+   "source_url": "https://github.com/tinsever/kvv-game",
+   "metrics": {
+    "github_stars": 12,
+    "github_forks": 1
+   },
+   "published": "2026-12-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Stadtbahn Karlsruhe · 3D-Fahrsimulator für das KVV-Netz im Browser",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "VOXPOOL",
+   "url": "https://shao.fun/voxpool",
+   "key": "shao.fun",
+   "alt_keys": [
+    "github.com/hk-shao/voxpool"
+   ],
+   "source_url": "https://github.com/HK-SHAO/VOXPOOL",
+   "metrics": {
+    "github_stars": 12,
+    "github_forks": 1
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A digital art creation platform centered on the aesthetics of liminal spaces—such as dreamcore, poolcore, and the Backrooms—featuring top-tier, AAA-quality visuals. Anyone can easily build their own dream-space within a web browser and invite the whole world to step inside.",
+   "topics": "game graphics raytracing rendering shaders voxel"
+  },
+  {
+   "channel": "github",
+   "title": "dustline",
+   "url": "https://dustline-lunar.vercel.app",
+   "key": "dustline-lunar.vercel.app",
+   "alt_keys": [
+    "github.com/will-decker/dustline"
+   ],
+   "source_url": "https://github.com/will-decker/dustline",
+   "metrics": {
+    "github_stars": 11,
+    "github_forks": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Browser WebGL2 lunar rover chase & duel game (Three.js + Rapier3D + NASA LROC terrain) packed into a single 60fps offline HTML file.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "dark-fantasy",
+   "url": "https://github.com/icurtis1/dark-fantasy",
+   "key": "github.com/icurtis1/dark-fantasy",
+   "alt_keys": [
+    "github.com/icurtis1/dark-fantasy"
+   ],
+   "source_url": "https://github.com/icurtis1/dark-fantasy",
+   "metrics": {
+    "github_stars": 10,
+    "github_forks": 4
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hollowmere: The Long Dusk, a small PS1-style dark-fantasy game in the browser (three.js + Rapier, touch controls, no build step)",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "freddy-vs-hellraiser",
+   "url": "https://jimmytherat33.github.io/freddy-vs-hellraiser/",
+   "key": "jimmytherat33.github.io/freddy-vs-hellraiser",
+   "alt_keys": [
+    "github.com/jimmytherat33/freddy-vs-hellraiser"
+   ],
+   "source_url": "https://github.com/jimmytherat33/freddy-vs-hellraiser",
+   "metrics": {
+    "github_stars": 10,
+    "github_forks": 1
+   },
+   "published": "2026-12-08",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Freddy vs Hellraiser - a free browser top-down horror RPG. Explore Leviathan's Labyrinth, defeat the Pinheads, gather the Lament Configuration. Play instantly, no install.",
+   "topics": "browser-game canvas cenobites freddy-krueger game hellraiser horror html5-game javascript nightmare-on-elm-street pinhead pixel-art rpg"
+  },
+  {
+   "channel": "github",
+   "title": "fayfa-rush",
+   "url": "https://fayfa-rush.n200n.chatgpt.site/",
+   "key": "fayfa-rush.n200n.chatgpt.site",
+   "alt_keys": [
+    "github.com/n201n/fayfa-rush"
+   ],
+   "source_url": "https://github.com/n201n/fayfa-rush",
+   "metrics": {
+    "github_stars": 10,
+    "github_forks": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "سباق فيفاء • A mountain racing game for desktop and mobile browsers, built with Three.js and WebGL 2. Arabic and English.",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "hoptown",
+   "url": "https://fast-na-ana.github.io/hoptown/",
+   "key": "fast-na-ana.github.io/hoptown",
+   "alt_keys": [
+    "github.com/fast-na-ana/hoptown"
+   ],
+   "source_url": "https://github.com/fast-na-ana/hoptown",
+   "metrics": {
+    "github_stars": 9,
+    "github_forks": 9
+   },
+   "published": "2026-11-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Serverless multiplayer browser FPS: peer-to-peer WebRTC with host migration, A* bots, 4 modes",
+   "topics": "game javascript multiplayer p2p p2p-network three-js webrtc"
+  },
+  {
+   "channel": "github",
+   "title": "eclipse-tokyo",
+   "url": "https://github.com/shim0114/eclipse-tokyo",
+   "key": "github.com/shim0114/eclipse-tokyo",
+   "alt_keys": [
+    "github.com/shim0114/eclipse-tokyo"
+   ],
+   "source_url": "https://github.com/shim0114/eclipse-tokyo",
+   "metrics": {
+    "github_stars": 7,
+    "github_forks": 0
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "A 3D sword-action game made by vibe-coding",
+   "desc": "A 3D sword-action game made by vibe-coding",
+   "topics": ""
+  },
+  {
+   "channel": "github",
+   "title": "bunny-hopping-mod",
+   "url": "https://github.com/jaankdd6-rgb/bunny-hopping-mod",
+   "key": "github.com/jaankdd6-rgb/bunny-hopping-mod",
+   "alt_keys": [
+    "github.com/jaankdd6-rgb/bunny-hopping-mod"
+   ],
+   "source_url": "https://github.com/jaankdd6-rgb/bunny-hopping-mod",
+   "metrics": {
+    "github_stars": 162,
+    "github_forks": 0
+   },
+   "published": "2026-11-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Bunny Hopping Mod: Shared Physics for Every Hopper",
+   "topics": "browser-game css es-modules game-physics html5-game influx-timer kz movement sourcepawn stats surf-timer video"
+  },
+  {
+   "channel": "github",
+   "title": "100bcards",
+   "url": "https://eric-thy.github.io/100bcards/",
+   "key": "eric-thy.github.io/100bcards",
+   "alt_keys": [
+    "github.com/eric-thy/100bcards"
+   ],
+   "source_url": "https://github.com/eric-thy/100bcards",
+   "metrics": {
+    "github_stars": 111,
+    "github_forks": 33
+   },
+   "published": "2026-12-02",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "1 in 100 Billion · 1000亿分之一 — 从地球历史上的所有人类中抽一张卡 · Release v1.0.0: https://github.com/eric-thy/100bcards/releases/tag/v1.0.0",
+   "topics": "browser-game card-game gacha github-pages offline-first pixel-art vanilla-js"
+  },
+  {
+   "channel": "github",
+   "title": "volt-4wd",
+   "url": "https://xzhisan.github.io/volt-4wd/",
+   "key": "xzhisan.github.io/volt-4wd",
+   "alt_keys": [
+    "github.com/xzhisan/volt-4wd"
+   ],
+   "source_url": "https://github.com/Xzhisan/volt-4wd",
+   "metrics": {
+    "github_stars": 50,
+    "github_forks": 23
+   },
+   "published": "2026-12-14",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "电光四驱 · VOLT 4WD ｜ 主打一个爽。40 辆赛车，9 条双向赛道，32 条捷径。连漂抵时，完美氮气。Free WebGL 2 arcade racing game for mobile and desktop. One offline HTML file.",
+   "topics": "arcade-racing browser-game chinese drifting html5-game javascript miniature-cars mobile-game offline-game procedural-generation racing-game single-player vanilla-js web-audio webgl2"
+  },
+  {
+   "channel": "github",
+   "title": "salmon-run",
+   "url": "https://salmon.petergostev.chatgpt.site/",
+   "key": "salmon.petergostev.chatgpt.site",
+   "alt_keys": [
+    "github.com/petergpt/salmon-run"
+   ],
+   "source_url": "https://github.com/petergpt/salmon-run",
+   "metrics": {
+    "github_stars": 45,
+    "github_forks": 4
+   },
+   "published": "2026-12-18",
+   "passes": true,
+   "ai_hint": "Made by GPT-6.3 Astra",
+   "desc": "You’re a salmon fillet. Swim a WebGPU river, dive under fallen trees and leap through the rapids. Made by GPT-6.3 Astra.",
+   "topics": "browser-game javascript water-simulation webgpu wgsl"
+  },
+  {
+   "channel": "github",
+   "title": "aegis",
+   "url": "https://aegis.mnimiy.com",
+   "key": "aegis.mnimiy.com",
+   "alt_keys": [
+    "github.com/mnilax/aegis"
+   ],
+   "source_url": "https://github.com/Mnilax/aegis",
+   "metrics": {
+    "github_stars": 39,
+    "github_forks": 16
+   },
+   "published": "2026-12-16",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "A browser flight sandbox built with JavaScript, Three.js and WebGL. Fly in powered armor through a destructible city. Includes Blender scenes and Python tools.",
+   "topics": "blender browser-game flight-simulator game-development javascript python threejs webgl"
+  },
+  {
+   "channel": "github",
+   "title": "Bifrost-RO",
+   "url": "https://github.com/LemonMantis5571/Bifrost-RO",
+   "key": "github.com/lemonmantis5571/bifrost-ro",
+   "alt_keys": [
+    "github.com/lemonmantis5571/bifrost-ro"
+   ],
+   "source_url": "https://github.com/LemonMantis5571/Bifrost-RO",
+   "metrics": {
+    "github_stars": 30,
+    "github_forks": 6
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Pre-Renewal Ragnarok Online in the browser: a WebGL 2 client and a local rAthena host to play with friends.",
+   "topics": "browser-game game-client golang javascript mmorpg multiplayer nodejs pre-renewal ragnarok-online rathena self-hosted webgl2"
+  },
+  {
+   "channel": "github",
+   "title": "NNGameDaNguyetSatThu",
+   "url": "https://github.com/congluuit/NNGameDaNguyetSatThu",
+   "key": "github.com/congluuit/nngamedanguyetsatthu",
+   "alt_keys": [
+    "github.com/congluuit/nngamedanguyetsatthu"
+   ],
+   "source_url": "https://github.com/congluuit/NNGameDaNguyetSatThu",
+   "metrics": {
+    "github_stars": 26,
+    "github_forks": 8
+   },
+   "published": "2026-11-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Nguyệt Dạ Sát Thủ: top-down action roguelite chạy trên trình duyệt. Babylon.js 9 + TypeScript, mô phỏng tất định 60 Hz, PWA offline, co-op LAN 4 người qua WebRTC không cần server.",
+   "topics": "babylonjs browser-game game pwa roguelite typescript vite webgl webrtc"
+  },
+  {
+   "channel": "github",
+   "title": "Nations-Reforged",
+   "url": "https://dandanitman.github.io/Nations-Reforged/",
+   "key": "dandanitman.github.io/nations-reforged",
+   "alt_keys": [
+    "github.com/dandanitman/nations-reforged"
+   ],
+   "source_url": "https://github.com/DandanITman/Nations-Reforged",
+   "metrics": {
+    "github_stars": 14,
+    "github_forks": 2
+   },
+   "published": "2026-12-14",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Free, open-source browser RTS. Build cities, trade and command armies through five ages. Play instantly or contribute on GitHub.",
+   "topics": "browser-game open-source rts strategy-game threejs typescript"
+  },
+  {
+   "channel": "github",
+   "title": "DoomSeek",
+   "url": "https://github.com/jimmytherat33/DoomSeek",
+   "key": "github.com/jimmytherat33/doomseek",
+   "alt_keys": [
+    "github.com/jimmytherat33/doomseek"
+   ],
+   "source_url": "https://github.com/jimmytherat33/DoomSeek",
+   "metrics": {
+    "github_stars": 14,
+    "github_forks": 1
+   },
+   "published": "2026-12-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "DoomSeek - Can an AI escape Hell? Doom in the browser, alpha",
+   "topics": "ai alpha artificial-intelligence browser-game doom doomseek fps javascript machine-learning wad"
+  },
+  {
+   "channel": "github",
+   "title": "mate-o-muerte",
+   "url": "https://gentleman-programming.github.io/mate-o-muerte/",
+   "key": "gentleman-programming.github.io/mate-o-muerte",
+   "alt_keys": [
+    "github.com/gentleman-programming/mate-o-muerte"
+   ],
+   "source_url": "https://github.com/Gentleman-Programming/mate-o-muerte",
+   "metrics": {
+    "github_stars": 13,
+    "github_forks": 2
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "ai-generated-art browser-game chiptune codex game game-jam gamepad gentle-ai gentle-hub-project gentle-shell html5-canvas javascript local-multiplayer pixel-art platformer retro-game run-and-gun vanil",
+   "desc": "🧉 Run & gun retro para el navegador: 10 niveles, 3 vidas y una galaxia sin yerba. JavaScript, Canvas 2D y WebAudio, sin dependencias.",
+   "topics": "ai-generated-art browser-game chiptune codex game game-jam gamepad gentle-ai gentle-hub-project gentle-shell html5-canvas javascript local-multiplayer pixel-art platformer retro-game run-and-gun vanilla-js webaudio"
+  },
+  {
+   "channel": "github",
+   "title": "fsv",
+   "url": "https://airlee-dev.github.io/fsv/",
+   "key": "airlee-dev.github.io/fsv",
+   "alt_keys": [
+    "github.com/airlee-dev/fsv"
+   ],
+   "source_url": "https://github.com/airlee-dev/fsv",
+   "metrics": {
+    "github_stars": 12,
+    "github_forks": 0
+   },
+   "published": "2026-11-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "FSV (Full Self-View): a browser driving-perception simulator with eight cameras",
+   "topics": "autonomous-driving browser-game computer-vision rust self-driving simulator threejs webassembly"
+  },
+  {
+   "channel": "github",
+   "title": "Quackwell-General",
+   "url": "https://webwalker3d.github.io/Quackwell-General/",
+   "key": "webwalker3d.github.io/quackwell-general",
+   "alt_keys": [
+    "github.com/webwalker3d/quackwell-general"
+   ],
+   "source_url": "https://github.com/WebWalker3D/Quackwell-General",
+   "metrics": {
+    "github_stars": 12,
+    "github_forks": 0
+   },
+   "published": "2026-11-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Quackwell General is a 3D hospital management sim built with Three.js and TypeScript. Build rooms, hire staff, manage patients, and cure ridiculous illnesses in a beautiful, animated toy-diorama world.",
+   "topics": "3d-game browser-game game-development hospital-management hospital-simulator indie-game management-sim open-source procedural-graphics simulation-game threejs tycoon-game typescript vite webgl"
+  },
+  {
+   "channel": "github",
+   "title": "wave-ride",
+   "url": "https://starknightt.github.io/wave-ride/",
+   "key": "starknightt.github.io/wave-ride",
+   "alt_keys": [
+    "github.com/starknightt/wave-ride"
+   ],
+   "source_url": "https://github.com/StarKnightt/wave-ride",
+   "metrics": {
+    "github_stars": 11,
+    "github_forks": 2
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "made with claude code ai-generated browser-game claude claude-code dolphins javascript ocean opus procedural-generation surfing threejs wave webgpu world-taste",
+   "desc": "surf inside a giant wave with dolphins swimming in the wall. ride it in your browser. all code, no images, no 3d models. made with claude code",
+   "topics": "ai-generated browser-game claude claude-code dolphins javascript ocean opus procedural-generation surfing threejs wave webgpu world-taste"
+  },
+  {
+   "channel": "github",
+   "title": "linje-82",
+   "url": "https://linje82.erik496369.chatgpt.site/",
+   "key": "linje82.erik496369.chatgpt.site",
+   "alt_keys": [
+    "github.com/erikolsson/linje-82"
+   ],
+   "source_url": "https://github.com/erikolsson/linje-82",
+   "metrics": {
+    "github_stars": 11,
+    "github_forks": 4
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Pilot Djurgården 9 and 10 across Stockholm harbour. A WebGPU ferry simulator built with PlayCanvas and TypeScript.",
+   "topics": "browser-game ferry openstreetmap playcanvas simulator stockholm typescript webgpu"
+  },
+  {
+   "channel": "github",
+   "title": "f1-championship-edition-browser",
+   "url": "https://f1champs.cc/",
+   "key": "f1champs.cc",
+   "alt_keys": [
+    "github.com/caliko06/f1-championship-edition-browser"
+   ],
+   "source_url": "https://github.com/Caliko06/f1-championship-edition-browser",
+   "metrics": {
+    "github_stars": 10,
+    "github_forks": 1
+   },
+   "published": "2026-12-06",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Formula 1 Championship Edition (PS3, BCES-00005) statically recompiled to WebAssembly + WebGL2 RSX in the browser, with HTTP Range/OPFS streaming and Cloudflare Durable Objects multiplayer.",
+   "topics": "audioworklet binary-translation browser-game cell-broadband-engine cloudflare-workers durable-objects emscripten formula-1 game-preservation playstation-3 powerpc ps3 racing-game reverse-engineering static-recompilation wasm webassembly webgl2"
+  },
+  {
+   "channel": "github",
+   "title": "rage-room",
+   "url": "https://linuskon.github.io/rage-room/",
+   "key": "linuskon.github.io/rage-room",
+   "alt_keys": [
+    "github.com/linuskon/rage-room"
+   ],
+   "source_url": "https://github.com/LinusKon/rage-room",
+   "metrics": {
+    "github_stars": 8,
+    "github_forks": 3
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A first-person physics sandbox in your browser. Spray, smash and rewind a furnished apartment with six tools, Three.js and Rapier.",
+   "topics": "browser-game physics rapier threejs webassembly webgl"
+  },
+  {
+   "channel": "github",
+   "title": "jwing",
+   "url": "https://kroxenstudios.github.io/jwing",
+   "key": "kroxenstudios.github.io/jwing",
+   "alt_keys": [
+    "github.com/kroxenstudios/jwing"
+   ],
+   "source_url": "https://github.com/KroxenStudios/jwing",
+   "metrics": {
+    "github_stars": 8,
+    "github_forks": 0
+   },
+   "published": "2026-12-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Junkwing ",
+   "topics": "browser-game junkwing kroxenstudios online-browser-game online-browser-games sandbox sandbox-browser-game sandbox-game threejs"
+  },
+  {
+   "channel": "github",
+   "title": "Tag-chain",
+   "url": "https://trionis-dev.github.io/Tag-chain/",
+   "key": "trionis-dev.github.io/tag-chain",
+   "alt_keys": [
+    "github.com/trionis-dev/tag-chain"
+   ],
+   "source_url": "https://github.com/trionis-dev/Tag-chain",
+   "metrics": {
+    "github_stars": 7,
+    "github_forks": 2
+   },
+   "published": "2026-12-12",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Ukrainian 3D browser street runner (Three.js + TypeScript) with asynchronous recorded-run chains. Open-source GPL-3.0.",
+   "topics": "browser-game endless-runner game-dev indie-game open-source threejs typescript ukraine vite webgl"
+  },
+  {
+   "channel": "github",
+   "title": "cordon",
+   "url": "https://cordon.chaxus.com",
+   "key": "cordon.chaxus.com",
+   "alt_keys": [
+    "github.com/chaxus/cordon"
+   ],
+   "source_url": "https://github.com/chaxus/cordon",
+   "metrics": {
+    "github_stars": 7,
+    "github_forks": 5
+   },
+   "published": "2026-11-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A browser first-person shooter powered by a hand-written WebGPU renderer (no Three.js runtime), targeting 120 FPS with procedural visuals and audio.",
+   "topics": "browser-game first-person-shooter fps game-engine pbr procedural-generation web-audio webgpu wgsl"
+  },
+  {
+   "channel": "github",
+   "title": "zetaduel",
+   "url": "https://zetaduel.com/",
+   "key": "zetaduel.com",
+   "alt_keys": [
+    "github.com/anejmeldeen/zetaduel"
+   ],
+   "source_url": "https://github.com/anejmeldeen/zetaduel",
+   "metrics": {
+    "github_stars": 7,
+    "github_forks": 0
+   },
+   "published": "2026-12-15",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I wanted to play Zetamac with my friends, so I built ZetaDuel. Race 2–8 players with live scores and customizable math drills.",
+   "topics": "arithmetic brain-training browser-game cloudflare-workers durable-objects javascript math-game mental-math multiplayer speed-math websockets zetamac"
+  },
+  {
+   "channel": "github",
+   "title": "sky-whale",
+   "url": "https://starknightt.github.io/sky-whale/",
+   "key": "starknightt.github.io/sky-whale",
+   "alt_keys": [
+    "github.com/starknightt/sky-whale"
+   ],
+   "source_url": "https://github.com/StarKnightt/sky-whale",
+   "metrics": {
+    "github_stars": 6,
+    "github_forks": 1
+   },
+   "published": "2026-12-16",
+   "passes": false,
+   "ai_hint": "made with claude code 3d ai-generated blender browser-game claude claude-code game-development golden-hour javascript procedural-generation threejs webgpu whale world-taste",
+   "desc": "a whale swimming through the sky over a seaside town at golden hour. fly around it in your browser. made with claude code",
+   "topics": "3d ai-generated blender browser-game claude claude-code game-development golden-hour javascript procedural-generation threejs webgpu whale world-taste"
+  },
+  {
+   "channel": "github",
+   "title": "coast-run",
+   "url": "https://starknightt.github.io/coast-run/",
+   "key": "starknightt.github.io/coast-run",
+   "alt_keys": [
+    "github.com/starknightt/coast-run"
+   ],
+   "source_url": "https://github.com/StarKnightt/coast-run",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 2
+   },
+   "published": "2026-12-17",
+   "passes": false,
+   "ai_hint": "made with claude code 3 ai-generated blender browser-game claude claude-code driving-game game-development golden-hour javascript procedural-generation racing-game supercar threejs webgpu world-taste",
+   "desc": "a red supercar down a cliff road, through a seaside town, to the lighthouse at sunset. drive it in your browser. made with claude code",
+   "topics": "3 ai-generated blender browser-game claude claude-code driving-game game-development golden-hour javascript procedural-generation racing-game supercar threejs webgpu world-taste"
+  },
+  {
+   "channel": "github",
+   "title": "revline",
+   "url": "https://github.com/afraprg/revline",
+   "key": "github.com/afraprg/revline",
+   "alt_keys": [
+    "github.com/afraprg/revline"
+   ],
+   "source_url": "https://github.com/afraprg/revline",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 1
+   },
+   "published": "2026-12-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Browser multiplayer 3D street racer for up to 20 players: Three.js WebGPU renderer with WebGL 2 fallback, React client, authoritative Node WebSocket server, shared vehicle physics, GPU-skinned pedestrians, pit stops, nitrous and autopilot bots. Self-hosted, no accounts or cloud services.",
+   "topics": "browser-game client-side-prediction crowd-simulation game-server multiplayer multiplayer-game nodejs playwright racing racing-game react self-hosted threejs typescript vehicle-physics vite vitest webgl webgpu websocket"
+  },
+  {
+   "channel": "github",
+   "title": "malfuture",
+   "url": "https://malfuture.com",
+   "key": "malfuture.com",
+   "alt_keys": [
+    "github.com/ccheney/malfuture"
+   ],
+   "source_url": "https://github.com/ccheney/malfuture",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 0
+   },
+   "published": "2026-12-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Command the war after humanity. Five rival machine empires battle over glowing, destructible cyberpunk megacities in a free real-time strategy game for desktop and browser.",
+   "topics": "base-building browser-game cyberpunk desktop-game destructible-environments factions free-to-play game indie-game mecha multiplayer post-apocalyptic real-time-strategy rts sci-fi skirmish strategy-game superweapons tactical-combat wargame"
+  },
+  {
+   "channel": "github",
+   "title": "lanternwold",
+   "url": "https://mikamika06.github.io/rattle-wasm/",
+   "key": "mikamika06.github.io/rattle-wasm",
+   "alt_keys": [
+    "github.com/mikamika06/lanternwold"
+   ],
+   "source_url": "https://github.com/mikamika06/lanternwold",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 1
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Minecraft-like voxel game written in Anthropic's Rattle. Plays in your browser; the 492 KB native build is proved free of memory errors and data races. No dependencies.",
+   "topics": "anthropic browser-game formal-verification game rattle rattle-lang ray-casting voxel voxel-game webassembly"
+  },
+  {
+   "channel": "github",
+   "title": "rea-games",
+   "url": "https://erkamyaman.github.io/rea-games",
+   "key": "erkamyaman.github.io/rea-games",
+   "alt_keys": [
+    "github.com/erkamyaman/rea-games"
+   ],
+   "source_url": "https://github.com/erkamyaman/rea-games",
+   "metrics": {
+    "github_stars": 916,
+    "github_forks": 195
+   },
+   "published": "2026-11-25",
+   "passes": false,
+   "ai_hint": "2048 agent-skills bevy canvas claude-code clean-room codex deterministic game game-development game-engine gamedev godot html5-game javascript rea replay reverse-engineering rust testing",
+   "desc": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
+   "topics": "2048 agent-skills bevy canvas claude-code clean-room codex deterministic game game-development game-engine gamedev godot html5-game javascript rea replay reverse-engineering rust testing"
+  },
+  {
+   "channel": "github",
+   "title": "puffer-panic",
+   "url": "https://fengi502.github.io/puffer-panic/",
+   "key": "fengi502.github.io/puffer-panic",
+   "alt_keys": [
+    "github.com/fengi502/puffer-panic"
+   ],
+   "source_url": "https://github.com/FenGI502/puffer-panic",
+   "metrics": {
+    "github_stars": 11,
+    "github_forks": 3
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "河豚碰碰 Puffer Panic! — 两只河豚，一个越缩越小的绳圈。按住蓄力、松手冲撞的本地对战小游戏。",
+   "topics": "arcade canvas game html5-game javascript local-multiplayer puffer-panic"
+  },
+  {
+   "channel": "github",
+   "title": "pivot-move-it-together",
+   "url": "https://11i.xyz/amiyadesi/pivot",
+   "key": "11i.xyz",
+   "alt_keys": [
+    "github.com/amiyadesi/pivot-move-it-together"
+   ],
+   "source_url": "https://github.com/Amiyadesi/pivot-move-it-together",
+   "metrics": {
+    "github_stars": 7,
+    "github_forks": 0
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "PIVOT! Everyone grabs the same sofa. 1-link instant multiplayer physics party game (iuiu AI Multiplayer Jam #1). Play: https://11i.xyz/amiyadesi/pivot",
+   "topics": "game-jam html5-game iuiu-jam matter-js multiplayer physics typescript"
+  },
+  {
+   "channel": "github",
+   "title": "playable-kit",
+   "url": "https://blyth.ai/arcade",
+   "key": "blyth.ai",
+   "alt_keys": [
+    "github.com/blyth-ai/playable-kit"
+   ],
+   "source_url": "https://github.com/blyth-ai/playable-kit",
+   "metrics": {
+    "github_stars": 5,
+    "github_forks": 1
+   },
+   "published": "2026-11-25",
+   "passes": false,
+   "ai_hint": "Make playable mobile games and playable ads with your AI agent",
+   "desc": "Make playable mobile games and playable ads with your AI agent. Blyth Play Kernel, build and verify tools, and the SKILL.md workflow.",
+   "topics": "ai-agent claude game-engine html5-game mcp mobile-game playable-ads threejs"
+  }
+ ]
+}
