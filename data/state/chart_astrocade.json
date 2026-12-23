@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "keys": [
-  "astrocade.com/games/pizza-making-creator/01ma2jkg6cvefqr0hz285ahf9s",
-  "astrocade.com/games/salami-to-slice/01m8e1k7k6mw74h3q06adq1mry",
-  "astrocade.com/games/rampage-city-pov/01mad27dbd85z2cy76bdywg8t4",
-  "astrocade.com/games/minecraft-billionaire-toy-prison-with-toy-world/01m9t5msjza82np0jjemyhcbct",
-  "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
+  "astrocade.com/games/the-old-house-restoration-simulator/01m8na8jrsteqkeayhjta5hds8",
   "astrocade.com/games/ice-cream-roll-master/01m8cyk5myaxsmvx955xvvs5e8",
-  "astrocade.com/games/pixel-empires-conquer-the-world/01m9226wzhfba6tmfc56b7z8hb",
-  "astrocade.com/games/مغامرة-البرجر/01kkfh98fgsb90kxgsz1s95q1z",
-  "astrocade.com/games/zombies-vs-humans-2/01m9wsea8rt28wavwbe6w9xkpx",
-  "astrocade.com/games/arabian-rice-master/01m9x0hr96trsb45tm1cdv1qg6",
   "astrocade.com/games/jump-for-rare-eggs/01ma9sncrsxvbc2ecg74fb7hwk",
-  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
-  "astrocade.com/games/gas-delivery-simulator-indian-life/01m7s86atphpfhn9cbtn302bwy",
+  "astrocade.com/games/tnt-world/01m8dsc3h6nt2fyyfgmh7km6aa",
+  "astrocade.com/games/harvest/01ma16ftdehzqm0689mdp71dy8",
+  "astrocade.com/games/meat-to-pizza-rush/01m95bm5zs088p4f09nek7dz0j",
+  "astrocade.com/games/sausage-fish-rush/01mag5v67a7e5h185t5y3jbcgt",
+  "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
+  "astrocade.com/games/jollof-rice-master/01m9rvtyq9f9xyfnm9f5d1t2ta",
   "astrocade.com/games/blade-arena/01m9t5pryyysjhf1b85sjk8x04",
-  "astrocade.com/games/giant-fish-factory/01mad2n30vh83r7gtyzwa6wv7n",
-  "astrocade.com/games/cosmic-swell2/01m8bs3sz07wzdn4637bhe29ja",
-  "astrocade.com/games/hole-io-halloween/01m5y4xnfg4rgwgtyv3wmqcfdm",
-  "astrocade.com/games/kawasaki-ninja-h2r-vs-kawasaki-zx10r-race-rivalry/01m645y0myycb0jtfhwn9cdrz5",
-  "astrocade.com/games/plushie-sushi-slicer/01kdv0kzcvnkc50geyeaarhwbk",
-  "astrocade.com/games/sea-dragon-showdown/01m89vwxp42nggqf13pb19kf3a"
+  "astrocade.com/games/kick-for-millions/01m7n09mkejb15nz9zqa4tw4yp",
+  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+  "astrocade.com/games/era-io/01kt85076c36he15r1ah6evjff",
+  "astrocade.com/games/pixel-empires-conquer-the-world/01m9226wzhfba6tmfc56b7z8hb",
+  "astrocade.com/games/bunny-carrot-café/01ma8e3d47r5maeqmmxya6v1n2",
+  "astrocade.com/games/squid-game-456/01m4jz6apsy8yap77raf5q3scj",
+  "astrocade.com/games/stickman-mine-dig-deep/01m2b0mcajytsyky1qpzdddnj7",
+  "astrocade.com/games/knockout-glow-up/01m8mab0jqgz4s01c6ed1hrmvc",
+  "astrocade.com/games/99-nights-in-the-snow/01kjahnd9fb2fqx2ma5bewp6h8",
+  "astrocade.com/games/mega-city-life/01m782shtam6qqcxse0sbab7w6"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -231,6 +231,11 @@
   "astrocade.com/games/gas-delivery-simulator-indian-life/01m7s86atphpfhn9cbtn302bwy": "2026-12-23",
   "astrocade.com/games/blade-arena/01m9t5pryyysjhf1b85sjk8x04": "2026-12-23",
   "astrocade.com/games/kawasaki-ninja-h2r-vs-kawasaki-zx10r-race-rivalry/01m645y0myycb0jtfhwn9cdrz5": "2026-12-23",
-  "astrocade.com/games/sea-dragon-showdown/01m89vwxp42nggqf13pb19kf3a": "2026-12-23"
+  "astrocade.com/games/sea-dragon-showdown/01m89vwxp42nggqf13pb19kf3a": "2026-12-23",
+  "astrocade.com/games/kick-for-millions/01m7n09mkejb15nz9zqa4tw4yp": "2026-12-24",
+  "astrocade.com/games/era-io/01kt85076c36he15r1ah6evjff": "2026-12-24",
+  "astrocade.com/games/knockout-glow-up/01m8mab0jqgz4s01c6ed1hrmvc": "2026-12-24",
+  "astrocade.com/games/99-nights-in-the-snow/01kjahnd9fb2fqx2ma5bewp6h8": "2026-12-24",
+  "astrocade.com/games/mega-city-life/01m782shtam6qqcxse0sbab7w6": "2026-12-24"
  }
 }

@@ -1,8 +1,9 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "keys": [
-  "wavedash.com/games/sumbasurf"
+  "wavedash.com/games/sumbasurf",
+  "wavedash.com/games/legacy"
  ],
  "seen": {
   "wavedash.com/games/sumbasurf": "2026-11-12",
@@ -21,6 +22,7 @@
   "wavedash.com/games/nexusorbiter": "2026-11-30",
   "wavedash.com/games/battlecross": "2026-11-30",
   "wavedash.com/games/spin-mow": "2026-12-01",
-  "wavedash.com/games/blockrz": "2026-12-11"
+  "wavedash.com/games/blockrz": "2026-12-11",
+  "wavedash.com/games/legacy": "2026-12-24"
  }
 }

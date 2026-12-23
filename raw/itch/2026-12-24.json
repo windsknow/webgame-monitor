@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-24",
+ "channel": "itch",
+ "count": 36,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "itch",
+   "title": "AGLOBO",
+   "url": "https://daz.itch.io/aglobo",
+   "key": "daz.itch.io/aglobo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 1,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2024-05-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Short turn-based puzzle game"
+  },
+  {
+   "channel": "itch",
+   "title": "The MachinEGG",
+   "url": "https://quantumgames-studio.itch.io/the-machinegg",
+   "key": "quantumgames-studio.itch.io/the-machinegg",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 2,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-03-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "From a single chicken to a massive underground egg factory!"
+  },
+  {
+   "channel": "itch",
+   "title": "FEED THE AI",
+   "url": "https://weirdkidgames.itch.io/feed-the-ai",
+   "key": "weirdkidgames.itch.io/feed-the-ai",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 3,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-02-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Feed the AI. Collect data. Unlock upgrades. Watch the algorithm grow beyond your control."
+  },
+  {
+   "channel": "itch",
+   "title": "Critical Condition",
+   "url": "https://filgreen3.itch.io/critical-condition",
+   "key": "filgreen3.itch.io/critical-condition",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 4,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-01-09",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "It's about creating a crazy weapon"
+  },
+  {
+   "channel": "itch",
+   "title": "教習ドライブ",
+   "url": "https://game-k22.itch.io/kyosyujo-practice",
+   "key": "game-k22.itch.io/kyosyujo-practice",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 5,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Amber Forest",
+   "url": "https://auguste-eden.itch.io/amber-forest",
+   "key": "auguste-eden.itch.io/amber-forest",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 6,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2025-08-15",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Deckbuilder roguelike with manga aesthetics. Demo available."
+  },
+  {
+   "channel": "itch",
+   "title": "半クラ駐車場 (Bite Point Parking)",
+   "url": "https://808yukimuranagamiwaves.itch.io/bite-point-parking",
+   "key": "808yukimuranagamiwaves.itch.io/bite-point-parking",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 7,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "マニュアル車だけの3D駐車ゲーム。A 3D parking game for manual cars only."
+  },
+  {
+   "channel": "itch",
+   "title": "Idle Fantasy Shop",
+   "url": "https://drevengames.itch.io/idle-fantasy-shop",
+   "key": "drevengames.itch.io/idle-fantasy-shop",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 8,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-09-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Craft goods, hire workers and win over picky customers in a cozy idle shop game with offline progress."
+  },
+  {
+   "channel": "itch",
+   "title": "little things",
+   "url": "https://jag.itch.io/little-things",
+   "key": "jag.itch.io/little-things",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 9,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2017-08-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "social media: friends, dating, & other little things"
+  },
+  {
+   "channel": "itch",
+   "title": "Legendum - BIG UPDATE!",
+   "url": "https://vadeum.itch.io/legendum",
+   "key": "vadeum.itch.io/legendum",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 10,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-19"
+   },
+   "published": "2026-05-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Incremental Life Sim RPG. Rise into legend."
+  },
+  {
+   "channel": "itch",
+   "title": "−34° Endless Rally",
+   "url": "https://imperatoranton.itch.io/minus-34",
+   "key": "imperatoranton.itch.io/minus-34",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 11,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "how far can you actually get in an endless rally?"
+  },
+  {
+   "channel": "itch",
+   "title": "오늘도 예뻐지자♡",
+   "url": "https://sheryl2.itch.io/oneuldo-yeppeojija",
+   "key": "sheryl2.itch.io/oneuldo-yeppeojija",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 12,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "여자아이를 예쁘게 꾸며주자♡"
+  },
+  {
+   "channel": "itch",
+   "title": "Hide the Wheat",
+   "url": "https://kerionstudio.itch.io/hide-the-wheat",
+   "key": "kerionstudio.itch.io/hide-the-wheat",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 13,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Every pixel is a grain of wheat. Fill the quota, hide the rest, cover the trapdoor before the inspector arrives."
+  },
+  {
+   "channel": "itch",
+   "title": "Wreckbox",
+   "url": "https://itslamba.itch.io/wreckbox",
+   "key": "itslamba.itch.io/wreckbox",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 14,
+    "itch_days_on_chart": 7,
+    "itch_first_on_chart": "2026-11-14"
+   },
+   "published": "2026-10-05",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Песочница сноса с честным сопроматом"
+  },
+  {
+   "channel": "itch",
+   "title": "Get to Work, Gnomes! Christmas Factory",
+   "url": "https://tinyworkers.itch.io/get-to-work-gnome",
+   "key": "tinyworkers.itch.io/get-to-work-gnome",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 15,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-03-11",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Manage lazy gnomes, craft as many gifts as you can, and save Christmas!"
+  },
+  {
+   "channel": "itch",
+   "title": "Fingerplant",
+   "url": "https://onedadstudios.itch.io/fingerplant",
+   "key": "onedadstudios.itch.io/fingerplant",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 16,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Finger boarding: Evolved"
+  },
+  {
+   "channel": "itch",
+   "title": "Skittering Pines",
+   "url": "https://lunid.itch.io/skitteringpines",
+   "key": "lunid.itch.io/skitteringpines",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 17,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2024-06-13",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "a cozy horror game with a ghost hunting moth!"
+  },
+  {
+   "channel": "itch",
+   "title": "Pizza cut",
+   "url": "https://yamacopter.itch.io/pizza-cut",
+   "key": "yamacopter.itch.io/pizza-cut",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 18,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "家族みんなに同じ大きさで配れる？ ピザを切り分ける3Dゲーム"
+  },
+  {
+   "channel": "itch",
+   "title": "それいけミサイル！",
+   "url": "https://yamacopter.itch.io/soreike-missile",
+   "key": "yamacopter.itch.io/soreike-missile",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 19,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "駐車するつもりが急発進！？ 店を次々に壊して進む3Dアクション"
+  },
+  {
+   "channel": "itch",
+   "title": "Sarangnee Club (Chapter 1)",
+   "url": "https://rohawon23.itch.io/sarangnee-club",
+   "key": "rohawon23.itch.io/sarangnee-club",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 20,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-10-10",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "You're a Star too, Y'know?"
+  },
+  {
+   "channel": "itch",
+   "title": "クッキー☆クリッカー",
+   "url": "https://sabahsk.itch.io/cookiestarclicker",
+   "key": "sabahsk.itch.io/cookiestarclicker",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 21,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "初投稿です。"
+  },
+  {
+   "channel": "itch",
+   "title": "Trutnov 3D simulator",
+   "url": "https://jakubplechac.itch.io/trutnov-3d-simulator",
+   "key": "jakubplechac.itch.io/trutnov-3d-simulator",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 22,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Nose Blackhead Removal Game 3D",
+   "url": "https://noseblackheadgame.itch.io/nose-blackhead-removal-game-3d",
+   "key": "noseblackheadgame.itch.io/nose-blackhead-removal-game-3d",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 23,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Clean realistic 3D pores with 7 free ASMR tools and zoomable studio faces. Free in browser."
+  },
+  {
+   "channel": "itch",
+   "title": "FlattyOuters",
+   "url": "https://asterothcz.itch.io/flattyouters",
+   "key": "asterothcz.itch.io/flattyouters",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 24,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "80 tratí, 6 jezdců a derby, kde vyhrává poslední pojízdné auto. Bourání = nitro!"
+  },
+  {
+   "channel": "itch",
+   "title": "Corebound",
+   "url": "https://alexdotcodes.itch.io/corebound",
+   "key": "alexdotcodes.itch.io/corebound",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 25,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Mine an entire planet. Hire a crew, launch the lasers, crack the core."
+  },
+  {
+   "channel": "itch",
+   "title": "Water Flow Inc",
+   "url": "https://karaage4000.itch.io/water-flow-inc",
+   "key": "karaage4000.itch.io/water-flow-inc",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 26,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Rolling Start",
+   "url": "https://takjohn.itch.io/rolling-start",
+   "key": "takjohn.itch.io/rolling-start",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 27,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Start 40th. Draft, drift and fight your way to first in a love letter to ’90s arcade racing."
+  },
+  {
+   "channel": "itch",
+   "title": "Toy Hospital",
+   "url": "https://singularitylabs.itch.io/toy-hospital",
+   "key": "singularitylabs.itch.io/toy-hospital",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 28,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Point & click escape room: night shift at the toy hospital. Nine broken toys are waiting, and you are on duty."
+  },
+  {
+   "channel": "itch",
+   "title": "The Reaper Watches Me",
+   "url": "https://itzaryn.itch.io/the-reaper-watches-me",
+   "key": "itzaryn.itch.io/the-reaper-watches-me",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 29,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2022-09-05",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "栗の渋皮むき",
+   "url": "https://gingaruten.itch.io/kuri-shibukawa",
+   "key": "gingaruten.itch.io/kuri-shibukawa",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 30,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "渋皮を竹串で、上から下へゆっくりペロン。栗の渋皮むき触感ゲーム。"
+  },
+  {
+   "channel": "itch",
+   "title": "Number Jumper",
+   "url": "https://cyrilbarsoum.itch.io/number-jumper",
+   "key": "cyrilbarsoum.itch.io/number-jumper",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 31,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-02-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Do I Have to Escape?",
+   "url": "https://nulllatte.itch.io/do-i-have-to-escape",
+   "key": "nulllatte.itch.io/do-i-have-to-escape",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 32,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A cozy yuri escape room where you might not want to escape."
+  },
+  {
+   "channel": "itch",
+   "title": "Clara is a bit Odd",
+   "url": "https://avdossow.itch.io/clara-is-a-bit-odd",
+   "key": "avdossow.itch.io/clara-is-a-bit-odd",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 33,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The girl of your dreams!"
+  },
+  {
+   "channel": "itch",
+   "title": "Los Pinos: Mexico 1976–2000",
+   "url": "https://polisci4bimbos.itch.io/los-pinos",
+   "key": "polisci4bimbos.itch.io/los-pinos",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 34,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Government Simulation"
+  },
+  {
+   "channel": "itch",
+   "title": "Mission Pupper: A Very Merry Krisis",
+   "url": "https://vantacrew-projects.itch.io/a-very-merry-krisis",
+   "key": "vantacrew-projects.itch.io/a-very-merry-krisis",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 35,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-24"
+   },
+   "published": "2026-10-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Bloat and Float",
+   "url": "https://newt7n.itch.io/bloat-and-float-inflation-game",
+   "key": "newt7n.itch.io/bloat-and-float-inflation-game",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 36,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Inflation Game"
+  }
+ ]
+}
