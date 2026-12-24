@@ -1,6 +1,6 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "keys": [
   "spawn.co/@spawn/earth-modded",
   "spawn.co/@retro/underground-warfare",
@@ -15,13 +15,13 @@
   "spawn.co/@gaba/shoguns-return",
   "spawn.co/@smallzero/fabling-park",
   "spawn.co/@izkimar/league-of-spawn",
-  "spawn.co/@axol/earth-modded-by-axol",
   "spawn.co/@minhlee/gta-6",
-  "spawn.co/@latorre/enhanced",
-  "spawn.co/@retro/chief-keef-vs-new-jersey",
-  "spawn.co/@izkimar/diablo-survivors",
+  "spawn.co/@axol/earth-modded-by-axol",
   "spawn.co/@ministryovtrvth/gta-earth",
-  "spawn.co/@smallzero/beer-league-27"
+  "spawn.co/@retro/chief-keef-vs-new-jersey",
+  "spawn.co/@smallzero/beer-league-27",
+  "spawn.co/@izkimar/diablo-survivors",
+  "spawn.co/@rainbowsix/breakaway-flight-lab"
  ],
  "seen": {
   "spawn.co/@tiger/dust-2-dm": "2026-11-12",
@@ -69,6 +69,7 @@
   "spawn.co/@axol/earth-modded-by-axol": "2026-12-23",
   "spawn.co/@ministryovtrvth/gta-earth": "2026-12-23",
   "spawn.co/@smallzero/beer-league-27": "2026-12-23",
-  "spawn.co/@latorre/enhanced": "2026-12-24"
+  "spawn.co/@latorre/enhanced": "2026-12-24",
+  "spawn.co/@rainbowsix/breakaway-flight-lab": "2026-12-25"
  }
 }

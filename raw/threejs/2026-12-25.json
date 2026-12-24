@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-25",
+ "channel": "threejs",
+ "count": 15,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "threejs",
+   "title": "I wish everyone a Merry Christmas 2026",
+   "url": "https://jrlazz.github.io/shaders/natal2026.html",
+   "key": "jrlazz.github.io/shaders",
+   "source_url": "https://discourse.threejs.org/t/i-wish-everyone-a-merry-christmas-2026/99677",
+   "metrics": {
+    "threejs_views": 50,
+    "threejs_replies": 2,
+    "threejs_likes": 7
+   },
+   "published": "2026-12-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "jrlazz.github.io natal2026.html Christmas 2026"
+  },
+  {
+   "channel": "threejs",
+   "title": "Nebula Lab — Interactive volumetric nebulae with Three.js and WebGPU",
+   "url": "https://nebula-lab.atmosphere-engine-25j.pages.dev/",
+   "key": "nebula-lab.atmosphere-engine-25j.pages.dev",
+   "source_url": "https://discourse.threejs.org/t/nebula-lab-interactive-volumetric-nebulae-with-three-js-and-webgpu/99436",
+   "metrics": {
+    "threejs_views": 156,
+    "threejs_replies": 7,
+    "threejs_likes": 5
+   },
+   "published": "2026-12-19",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Live: https://nebula-lab.atmosphere-engine-25j.pages.dev/ I feel that nebulae are some of the most beautiful things in the known universe. The only problem is that we only get to experience them as 2D images from space telescopes. I wanted to know what it feels like to be inside one and to explore i"
+  },
+  {
+   "channel": "threejs",
+   "title": "Christmas Bomber",
+   "url": "https://server2.company-named.com/demos/2026/12/christmas-bomber/",
+   "key": "server2.company-named.com",
+   "source_url": "https://discourse.threejs.org/t/christmas-bomber/99676",
+   "metrics": {
+    "threejs_views": 61,
+    "threejs_replies": 5,
+    "threejs_likes": 11
+   },
+   "published": "2026-12-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "live link here’s a rendered video as well some features in no particular order: Strand Hair system (beard, fur trims) Hair collision Hair wind simulation Clustered lighting (100s of lights in total) Every light is shadowed Virtual Shadow Maps Ray-traced real-time global illumination Screen-space ref"
+  },
+  {
+   "channel": "threejs",
+   "title": "Oxygen Under Pressure - From a Breath to a Blink",
+   "url": "https://fwdapps.net/client/hbot/",
+   "key": "fwdapps.net",
+   "source_url": "https://discourse.threejs.org/t/oxygen-under-pressure-from-a-breath-to-a-blink/99610",
+   "metrics": {
+    "threejs_views": 37,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey everyone! This therapy saved my life so I decided to create a tribute for it You’ve probably blinked since you opened this post. I wanted to see what it takes to make that tiny movement possible. While learning about hyperbaric oxygen therapy, I kept wondering what breathing oxygen under pressur"
+  },
+  {
+   "channel": "threejs",
+   "title": "A Little Christmas Village — an explorable Victorian village in Three.js",
+   "url": "https://isravel.me/christmas-village/",
+   "key": "isravel.me",
+   "source_url": "https://discourse.threejs.org/t/a-little-christmas-village-an-explorable-victorian-village-in-three-js/99528",
+   "metrics": {
+    "threejs_views": 91,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I wanted to know what it would feel like to step inside a snow globe, so I built a little Victorian village in Three.js. Explore A Little Christmas Village A snowy Victorian Christmas village at night 1920×1080 404 KB You can light the tree in the square, make a card at the post office, or ride the "
+  },
+  {
+   "channel": "threejs",
+   "title": "A Quiet Temple – 10 lightweight 3D mountain & fjord sanctuaries in Three.js (mobile-first)",
+   "url": "https://aquiettemple.org/?site=banff-lake&room=med&mins=5",
+   "key": "aquiettemple.org",
+   "source_url": "https://discourse.threejs.org/t/a-quiet-temple-10-lightweight-3d-mountain-fjord-sanctuaries-in-three-js-mobile-first/99425",
+   "metrics": {
+    "threejs_views": 82,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone — I’m Eric Shue, and I wanted to share A Quiet Temple , a free, account-free Three.js web sanctuary I built for quiet 2–20 minute pauses in a mobile or desktop browser: Jump straight into the Banff · Lake Louise Meditation Hall (~3s load) : A Quiet Temple — Free Meditation Sanctuary &amp"
+  },
+  {
+   "channel": "threejs",
+   "title": "Highland Trails – off-road expedition driving game in Three.js (browser, Android & Meta Quest VR)",
+   "url": "https://keralagames.world",
+   "key": "keralagames.world",
+   "source_url": "https://discourse.threejs.org/t/highland-trails-off-road-expedition-driving-game-in-three-js-browser-android-meta-quest-vr/99437",
+   "metrics": {
+    "threejs_views": 72,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I’ve been building Highland Trails, an off-road expedition driving game made with Three.js (r160). It runs in the browser, as an Android app, and in VR on Meta Quest through WebXR. Play in your browser: https://keralagames.world 01-hero 1600×900 278 KB WHAT YOU CAN DO - 7 vehicles, from"
+  },
+  {
+   "channel": "threejs",
+   "title": "Yan Sanayi: a Turkish drift game where going straight loses",
+   "url": "https://oyunati.com/oyun/yan-sanayi/",
+   "key": "oyunati.com",
+   "source_url": "https://discourse.threejs.org/t/yan-sanayi-a-turkish-drift-game-where-going-straight-loses/99418",
+   "metrics": {
+    "threejs_views": 65,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Drifting through a corner in Yan Sanayi 1200×675 197 KB Hi all! In Turkish, “yan sanayi” means aftermarket car parts. “Yan” also means sideways, so it had to be a drift game. The line under the logo says “Düz giden kaybeder”: whoever goes straight loses. Play (free, no signup): Yan Sanayi Oyna – 3D "
+  },
+  {
+   "channel": "threejs",
+   "title": "Blackhead Removal Game: Building a 360° 3D WebGL Pore Clinic in Three.js with a Live 2.8× Macro Loupe",
+   "url": "https://blackheadgame.me/",
+   "key": "blackheadgame.me",
+   "source_url": "https://discourse.threejs.org/t/blackhead-removal-game-building-a-360-3d-webgl-pore-clinic-in-three-js-with-a-live-2-8x-macro-loupe/99650",
+   "metrics": {
+    "threejs_views": 52,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi Three.js community! I recently shipped Blackhead Removal Game ( https://blackheadgame.me/ ) — a free, browser-native 3D pore clinic simulator built with Three.js + WebGL that runs directly on desktop and mobile browsers with no login and no download. Technical Highlights &amp; Challenges Solved 3"
+  },
+  {
+   "channel": "threejs",
+   "title": "Bee Wings honeybee Beat the Game, Win the FWD Mega Bundle! ",
+   "url": "https://www.youtube.com/redirect?event=video_description&redir_token=QVBBeU1hZ2R0clB4X3EtNnJmZGRtcFVPdEZpeHxBTnNnTVlSUnBsZm1QVTU4UUN3ZDRWT2R5bWx1WHpwSU5ya25GclFBNnJIbjdzLUpTTmZUbFFYNFNDdmRrUjNOZm8wRWExcmpwWjdtUDVkaGVvMm5ZTEQzaUFDZlQzQWxCUFl2&q=https%3A%2F%2Ffwdapps.net%2F%23arcade&v=uKZub3fNntA",
+   "key": "youtube.com/watch/ukzub3fnnta",
+   "source_url": "https://discourse.threejs.org/t/bee-wings-honeybee-beat-the-game-win-the-fwd-mega-bundle/99465",
+   "metrics": {
+    "threejs_views": 50,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Think you can beat Bee Wings? Dodge insane enemies, collect powerful weapons and defeat the final boss to win the FWD Mega Bundle! Get free lifetime access to all my JavaScript tools and WordPress plugins, including updates and support. Built with Three.js, combining classic arcade gameplay, pixel a"
+  },
+  {
+   "channel": "threejs",
+   "title": "Virtual driving school powered by Three.js",
+   "url": "https://roadrehearsal.com",
+   "key": "roadrehearsal.com",
+   "source_url": "https://discourse.threejs.org/t/virtual-driving-school-powered-by-three-js/99645",
+   "metrics": {
+    "threejs_views": 35,
+    "threejs_replies": 1,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "js for a long time, especially in game jams, but this time I have surrendered to AI and let GPT 6.3 Astra do a lot of traffic rule research, code and asset generation",
+   "desc": "I develop a virtual driving school that currently has hundreds ofdriving lessons in eight different countries. It uses Three.js but the graphics is currently not fantastic but functional (I hope ). Road Rehearsal It is meant to be used both by learners and instructors so it is trying to support that"
+  },
+  {
+   "channel": "threejs",
+   "title": "my room, but i snap my fingers and it's a pixel game (WebXR + VPS)",
+   "url": "",
+   "key": "",
+   "source_url": "https://discourse.threejs.org/t/my-room-but-i-snap-my-fingers-and-its-a-pixel-game-webxr-vps/99515",
+   "metrics": {
+    "threejs_views": 45,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-21",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Made with WebXR/Three.js + VPS. Runs in the browser."
+  },
+  {
+   "channel": "threejs",
+   "title": "The Cost of Kicks: Sneakers vs. Investing (2016-2026)",
+   "url": "https://es-d-90636040620261224-01a2979d-5963-71cc-b4e3-50c989b2b32b.codepen.dev",
+   "key": "es-d-90636040620261224-01a2979d-5963-71cc-b4e3-50c989b2b32b.codepen.dev",
+   "source_url": "https://discourse.threejs.org/t/the-cost-of-kicks-sneakers-vs-investing-2016-2026/99564",
+   "metrics": {
+    "threejs_views": 32,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "dataViz 1895×2473 333 KB Data Viz chart showing the best way to spend your money. I got inspired by my cousin asking me for money despite him always having the latest Jordan tennis shoes that come out. You can rotate the 3D Jordan sneakers with the mouse or thumb (on mobile) es-d-90636040620261224-0"
+  },
+  {
+   "channel": "threejs",
+   "title": "Tailwind Voyage: a little something for under the Christmas Three",
+   "url": "https://tailwind.voyage/#christmas",
+   "key": "tailwind.voyage",
+   "source_url": "https://discourse.threejs.org/t/tailwind-voyage-a-little-something-for-under-the-christmas-three/99641",
+   "metrics": {
+    "threejs_views": 27,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, A little something for under the Christmas Three I made a Christmas island for Tailwind Voyage. It’s the 14th island type: tailwind.voyage The village on the Christmas island 1920×1080 235 KB You pull a sled behind the jeep, dig up the gifts and bring them to the houses. Every house tha"
+  },
+  {
+   "channel": "threejs",
+   "title": "EXP_06 // Fluidity & Ocean Manifolds - Vector Ocean",
+   "url": "https://www.austensor.com/page6",
+   "key": "austensor.com",
+   "source_url": "https://discourse.threejs.org/t/exp-06-fluidity-ocean-manifolds-vector-ocean/99644",
+   "metrics": {
+    "threejs_views": 25,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Austensor by Ausdata Science AUSTENSOR — Living Mathematics Explore 16 interactive works of computational art by Ausdata Science. Shape waves, bend spacetime and discover mathematical patterns in real-time WebGL. Vector Ocean · Deep-Sea Hydrodynamic Vector 01 / Curatorial Narrative Inspired by the a"
+  }
+ ]
+}
