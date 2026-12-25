@@ -1,0 +1,369 @@
+{
+ "date": "2026-12-26",
+ "channel": "astrocade",
+ "count": 20,
+ "passed": 5,
+ "error": "",
+ "leads": [
+  {
+   "channel": "astrocade",
+   "title": "Meat to Pizza Rush",
+   "url": "https://www.astrocade.com/games/meat-to-pizza-rush/01M95BM5ZS088P4F09NEK7DZ0J",
+   "key": "astrocade.com/games/meat-to-pizza-rush/01m95bm5zs088p4f09nek7dz0j",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 1,
+    "astrocade_plays": 15523,
+    "astrocade_likes": 270,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-06",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Slice fresh cuts into sizzling pizzas, serve hungry customers, and upgrade your ovens and conveyor lines as you build a mouthwatering pizza empire.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/164a359280a04cf28ffb33800b0835a1.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "ZOMBIE WAR MACHINES",
+   "url": "https://www.astrocade.com/games/zombie-war-machines/01MA8W4SFE04SD1JEF0XG7D813",
+   "key": "astrocade.com/games/zombie-war-machines/01ma8w4sfe04sd1jef0xg7d813",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 2,
+    "astrocade_plays": 14258,
+    "astrocade_likes": 110,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-21",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Build powerful combat cars, equip deadly weapons, recruit AI allies and enter massive zombie wars! Fight endless zombie hordes, upgrade your vehicle and survive every battle.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/57c63b41a81b4d39b6fa5ee2f700c30f.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Sausage & Fish Rush",
+   "url": "https://www.astrocade.com/games/sausage-fish-rush/01MAG5V67A7E5H185T5Y3JBCGT",
+   "key": "astrocade.com/games/sausage-fish-rush/01mag5v67a7e5h185t5y3jbcgt",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 3,
+    "astrocade_plays": 44353,
+    "astrocade_likes": 638,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-23",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Slice giant sausages, feed the crowd, watch them burst into cash, then carve a frozen lake!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_5748859e-5c56-4512-b0f0-35a2147a137c.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Fish Stack Bay",
+   "url": "https://www.astrocade.com/games/fish-stack-bay/01MAH2YPFYER35W4EB9HS4W23J",
+   "key": "astrocade.com/games/fish-stack-bay/01mah2ypfyer35w4eb9hs4w23j",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 4,
+    "astrocade_plays": 22286,
+    "astrocade_likes": 304,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-23",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Build your seafood empire! Stack fish, manage counters, upgrade pads, and expand across bays in this colorful 3D idle tycoon.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/d8a1e3d0-b041-707b-bcdb-e943a1d73b81/1798017509219_01MAH33SV3TG031TJXEEGR5P81.jpg",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pizza Making Creator",
+   "url": "https://www.astrocade.com/games/pizza-making-creator/01MA2JKG6CVEFQR0HZ285AHF9S",
+   "key": "astrocade.com/games/pizza-making-creator/01ma2jkg6cvefqr0hz285ahf9s",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 5,
+    "astrocade_plays": 90506,
+    "astrocade_likes": 1008,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-18",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Knead dough, roll a crust, spread sauce, shower on mozzarella, pile your toppings, bake in a brick oven and slice for the perfect cheese pull — your dream 3D pizza, step by step!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a70bc5077b5d4180a459f8321171e365.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Snowball Empire",
+   "url": "https://www.astrocade.com/games/snowball-empire/01MA8FJ07JE0CDT1GSP1SCFTF3",
+   "key": "astrocade.com/games/snowball-empire/01ma8fj07je0cdt1gsp1scftf3",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 6,
+    "astrocade_plays": 44180,
+    "astrocade_likes": 836,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-20",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Cut ice, pick frostberries and build a winter empire! Earn cash, upgrade machines and automate production. Race avalanches, blast through crystal mines and ride dragons across 10 winter worlds.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f942526213284be4a77f21ef9ce2e65e.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Steal a Rare Egg",
+   "url": "https://www.astrocade.com/games/steal-a-rare-egg/01MA9SNG5K1VHBFWYVB3B4GS7F",
+   "key": "astrocade.com/games/steal-a-rare-egg/01ma9sng5k1vhbfwyvb3b4gs7f",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 7,
+    "astrocade_plays": 8495,
+    "astrocade_likes": 111,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-21",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Sneak past the guardians, grab an egg and sprint home! Train for faster runs, hatch rare animals and fill your pen.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797866220675_01MACJTV43ZATF06FJHZWM2YE4.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Minecraft: Mega Mining Empire",
+   "url": "https://www.astrocade.com/games/minecraft-mega-mining-empire/01M6AMYJ300859DP862QMS2PKC",
+   "key": "astrocade.com/games/minecraft-mega-mining-empire/01m6amyj300859dp862qms2pkc",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 8,
+    "astrocade_plays": 107185,
+    "astrocade_likes": 2025,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-01",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Astra_creater!!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/ee8feec7309f41dfa5d8dcc241c43c27.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Log Train Rush",
+   "url": "https://www.astrocade.com/games/log-train-rush/01MAKDECW9QW84GZBGT5PNTWX6",
+   "key": "astrocade.com/games/log-train-rush/01makdecw9qw84gzbgt5pntwx6",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 9,
+    "astrocade_plays": 6027,
+    "astrocade_likes": 76,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-24",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a0501f40e2d740c08d080256051c3d4c.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Ice Cream Roll Master",
+   "url": "https://www.astrocade.com/games/ice-cream-roll-master/01M8CYK5MYAXSMVX955XVVS5E8",
+   "key": "astrocade.com/games/ice-cream-roll-master/01m8cyk5myaxsmvx955xvvs5e8",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 10,
+    "astrocade_plays": 236735,
+    "astrocade_likes": 3099,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-08",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Pick fruit, whip a sweet cream base, spread it on the frozen plate and scrape perfect ice cream rolls! Top with syrups & sprinkles and serve cute customers 🍦",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e5541d40ba3a4303b96854ca7e40e717.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Zombies vs Humans 2",
+   "url": "https://www.astrocade.com/games/zombies-vs-humans-2/01M9WSEA8RT28WAVWBE6W9XKPX",
+   "key": "astrocade.com/games/zombies-vs-humans-2/01m9wsea8rt28wavwbe6w9xkpx",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 11,
+    "astrocade_plays": 164451,
+    "astrocade_likes": 2770,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-15",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "#action #survival #creative #horror #adventure",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_115974500078511979658/1797346500554_01M9X367YAYP2BYB1HTQRBKVQG.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Arabian Rice Master",
+   "url": "https://www.astrocade.com/games/arabian-rice-master/01M9X0HR96TRSB45TM1CDV1QG6",
+   "key": "astrocade.com/games/arabian-rice-master/01m9x0hr96trsb45tm1cdv1qg6",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 12,
+    "astrocade_plays": 46512,
+    "astrocade_likes": 661,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-17",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Cook fragrant Kabsa, Mandi and Machboos! Pick fresh herbs in an oasis garden, wash, chop, toast the spices and steam golden saffron rice in this cozy ASMR kitchen.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/89905dd9cf17420bb3384b4d22428e33.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Snowball Rush 3D",
+   "url": "https://www.astrocade.com/games/snowball-rush-3d/01M7AH6AQ74Q5KZ52NQ2VGWY83",
+   "key": "astrocade.com/games/snowball-rush-3d/01m7ah6aq74q5kz52nq2vgwy83",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 13,
+    "astrocade_plays": 72917,
+    "astrocade_likes": 1244,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-14",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Grab snowballs, stack a towering pile, and build giant snow stairs floor by floor — out-race your rivals to the frozen summit! ❄️🏆",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/02105f90c8374e28a0521d34ca2bbfea.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pixel Empires: Conquer the World!",
+   "url": "https://www.astrocade.com/games/pixel-empires-conquer-the-world/01M9226WZHFBA6TMFC56B7Z8HB",
+   "key": "astrocade.com/games/pixel-empires-conquer-the-world/01m9226wzhfba6tmfc56b7z8hb",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 14,
+    "astrocade_plays": 41599,
+    "astrocade_likes": 629,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-05",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Start as a tiny nation on a pixel world map and conquer it all! Send troops, grab land, build cities, ports and silos, make alliances and launch nukes. Own 80% to win!",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1796439637093_01M922AZ35BXKNWQQW3BMVC8Z5.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Army Evolution Rush",
+   "url": "https://www.astrocade.com/games/army-evolution-rush/01M7X6RGGC3N3DZ96XSR3A2N3C",
+   "key": "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 15,
+    "astrocade_plays": 98480,
+    "astrocade_likes": 1767,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Lead a mixed army through five rival kingdoms. Recruit swordsmen, archers, and guardians, choose risky routes, unleash commander powers, and conquer original bosses.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fe9327481174939bb10d445c29b1e9d.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Blade Arena",
+   "url": "https://www.astrocade.com/games/blade-arena/01M9T5PRYYYSJHF1B85SJK8X04",
+   "key": "astrocade.com/games/blade-arena/01m9t5pryyysjhf1b85sjk8x04",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 16,
+    "astrocade_plays": 43150,
+    "astrocade_likes": 446,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-14",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Enter Blade Arena, a cartoon ninja survival brawler. Collect swords, dash through monster waves, challenge rivals and biome bosses across four vivid worlds.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/a3bd183d540644f38865d3378cfc633d.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Mountain Mission 4x4",
+   "url": "https://www.astrocade.com/games/mountain-mission-4x4/01M75AE1F69P59PP50NHWKFAWS",
+   "key": "astrocade.com/games/mountain-mission-4x4/01m75ae1f69p59pp50nhwkfaws",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 17,
+    "astrocade_plays": 394,
+    "astrocade_likes": 2,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-19",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Conquer rugged mountain trails in powerful 4x4s! Climb steep slopes, dodge obstacles, race downhill, and explore dark trails with headlights. Master the terrain and conquer the mountain!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/bb324d8ba9524cfc968470531366d593.jpg",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Challenge 456",
+   "url": "https://www.astrocade.com/games/challenge-456/01M5ANTPTH6V377D1TGZ2KWB4Y",
+   "key": "astrocade.com/games/challenge-456/01m5antpth6v377d1tgz2kwb4y",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 18,
+    "astrocade_plays": 28055,
+    "astrocade_likes": 290,
+    "chart_new_entry": true
+   },
+   "published": "2026-11-27",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Survive intense childhood games in a 3D arena - freeze on red light, race on green, and compete to be the last one standing!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/96d1db2cd61a4443b9a878dfe0e3bf9c.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Pipe Flow",
+   "url": "https://www.astrocade.com/games/pipe-flow/01M5E62ED7R0X4MGJ1Y8TG960X",
+   "key": "astrocade.com/games/pipe-flow/01m5e62ed7r0x4mgj1y8tg960x",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 19,
+    "astrocade_plays": 118965,
+    "astrocade_likes": 1743,
+    "chart_new_entry": true
+   },
+   "published": "2026-10-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Rotate colorful pipes to guide water to the goal in 50 clever grids—and watch every connection come alive.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_7fe0c268-127e-4e43-bf3d-bdf8fb3a309d.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Whispers in the Chat",
+   "url": "https://www.astrocade.com/games/whispers-in-the-chat/01KMPA1YWJPDAGW1B9JERZ7Y3G",
+   "key": "astrocade.com/games/whispers-in-the-chat/01kmpa1ywjpdagw1b9jerz7y3g",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 20,
+    "astrocade_plays": 7501,
+    "astrocade_likes": 111,
+    "chart_new_entry": false
+   },
+   "published": "2026-03-27",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Navigate a sinister group chat where your friends reveal their dark secrets through escalating horror.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_b19c4aac-0694-4965-8436-58c8ff77841b.webp",
+   "passes": false
+  }
+ ]
+}

@@ -2528,7 +2528,7 @@
    "repo": {
     "url": "https://github.com/StarKnightt/storm-run",
     "created": "2026-12-12",
-    "stars": 25,
+    "stars": 24,
     "homepage": "",
     "desc": "A wooden fishing boat through a night storm to a lighthouse harbour, in your browser. three.js, built by GPT-6.3 Astra in Codex.",
     "owner": "StarKnightt"
@@ -2539,7 +2539,7 @@
    "mirror": false,
    "published": "",
    "ai_hint": "js, built by GPT-6.3 Astra in Codex",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   }
  },
  "slipstream-96": {
@@ -2564,7 +2564,7 @@
    "mirror": false,
    "published": "",
    "ai_hint": "",
-   "checked": "2026-12-25"
+   "checked": "2026-12-26"
   }
  }
 }
