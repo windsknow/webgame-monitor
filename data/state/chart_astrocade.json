@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "keys": [
-  "astrocade.com/games/meat-to-pizza-rush/01m95bm5zs088p4f09nek7dz0j",
-  "astrocade.com/games/zombie-war-machines/01ma8w4sfe04sd1jef0xg7d813",
-  "astrocade.com/games/sausage-fish-rush/01mag5v67a7e5h185t5y3jbcgt",
-  "astrocade.com/games/fish-stack-bay/01mah2ypfyer35w4eb9hs4w23j",
   "astrocade.com/games/pizza-making-creator/01ma2jkg6cvefqr0hz285ahf9s",
-  "astrocade.com/games/snowball-empire/01ma8fj07je0cdt1gsp1scftf3",
+  "astrocade.com/games/harvest/01ma16ftdehzqm0689mdp71dy8",
+  "astrocade.com/games/minecraft-toyprison-addition-game/01m9wsz5d6p26ftjccyrj45f5s",
+  "astrocade.com/games/portals/01maqzzywrmhwskg3ncxy1gv38",
+  "astrocade.com/games/spike-fish-grill/01many6dr82cxrnqgt66zwjzdf",
+  "astrocade.com/games/giant-salami-pizza/01man4svkasgbbd311fk7tv9px",
+  "astrocade.com/games/road-to-area-51/01mapqptajzyp0gcbn9yp1d3wn",
+  "astrocade.com/games/prison-breakout/01maeda213s74aj3yd7eh90axg",
+  "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43",
   "astrocade.com/games/steal-a-rare-egg/01ma9sng5k1vhbfwyvb3b4gs7f",
-  "astrocade.com/games/minecraft-mega-mining-empire/01m6amyj300859dp862qms2pkc",
-  "astrocade.com/games/log-train-rush/01makdecw9qw84gzbgt5pntwx6",
-  "astrocade.com/games/ice-cream-roll-master/01m8cyk5myaxsmvx955xvvs5e8",
-  "astrocade.com/games/zombies-vs-humans-2/01m9wsea8rt28wavwbe6w9xkpx",
-  "astrocade.com/games/arabian-rice-master/01m9x0hr96trsb45tm1cdv1qg6",
-  "astrocade.com/games/snowball-rush-3d/01m7ah6aq74q5kz52nq2vgwy83",
-  "astrocade.com/games/pixel-empires-conquer-the-world/01m9226wzhfba6tmfc56b7z8hb",
+  "astrocade.com/games/superheroes-vs-villains/01mam2pg64wqmqk0dk4zbhm5yh",
+  "astrocade.com/games/hulk-vs-ben-10/01m83me11kvfs7jqp1zycpc1r3",
   "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
-  "astrocade.com/games/blade-arena/01m9t5pryyysjhf1b85sjk8x04",
-  "astrocade.com/games/mountain-mission-4x4/01m75ae1f69p59pp50nhwkfaws",
-  "astrocade.com/games/challenge-456/01m5antpth6v377d1tgz2kwb4y",
-  "astrocade.com/games/pipe-flow/01m5e62ed7r0x4mgj1y8tg960x",
-  "astrocade.com/games/whispers-in-the-chat/01kmpa1ywjpdagw1b9jerz7y3g"
+  "astrocade.com/games/arabian-rice-master/01m9x0hr96trsb45tm1cdv1qg6",
+  "astrocade.com/games/cure-the-zombies/01ma21539qx9tqa7jhp0kvnd1b",
+  "astrocade.com/games/zombie-war-machines/01ma8w4sfe04sd1jef0xg7d813",
+  "astrocade.com/games/salami-to-slice/01m8e1k7k6mw74h3q06adq1mry",
+  "astrocade.com/games/snowball-rush-frozen-showdown/01m7k32tegzs3b8axeep7z0abv",
+  "astrocade.com/games/ice-cream-roll-master/01m8cyk5myaxsmvx955xvvs5e8",
+  "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -248,6 +248,7 @@
   "astrocade.com/games/fish-stack-bay/01mah2ypfyer35w4eb9hs4w23j": "2026-12-26",
   "astrocade.com/games/minecraft-mega-mining-empire/01m6amyj300859dp862qms2pkc": "2026-12-26",
   "astrocade.com/games/challenge-456/01m5antpth6v377d1tgz2kwb4y": "2026-12-26",
-  "astrocade.com/games/pipe-flow/01m5e62ed7r0x4mgj1y8tg960x": "2026-12-26"
+  "astrocade.com/games/pipe-flow/01m5e62ed7r0x4mgj1y8tg960x": "2026-12-26",
+  "astrocade.com/games/superheroes-vs-villains/01mam2pg64wqmqk0dk4zbhm5yh": "2026-12-27"
  }
 }
