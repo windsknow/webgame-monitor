@@ -1,0 +1,377 @@
+{
+ "date": "2026-12-29",
+ "channel": "threejs",
+ "count": 23,
+ "passed": 2,
+ "error": "",
+ "leads": [
+  {
+   "channel": "threejs",
+   "title": "The White City: Chicago's 1893 World's Fair, rebuilt from photographs",
+   "url": "",
+   "key": "",
+   "source_url": "https://discourse.threejs.org/t/the-white-city-chicagos-1893-worlds-fair-rebuilt-from-photographs/99814",
+   "metrics": {
+    "threejs_views": 116,
+    "threejs_replies": 10,
+    "threejs_likes": 5
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "cover_2_arch_by_day 1920×1080 311 KB In 1893, Chicago built a city of white palaces on the shore of Lake Michigan for the World’s Columbian Exposition. Within a few years it was almost all gone. I’m rebuilding it in three.js, starting with its centerpiece, the Court of Honor. The interactive version"
+  },
+  {
+   "channel": "threejs",
+   "title": "I wish everyone a Merry Christmas 2026",
+   "url": "https://jrlazz.github.io/shaders/natal2026.html",
+   "key": "jrlazz.github.io/shaders",
+   "source_url": "https://discourse.threejs.org/t/i-wish-everyone-a-merry-christmas-2026/99677",
+   "metrics": {
+    "threejs_views": 108,
+    "threejs_replies": 3,
+    "threejs_likes": 8
+   },
+   "published": "2026-12-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "jrlazz.github.io natal2026.html Christmas 2026"
+  },
+  {
+   "channel": "threejs",
+   "title": "Christmas Bomber",
+   "url": "https://server2.company-named.com/demos/2026/12/christmas-bomber/",
+   "key": "server2.company-named.com",
+   "source_url": "https://discourse.threejs.org/t/christmas-bomber/99676",
+   "metrics": {
+    "threejs_views": 110,
+    "threejs_replies": 5,
+    "threejs_likes": 13
+   },
+   "published": "2026-12-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "live link here’s a rendered video as well some features in no particular order: Strand Hair system (beard, fur trims) Hair collision Hair wind simulation Clustered lighting (100s of lights in total) Every light is shadowed Virtual Shadow Maps Ray-traced real-time global illumination Screen-space ref"
+  },
+  {
+   "channel": "threejs",
+   "title": "Neural Overdrive — 3,000-enemy 3D bullet-heaven: zero-copy WASM particles, adaptive bloom & procedural audio",
+   "url": "https://antoniomarzio.itch.io/neural-overdrive",
+   "key": "antoniomarzio.itch.io/neural-overdrive",
+   "source_url": "https://discourse.threejs.org/t/neural-overdrive-3-000-enemy-3d-bullet-heaven-zero-copy-wasm-particles-adaptive-bloom-procedural-audio/99818",
+   "metrics": {
+    "threejs_views": 44,
+    "threejs_replies": 0,
+    "threejs_likes": 2
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi all, I’ve been building a browser bullet-heaven called Neural Overdrive over the last few months, and it’s finally at a stage where I’d love to share the three.js architecture behind it. It’s built with three.js, TypeScript, and a custom particle engine written in Rust compiled to WebAssembly. I’"
+  },
+  {
+   "channel": "threejs",
+   "title": "Virtual driving school powered by Three.js",
+   "url": "https://roadrehearsal.com",
+   "key": "roadrehearsal.com",
+   "source_url": "https://discourse.threejs.org/t/virtual-driving-school-powered-by-three-js/99645",
+   "metrics": {
+    "threejs_views": 131,
+    "threejs_replies": 6,
+    "threejs_likes": 6
+   },
+   "published": "2026-12-23",
+   "passes": true,
+   "ai_hint": "js for a long time, especially in game jams, but this time I have surrendered to AI and let GPT 6.3 Astra do a lot of traffic rule research, code and asset generation",
+   "desc": "I develop a virtual driving school that currently has hundreds ofdriving lessons in eight different countries. It uses Three.js but the graphics is currently not fantastic but functional (I hope ). Road Rehearsal It is meant to be used both by learners and instructors so it is trying to support that"
+  },
+  {
+   "channel": "threejs",
+   "title": "Oxygen Under Pressure - From a Breath to a Blink",
+   "url": "https://fwdapps.net/client/hbot/",
+   "key": "fwdapps.net",
+   "source_url": "https://discourse.threejs.org/t/oxygen-under-pressure-from-a-breath-to-a-blink/99610",
+   "metrics": {
+    "threejs_views": 49,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey everyone! This therapy saved my life so I decided to create a tribute for it You’ve probably blinked since you opened this post. I wanted to see what it takes to make that tiny movement possible. While learning about hyperbaric oxygen therapy, I kept wondering what breathing oxygen under pressur"
+  },
+  {
+   "channel": "threejs",
+   "title": "Christmas Express — A Zelda-inspired 3D train adventure built with Three.js",
+   "url": "https://natal-phi-sandy.vercel.app/",
+   "key": "natal-phi-sandy.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/christmas-express-a-zelda-inspired-3d-train-adventure-built-with-three-js/99787",
+   "metrics": {
+    "threejs_views": 34,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hey everyone! Merry Christmas! expresso-de-natal 1672×941 194 KB I’m excited to share Christmas Express , a 3D browser game inspired by The Legend of Zelda: Spirit Tracks and built with Three.js. What started as a Christmas-themed train experiment evolved into a much larger adventure featuring: Thre"
+  },
+  {
+   "channel": "threejs",
+   "title": "Cold scene for winter for my website",
+   "url": "https://fwdapps.net/#cold",
+   "key": "fwdapps.net",
+   "source_url": "https://discourse.threejs.org/t/cold-scene-for-winter-for-my-website/99808",
+   "metrics": {
+    "threejs_views": 60,
+    "threejs_replies": 2,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Too Cold to Fly - A Three.js Blizzard I froze the FWD logo inside a block of ice for my website’s new winter theme. That left one problem: how does our bee get home in a blizzard? Apparently, on foot. With a very long scarf. I used custom GLSL shaders to bend the lettering through layers of cloudy i"
+  },
+  {
+   "channel": "threejs",
+   "title": "Blackhead Removal Game: Building a 360° 3D WebGL Pore Clinic in Three.js with a Live 2.8× Macro Loupe",
+   "url": "https://blackheadgame.me/",
+   "key": "blackheadgame.me",
+   "source_url": "https://discourse.threejs.org/t/blackhead-removal-game-building-a-360-3d-webgl-pore-clinic-in-three-js-with-a-live-2-8x-macro-loupe/99650",
+   "metrics": {
+    "threejs_views": 119,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-23",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Hi Three.js community! I recently shipped Blackhead Removal Game ( https://blackheadgame.me/ ) — a free, browser-native 3D pore clinic simulator built with Three.js + WebGL that runs directly on desktop and mobile browsers with no login and no download. Technical Highlights &amp; Challenges Solved 3"
+  },
+  {
+   "channel": "threejs",
+   "title": "Chess With Old Tock: a clockwork chess coach for WebXR and iPad",
+   "url": "https://hyphen8d.github.io/chess/",
+   "key": "hyphen8d.github.io/chess",
+   "source_url": "https://discourse.threejs.org/t/chess-with-old-tock-a-clockwork-chess-coach-for-webxr-and-ipad/99794",
+   "metrics": {
+    "threejs_views": 58,
+    "threejs_replies": 3,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "To be open about it: it was built with AI",
+   "desc": "Hi all! This is Chess With Old Tock , a free 3D chess trainer that runs in the browser on a Quest, an iPad, a phone or a computer. You sit across from a clockwork robot who teaches you, plays you, and stops you before a big mistake. Play it here: hyphen8d.github.io Chess With Old Tock Learn chess at"
+  },
+  {
+   "channel": "threejs",
+   "title": "Cute christmas gift for you all",
+   "url": "https://tree-for-you.vercel.app",
+   "key": "tree-for-you.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/cute-christmas-gift-for-you-all/99793",
+   "metrics": {
+    "threejs_views": 19,
+    "threejs_replies": 0,
+    "threejs_likes": 1
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I made a little Christmas site with three.js. Decorate a tree, hide presents under it and send it to someone as a link. tree-for-you.vercel.app Tree for You Decorate a Christmas tree and send it to someone you love. No model or texture files, everything is built in code Instanced needle"
+  },
+  {
+   "channel": "threejs",
+   "title": "[Showcase] Funke World – A Low-Poly 3D Open-World Social Hangout & Mini-Game Space in the Browser",
+   "url": "https://world.funkeapp.com",
+   "key": "world.funkeapp.com",
+   "source_url": "https://discourse.threejs.org/t/showcase-funke-world-a-low-poly-3d-open-world-social-hangout-mini-game-space-in-the-browser/99815",
+   "metrics": {
+    "threejs_views": 63,
+    "threejs_replies": 2,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "After months of experimenting with scene management, draw call optimization, and web-based gameplay loops, I’m finally able to share an early showcase of Funke World ( world.funkeapp.com )—a low-poly 3D open-world social hangout and mini-game space that runs directly in the browser. Rather than just"
+  },
+  {
+   "channel": "threejs",
+   "title": "Turbo Tour - 9.6 km Stylized Japanese Coastal Racer in Three.js r187 (6.37 MB total, WebGL2 + Controller Haptics)",
+   "url": "https://gamepadly.com/mini-games/turbo-tour",
+   "key": "gamepadly.com",
+   "source_url": "https://discourse.threejs.org/t/turbo-tour-9-6-km-stylized-japanese-coastal-racer-in-three-js-r187-6-37-mb-total-webgl2-controller-haptics/99816",
+   "metrics": {
+    "threejs_views": 42,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, I built Turbo Tour , a free zero-install 3D coastal arcade racer in Three.js r187 designed to feel great with a physical game controller (DualSense, Xbox Series, Switch Pro) as well as keyboard and mobile touch. Play live : Turbo Tour: Free 3D Controller Racing Game - Gamepadly turbo-to"
+  },
+  {
+   "channel": "threejs",
+   "title": "Tailwind Voyage: a little something for under the Christmas Three",
+   "url": "https://tailwind.voyage/#christmas",
+   "key": "tailwind.voyage",
+   "source_url": "https://discourse.threejs.org/t/tailwind-voyage-a-little-something-for-under-the-christmas-three/99641",
+   "metrics": {
+    "threejs_views": 42,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, A little something for under the Christmas Three I made a Christmas island for Tailwind Voyage. It’s the 14th island type: tailwind.voyage The village on the Christmas island 1920×1080 235 KB You pull a sled behind the jeep, dig up the gifts and bring them to the houses. Every house tha"
+  },
+  {
+   "channel": "threejs",
+   "title": "Tokyo night racer: a racing game with a newly generated city every race",
+   "url": "https://tokyo-night-racer.vercel.app/",
+   "key": "tokyo-night-racer.vercel.app",
+   "source_url": "https://discourse.threejs.org/t/tokyo-night-racer-a-racing-game-with-a-newly-generated-city-every-race/99790",
+   "metrics": {
+    "threejs_views": 39,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "I directed it and Claude (AI) wrote the code",
+   "desc": "Hi all, this is an arcade racer that runs in the browser with three.js. I directed it and Claude (AI) wrote the code. Each race generates a closed track, buildings, signs, landmarks, lighting, rivals and music Window interiors are ray-cast in the shader, so rooms have depth without extra geometry We"
+  },
+  {
+   "channel": "threejs",
+   "title": "EXP_07 // Fluidity & Motion - Wave Harmonic",
+   "url": "https://www.austensor.com/page7",
+   "key": "austensor.com",
+   "source_url": "https://discourse.threejs.org/t/exp-07-fluidity-motion-wave-harmonic/99752",
+   "metrics": {
+    "threejs_views": 40,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Austensor by Ausdata Science AUSTENSOR — Living Mathematics Explore 16 interactive works of computational art by Ausdata Science. Shape waves, bend spacetime and discover mathematical patterns in real-time WebGL. EXP_07 // Fluidity &amp; Motion Wave Harmonic Wave Harmonic · Audio-Reactive Ribbons 01"
+  },
+  {
+   "channel": "threejs",
+   "title": "The Cost of Kicks: Sneakers vs. Investing (2016-2026)",
+   "url": "https://es-d-90636040620261224-01a2979d-5963-71cc-b4e3-50c989b2b32b.codepen.dev",
+   "key": "es-d-90636040620261224-01a2979d-5963-71cc-b4e3-50c989b2b32b.codepen.dev",
+   "source_url": "https://discourse.threejs.org/t/the-cost-of-kicks-sneakers-vs-investing-2016-2026/99564",
+   "metrics": {
+    "threejs_views": 38,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-22",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "dataViz 1895×2473 333 KB Data Viz chart showing the best way to spend your money. I got inspired by my cousin asking me for money despite him always having the latest Jordan tennis shoes that come out. You can rotate the 3D Jordan sneakers with the mouse or thumb (on mobile) es-d-90636040620261224-0"
+  },
+  {
+   "channel": "threejs",
+   "title": "EXP_06 // Fluidity & Ocean Manifolds - Vector Ocean",
+   "url": "https://www.austensor.com/page6",
+   "key": "austensor.com",
+   "source_url": "https://discourse.threejs.org/t/exp-06-fluidity-ocean-manifolds-vector-ocean/99644",
+   "metrics": {
+    "threejs_views": 32,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Austensor by Ausdata Science AUSTENSOR — Living Mathematics Explore 16 interactive works of computational art by Ausdata Science. Shape waves, bend spacetime and discover mathematical patterns in real-time WebGL. Vector Ocean · Deep-Sea Hydrodynamic Vector 01 / Curatorial Narrative Inspired by the a"
+  },
+  {
+   "channel": "threejs",
+   "title": "Spring scene my website",
+   "url": "https://fwdapps.net/#spring",
+   "key": "fwdapps.net",
+   "source_url": "https://discourse.threejs.org/t/spring-scene-my-website/99805",
+   "metrics": {
+    "threejs_views": 31,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "I Gave My Bee Hay Fever - Spring in Three.js I wanted to see what would happen if I left the FWD logo in a meadow long enough for spring to take over. Moss covers the letters, little stems push through the cracks, and the petals unfold at different speeds. The butterflies wait until six flowers have"
+  },
+  {
+   "channel": "threejs",
+   "title": "4mg - the Underground World: An Interactive Film About Ants",
+   "url": "https://www.4mg.au",
+   "key": "4mg.au",
+   "source_url": "https://discourse.threejs.org/t/4mg-the-underground-world-an-interactive-film-about-ants/99865",
+   "metrics": {
+    "threejs_views": 29,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Try it:** https://www.4mg.au (desktop with WebGPU recommended) Drop a seed in the sand and wait. A worker finds it and heads home, leaving a scent trail. Other ants follow, and before long there’s a path where there was just sand. That’s my favorite moment in **4mg** , a scroll-driven film in six ac"
+  },
+  {
+   "channel": "threejs",
+   "title": "Eggnapper – A Free 3D Browser Steal-an-Egg & Pet Ranch Game Built with Three.js",
+   "url": "https://eggnapper.com/",
+   "key": "eggnapper.com",
+   "source_url": "https://discourse.threejs.org/t/eggnapper-a-free-3d-browser-steal-an-egg-pet-ranch-game-built-with-three-js/99847",
+   "metrics": {
+    "threejs_views": 26,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone! I just launched Eggnapper , a free 3D browser steal-an-egg &amp; pet ranch game built with Three.js ( 0.160 ) , TypeScript , and Vite — no downloads, no login, and playable right away on both desktop and mobile browsers. Play it here https://eggnapper.com/ Core gameplay Dash past patrol"
+  },
+  {
+   "channel": "threejs",
+   "title": "Flere’s Journey, a portfolio in verse built with Three.js",
+   "url": "https://fleresjourney.com/",
+   "key": "fleresjourney.com",
+   "source_url": "https://discourse.threejs.org/t/flere-s-journey-a-portfolio-in-verse-built-with-three-js/99792",
+   "metrics": {
+    "threejs_views": 25,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Hi everyone, I wrote Flere’s Journey as a conversation in verse between a mother and daughter. As you read, you can try ten projects from my portfolio without leaving the poem. A pink lake framed by spirals of blue and violet light on the opening screen of Flere’s Journey 1440×900 459 KB The girl wa"
+  },
+  {
+   "channel": "threejs",
+   "title": "A Journey Home: scroll from the Big Bang to your own town",
+   "url": "https://www.terakawaoffice.com/en/3d-web-design/",
+   "key": "terakawaoffice.com",
+   "source_url": "https://discourse.threejs.org/t/a-journey-home-scroll-from-the-big-bang-to-your-own-town/99905",
+   "metrics": {
+    "threejs_views": 20,
+    "threejs_replies": 0,
+    "threejs_likes": 0
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "Claude wrote the code, and I directed how it looks and sounds",
+   "desc": "Hi all! I’m an architectural photographer in Tokyo, and this is something I made with three.js. It’s called A Journey Home, and you scroll from the Big Bang all the way back to your own town. Open A Journey Home (about two and a half minutes on autopilot, better with sound) It lives on my studio’s s"
+  }
+ ]
+}

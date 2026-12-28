@@ -2446,7 +2446,7 @@
    "mirror": false,
    "published": "",
    "ai_hint": "A 3D sword-action game made by vibe-coding",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   }
  },
  "fruit-blade": {
@@ -2565,6 +2565,31 @@
    "published": "",
    "ai_hint": "",
    "checked": "2026-12-27"
+  }
+ },
+ "dustwake": {
+  "play_url": "https://ammosu.github.io/dustwake/",
+  "source_repo": "https://github.com/ammosu/dustwake",
+  "author_url": "https://github.com/ammosu",
+  "has_prompt": false,
+  "listed": "2026-12-28",
+  "origin": {
+   "x": {},
+   "repo": {
+    "url": "https://github.com/ammosu/dustwake",
+    "created": "2026-12-18",
+    "stars": 1,
+    "homepage": "https://ammosu.github.io/dustwake/",
+    "desc": "First-person freeride mountain bike game in the browser (three.js). Written by GPT-6.3 Astra in one uninterrupted 6-hour session.",
+    "owner": "ammosu"
+   },
+   "hn": {},
+   "url": "https://ammosu.github.io/dustwake/",
+   "how": "源码仓库的主页",
+   "mirror": false,
+   "published": "2026-12-18",
+   "ai_hint": "Written by GPT-6.3 Astra in one uninterrupted 6-hour session",
+   "checked": "2026-12-29"
   }
  }
 }

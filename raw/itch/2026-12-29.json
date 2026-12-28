@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-29",
+ "channel": "itch",
+ "count": 36,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "itch",
+   "title": "Ages of Conflict: World War Simulator",
+   "url": "https://jokupelle.itch.io/ages-of-conflict",
+   "key": "jokupelle.itch.io/ages-of-conflict",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 1,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2022-08-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Create a massive Free-For-All across multiple maps with Randomization, Statistics and History tracking"
+  },
+  {
+   "channel": "itch",
+   "title": "Sprout Valley",
+   "url": "https://zefrost.itch.io/sprout-valley",
+   "key": "zefrost.itch.io/sprout-valley",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 2,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-27"
+   },
+   "published": "2022-02-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A simple casual game about harvesting and gathering resources"
+  },
+  {
+   "channel": "itch",
+   "title": "Lorax",
+   "url": "https://hundredrabbits.itch.io/lorax",
+   "key": "hundredrabbits.itch.io/lorax",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 3,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-26"
+   },
+   "published": "2026-12-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Protect the tree"
+  },
+  {
+   "channel": "itch",
+   "title": "百三十人目 HYAKUSANJUNINME",
+   "url": "https://tentenboh.itch.io/hyakusanjuninme",
+   "key": "tentenboh.itch.io/hyakusanjuninme",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 4,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-27"
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "129人が成功したあと、自分の番が来る。一人称視点のけん玉ゲーム。"
+  },
+  {
+   "channel": "itch",
+   "title": "Multi Modal Transit",
+   "url": "https://southlondonsilicon.itch.io/multi-modal",
+   "key": "southlondonsilicon.itch.io/multi-modal",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 5,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-12-26"
+   },
+   "published": "2026-08-01",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Transport network strategy"
+  },
+  {
+   "channel": "itch",
+   "title": "Slice That Fish!",
+   "url": "https://humpy2887.itch.io/slice-that-fish",
+   "key": "humpy2887.itch.io/slice-that-fish",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 6,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A fish, a cleaver and a cutting board. Guess which one is about to dance."
+  },
+  {
+   "channel": "itch",
+   "title": "Choice Of War",
+   "url": "https://choice-of-war.itch.io/choice-of-war",
+   "key": "choice-of-war.itch.io/choice-of-war",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 7,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Choice Of war"
+  },
+  {
+   "channel": "itch",
+   "title": "AGLOBO",
+   "url": "https://daz.itch.io/aglobo",
+   "key": "daz.itch.io/aglobo",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 8,
+    "itch_days_on_chart": 7,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2024-05-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Short turn-based puzzle game"
+  },
+  {
+   "channel": "itch",
+   "title": "KAYE BADDA!",
+   "url": "https://hardik099.itch.io/kaye-badda",
+   "key": "hardik099.itch.io/kaye-badda",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 9,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Two friends, one bike, one evening in Jabalpur. Hindi open-world game. 18+ language."
+  },
+  {
+   "channel": "itch",
+   "title": "ナワバリガール 肥満化シュミレーション",
+   "url": "https://yak4n.itch.io/nawabari-girl-spl-weight-gain",
+   "key": "yak4n.itch.io/nawabari-girl-spl-weight-gain",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 10,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "イカちゃんをとにかく肥満化させるゲーム"
+  },
+  {
+   "channel": "itch",
+   "title": "磨",
+   "url": "https://sameshibun.itch.io/migaku",
+   "key": "sameshibun.itch.io/migaku",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 11,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2026-12-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "依頼されたアイテムを磨きましょう"
+  },
+  {
+   "channel": "itch",
+   "title": "FLB Floorball game",
+   "url": "https://flbfloorball.itch.io/flb-floorball-game",
+   "key": "flbfloorball.itch.io/flb-floorball-game",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 12,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Foxel",
+   "url": "https://eddygames.itch.io/foxel",
+   "key": "eddygames.itch.io/foxel",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 13,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2025-06-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Creative physics sandbox where you sculpt your own car.  Good designs and terrible ones encouraged"
+  },
+  {
+   "channel": "itch",
+   "title": "MISTIK 5.0 Kebangkitan Nusantara",
+   "url": "https://naufal12.itch.io/mistik-50-kebangkitan-nusantara",
+   "key": "naufal12.itch.io/mistik-50-kebangkitan-nusantara",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 14,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "The Stars Were Wrong",
+   "url": "https://burnt-rope.itch.io/the-stars-were-wrong",
+   "key": "burnt-rope.itch.io/the-stars-were-wrong",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 15,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-07-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The longer you last, the less you can trust your own eyes. A 1920s Lovecraftian survivors-like"
+  },
+  {
+   "channel": "itch",
+   "title": "Layermount",
+   "url": "https://hempuli.itch.io/layermount",
+   "key": "hempuli.itch.io/layermount",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 16,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-12-26"
+   },
+   "published": "2026-12-05",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Topology is here"
+  },
+  {
+   "channel": "itch",
+   "title": "第一視角 First-Person Baseball v2",
+   "url": "https://ohmygodunderatk.itch.io/first-person-baseball",
+   "key": "ohmygodunderatk.itch.io/first-person-baseball",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 17,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "0.4 秒。揮，還是不揮？Baseball through the batter's and pitcher's eyes."
+  },
+  {
+   "channel": "itch",
+   "title": "Murmoss",
+   "url": "https://kabimi-studios.itch.io/murmoss",
+   "key": "kabimi-studios.itch.io/murmoss",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 18,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Catch a sound, plant it, and see what grows. A wordless adventure."
+  },
+  {
+   "channel": "itch",
+   "title": "The Forgotten Island (Safe For Work Edition)",
+   "url": "https://foxtailtale.itch.io/the-forgotten-island-safe-for-work-edition",
+   "key": "foxtailtale.itch.io/the-forgotten-island-safe-for-work-edition",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 19,
+    "itch_days_on_chart": 6,
+    "itch_first_on_chart": "2026-11-15"
+   },
+   "published": "2025-07-25",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Classic RPG about a brave sailor on a furry island"
+  },
+  {
+   "channel": "itch",
+   "title": "The MachinEGG",
+   "url": "https://quantumgames-studio.itch.io/the-machinegg",
+   "key": "quantumgames-studio.itch.io/the-machinegg",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 20,
+    "itch_days_on_chart": 7,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-03-20",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "From a single chicken to a massive underground egg factory!"
+  },
+  {
+   "channel": "itch",
+   "title": "Stand To",
+   "url": "https://daniel10messi.itch.io/stand-to",
+   "key": "daniel10messi.itch.io/stand-to",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 21,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Combined-arms tactical war sandbox. Lead AI squads, fly thermal drones, or jump into first-person combat."
+  },
+  {
+   "channel": "itch",
+   "title": "no title",
+   "url": "https://kkp55.itch.io/no-title-game",
+   "key": "kkp55.itch.io/no-title-game",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 22,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "記憶を失った青年と過ごす、夏の4日間"
+  },
+  {
+   "channel": "itch",
+   "title": "M4 Metro Simulator",
+   "url": "https://vatmansim.itch.io/m4metro",
+   "key": "vatmansim.itch.io/m4metro",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 23,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-27"
+   },
+   "published": "2026-12-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "metro"
+  },
+  {
+   "channel": "itch",
+   "title": "Take the Edge Off: A Short Incremental",
+   "url": "https://kelvarion.itch.io/take-the-edge-off",
+   "key": "kelvarion.itch.io/take-the-edge-off",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 24,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Grind the corners off tin triangles, then off the Moon. You start with one small wheel."
+  },
+  {
+   "channel": "itch",
+   "title": "Pawdemonium - Moose Jam",
+   "url": "https://singularitylabs.itch.io/pawdemonium-moose-jam",
+   "key": "singularitylabs.itch.io/pawdemonium-moose-jam",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 25,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Escape room: a moose is stuck in the wall and the front door is jammed. The whole house has a plan to pull him out."
+  },
+  {
+   "channel": "itch",
+   "title": "Touhou Gensokyo Merchant Chronicle",
+   "url": "https://ebimayo-v.itch.io/touhou-gensokyo-merchant-chronicle",
+   "key": "ebimayo-v.itch.io/touhou-gensokyo-merchant-chronicle",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 26,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-11-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "VentiKenny",
+   "url": "https://ventikenny.itch.io/ventikenny",
+   "key": "ventikenny.itch.io/ventikenny",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 27,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-03-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Build a world, run wild in Venti City or face the Ice Dragon on day 100. Free in your browser, on Windows and Mac."
+  },
+  {
+   "channel": "itch",
+   "title": "Rotary Works",
+   "url": "https://qthegamemaker.itch.io/rotary-works",
+   "key": "qthegamemaker.itch.io/rotary-works",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 28,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Spin a crisp ink-and-paper revolving door, vacuum up the rush hour, and grow from a corner shop to a global gate."
+  },
+  {
+   "channel": "itch",
+   "title": "Maddie's Midnight Munchies",
+   "url": "https://mrschudtronic.itch.io/maddies-midnight-munchies",
+   "key": "mrschudtronic.itch.io/maddies-midnight-munchies",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 29,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Shhh… Momo’s asleep, the fridge is full, and Maddie’s pajamas still have a little stretch!"
+  },
+  {
+   "channel": "itch",
+   "title": "Sorry About Your Sandcastle",
+   "url": "https://glowloopstudio.itch.io/sorry-about-your-sandcastle",
+   "key": "glowloopstudio.itch.io/sorry-about-your-sandcastle",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 30,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "You are the sea. A child keeps building sandcastles. A short incremental game about being a little bit sorry."
+  },
+  {
+   "channel": "itch",
+   "title": "それ、ごまかせますか？ / Can You Play It Cool?",
+   "url": "https://yamacopter.itch.io/gomakasemasuka",
+   "key": "yamacopter.itch.io/gomakasemasuka",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 31,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "You will mess up. How do you play it off? 選べるのは、ごまかし方だけ。一人称コメディ"
+  },
+  {
+   "channel": "itch",
+   "title": "Trancity",
+   "url": "https://soprotivlenie-bespolezno.itch.io/trancity",
+   "key": "soprotivlenie-bespolezno.itch.io/trancity",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 32,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2026-12-26",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Перерождение легендарной Trancity на Unity"
+  },
+  {
+   "channel": "itch",
+   "title": "FEED THE AI",
+   "url": "https://weirdkidgames.itch.io/feed-the-ai",
+   "key": "weirdkidgames.itch.io/feed-the-ai",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 33,
+    "itch_days_on_chart": 7,
+    "itch_first_on_chart": "2026-12-23"
+   },
+   "published": "2026-02-23",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Feed the AI. Collect data. Unlock upgrades. Watch the algorithm grow beyond your control."
+  },
+  {
+   "channel": "itch",
+   "title": "The Corner Wok (ตามสั่งปากซอย)",
+   "url": "https://dorabuay.itch.io/the-corner-wok",
+   "key": "dorabuay.itch.io/the-corner-wok",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 34,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "สับ ผัด เสิร์ฟ อาหารตามสั่งป้าแจ่ม!"
+  },
+  {
+   "channel": "itch",
+   "title": "Full Torque",
+   "url": "https://vicrmorales.itch.io/full-torque",
+   "key": "vicrmorales.itch.io/full-torque",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 35,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An incremental game about an assembly line. Free demo, playable in the browser."
+  },
+  {
+   "channel": "itch",
+   "title": "Bloodforged",
+   "url": "https://max0621.itch.io/bloodforged",
+   "key": "max0621.itch.io/bloodforged",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 36,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Feed blood to a plain iron sword until it evolves, then let your flying blades do the fighting."
+  }
+ ]
+}
