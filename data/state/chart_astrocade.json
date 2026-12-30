@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "keys": [
-  "astrocade.com/games/ice-cream-roll-master/01m8cyk5myaxsmvx955xvvs5e8",
-  "astrocade.com/games/snowball-summit-rush-3d/01m80hxqxk71gna337tq5jj678",
-  "astrocade.com/games/frozen-cabin-rescue/01manjz3rwrs4j5hyg6vcm4ta2",
-  "astrocade.com/games/arabian-rice-master/01m9x0hr96trsb45tm1cdv1qg6",
-  "astrocade.com/games/crazy-barber-3d/01ma7q45zw8r8sybw8mvty97qv",
-  "astrocade.com/games/pickaxe-swing-smasher/01m7jtgp8ycgvk3q2vkhg8msc0",
-  "astrocade.com/games/jungle-sniper-hunt/01maxke13nxxv85zk8cpk1nh3v",
-  "astrocade.com/games/cure-the-zombies/01ma21539qx9tqa7jhp0kvnd1b",
-  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
-  "astrocade.com/games/zombie-war-machines/01ma8w4sfe04sd1jef0xg7d813",
-  "astrocade.com/games/steal-a-rare-egg/01ma9sng5k1vhbfwyvb3b4gs7f",
-  "astrocade.com/games/portals/01maqzzywrmhwskg3ncxy1gv38",
-  "astrocade.com/games/spike-fish-grill/01many6dr82cxrnqgt66zwjzdf",
-  "astrocade.com/games/climb-for-animal-eggs/01ma23hy6vpamf415ka75z368e",
-  "astrocade.com/games/1-animal-rampage/01masgn7qjeqga5k9kvkbskv6y",
-  "astrocade.com/games/number-runner-3d/01m9caykggh6r2t2zwqfn23wne",
   "astrocade.com/games/airline-pilot-master-3d/01mavgaf9ehrrdtx3ydke53y0b",
-  "astrocade.com/games/cruise-ship-life-2/01m7swyz9pg734k3sc61f9jwyz",
-  "astrocade.com/games/tank-mayhem-christmas-edition/01ktwrgqgjxdvzqhcjx2syhq41",
-  "astrocade.com/games/harvest/01ma16ftdehzqm0689mdp71dy8"
+  "astrocade.com/games/cat-hole-io/01m6wn6mrehvac79agx3awnnyc",
+  "astrocade.com/games/splashverse-3d-water-park-adventure/01m8re4ja9jzvd06qch2217pnj",
+  "astrocade.com/games/prankster-city/01mas2q6e3z5gvk3c9qp19f68d",
+  "astrocade.com/games/minecraft-billionaire-toy-prison-with-toy-world/01m9t5msjza82np0jjemyhcbct",
+  "astrocade.com/games/wall-conquer/01mak9rd4fjdpg93r2cnxgwej3",
+  "astrocade.com/games/steal-a-rare-egg/01ma9sng5k1vhbfwyvb3b4gs7f",
+  "astrocade.com/games/arabian-rice-master/01m9x0hr96trsb45tm1cdv1qg6",
+  "astrocade.com/games/1-animal-rampage/01masgn7qjeqga5k9kvkbskv6y",
+  "astrocade.com/games/goat-chaos/01mapaxr9zcsp2hck9r5vf1mfk",
+  "astrocade.com/games/sausage-fish-rush/01mag5v67a7e5h185t5y3jbcgt",
+  "astrocade.com/games/kitchen-production-line/01mb0eczf2dv3krdg2x9249zn3",
+  "astrocade.com/games/portals/01maqzzywrmhwskg3ncxy1gv38",
+  "astrocade.com/games/pizza-making-creator/01ma2jkg6cvefqr0hz285ahf9s",
+  "astrocade.com/games/ice-cream-roll-master/01m8cyk5myaxsmvx955xvvs5e8",
+  "astrocade.com/games/throw-cases-for-dumplings/01mamhm8eghxv8zbm7z7rr7ea1",
+  "astrocade.com/games/storm-raven-echoes-skyline/01m74pg534rcc9f5tg12ggndmr",
+  "astrocade.com/games/cube-cut-rift-relay/01m7nc24dd7tt6fjk3evnpgsxj",
+  "astrocade.com/games/cure-the-zombies/01ma21539qx9tqa7jhp0kvnd1b",
+  "astrocade.com/games/meat-to-pizza-rush/01m95bm5zs088p4f09nek7dz0j"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -263,6 +263,9 @@
   "astrocade.com/games/portals/01maqzzywrmhwskg3ncxy1gv38": "2026-12-30",
   "astrocade.com/games/airline-pilot-master-3d/01mavgaf9ehrrdtx3ydke53y0b": "2026-12-30",
   "astrocade.com/games/cruise-ship-life-2/01m7swyz9pg734k3sc61f9jwyz": "2026-12-30",
-  "astrocade.com/games/tank-mayhem-christmas-edition/01ktwrgqgjxdvzqhcjx2syhq41": "2026-12-30"
+  "astrocade.com/games/tank-mayhem-christmas-edition/01ktwrgqgjxdvzqhcjx2syhq41": "2026-12-30",
+  "astrocade.com/games/prankster-city/01mas2q6e3z5gvk3c9qp19f68d": "2026-12-31",
+  "astrocade.com/games/1-animal-rampage/01masgn7qjeqga5k9kvkbskv6y": "2026-12-31",
+  "astrocade.com/games/goat-chaos/01mapaxr9zcsp2hck9r5vf1mfk": "2026-12-31"
  }
 }
