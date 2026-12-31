@@ -1,0 +1,585 @@
+{
+ "date": "2027-01-01",
+ "channel": "itch",
+ "count": 36,
+ "passed": 2,
+ "error": "",
+ "leads": [
+  {
+   "channel": "itch",
+   "title": "A Mirror's Curse SFW",
+   "url": "https://amaty.itch.io/a-mirrors-curse-sfw",
+   "key": "amaty.itch.io/a-mirrors-curse-sfw",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 1,
+    "itch_days_on_chart": 8,
+    "itch_first_on_chart": "2026-11-19"
+   },
+   "published": "2025-11-19",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "A SFW Transgender Transformation Game"
+  },
+  {
+   "channel": "itch",
+   "title": "Ages of Conflict: World War Simulator",
+   "url": "https://jokupelle.itch.io/ages-of-conflict",
+   "key": "jokupelle.itch.io/ages-of-conflict",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 2,
+    "itch_days_on_chart": 5,
+    "itch_first_on_chart": "2026-12-28"
+   },
+   "published": "2022-08-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Create a massive Free-For-All across multiple maps with Randomization, Statistics and History tracking"
+  },
+  {
+   "channel": "itch",
+   "title": "Interact With Me!",
+   "url": "https://tomyself.itch.io/interact-with-me",
+   "key": "tomyself.itch.io/interact-with-me",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 3,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-30"
+   },
+   "published": "2025-10-16",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "\"Please do...\""
+  },
+  {
+   "channel": "itch",
+   "title": "Sprout Valley",
+   "url": "https://zefrost.itch.io/sprout-valley",
+   "key": "zefrost.itch.io/sprout-valley",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 4,
+    "itch_days_on_chart": 6,
+    "itch_first_on_chart": "2026-12-27"
+   },
+   "published": "2022-02-18",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A simple casual game about harvesting and gathering resources"
+  },
+  {
+   "channel": "itch",
+   "title": "WOODCOCK CROSSING ヤマシギ横断",
+   "url": "https://momomonga.itch.io/woodcock-crossing",
+   "key": "momomonga.itch.io/woodcock-crossing",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 5,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A woodcock sways across the road. You can't lose.／ヤマシギが道を渡るだけのゲーム"
+  },
+  {
+   "channel": "itch",
+   "title": "Immortal Ka ☀️",
+   "url": "https://josyan.itch.io/immortal-ka",
+   "key": "josyan.itch.io/immortal-ka",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 6,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-30"
+   },
+   "published": "2022-11-24",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "The deities have become angry with humanity. Our last hope is Maibe, a lonely hunter."
+  },
+  {
+   "channel": "itch",
+   "title": "1001 Lives",
+   "url": "https://bimicerika.itch.io/1001-vies",
+   "key": "bimicerika.itch.io/1001-vies",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 7,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-11-28"
+   },
+   "published": "2022-01-09",
+   "passes": true,
+   "ai_hint": "",
+   "desc": "Your choices matter and change their destiny."
+  },
+  {
+   "channel": "itch",
+   "title": "Numberblocks - 31 Times Table",
+   "url": "https://jproductions2.itch.io/31-times-table",
+   "key": "jproductions2.itch.io/31-times-table",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 8,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-19",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "How well do you know your 31 times table?"
+  },
+  {
+   "channel": "itch",
+   "title": "Slice That Fish!",
+   "url": "https://humpy2887.itch.io/slice-that-fish",
+   "key": "humpy2887.itch.io/slice-that-fish",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 9,
+    "itch_days_on_chart": 4,
+    "itch_first_on_chart": "2026-12-29"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Slice a dancing fish or play as one. How long can you dodge the chef?"
+  },
+  {
+   "channel": "itch",
+   "title": "管制塔",
+   "url": "https://tad-mmlogo.itch.io/kanseito",
+   "key": "tad-mmlogo.itch.io/kanseito",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 10,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-31",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "日本の12空港で、着陸と離陸の順番を指示する管制塔ゲーム"
+  },
+  {
+   "channel": "itch",
+   "title": "PPKA Manggarai",
+   "url": "https://santonigamers.itch.io/ppka-manggarai",
+   "key": "santonigamers.itch.io/ppka-manggarai",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 11,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Atur jalur kereta di Stasiun Manggarai. Game penggemar 3D, gratis, langsung di browser."
+  },
+  {
+   "channel": "itch",
+   "title": "19Apples",
+   "url": "https://mp-cornpotage.itch.io/19apples",
+   "key": "mp-cornpotage.itch.io/19apples",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 12,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-30"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "すべてのりんごをたべましょう /  Let's eat all the apples."
+  },
+  {
+   "channel": "itch",
+   "title": "Furry Fight Boxing 3D(Demo)～オスケモファイト3D(Demo)～",
+   "url": "https://totomarujapan.itch.io/furry-fight-boxing-3d3d",
+   "key": "totomarujapan.itch.io/furry-fight-boxing-3d3d",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 13,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "注音猜寶可夢",
+   "url": "https://onityan1117.itch.io/zhuyin-guess-pokemon",
+   "key": "onityan1117.itch.io/zhuyin-guess-pokemon",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 14,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Still Hungry",
+   "url": "https://xerneal.itch.io/still-hungry",
+   "key": "xerneal.itch.io/still-hungry",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 15,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-12-27",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Feed it all night, or it climbs out."
+  },
+  {
+   "channel": "itch",
+   "title": "DORM 3:00AM",
+   "url": "https://ongearstudio.itch.io/dorm-3",
+   "key": "ongearstudio.itch.io/dorm-3",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 16,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "Fosol Express",
+   "url": "https://rabby10.itch.io/fosol-express",
+   "key": "rabby10.itch.io/fosol-express",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 17,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Drive across Bangladesh, trade each district's famous goods. Early version."
+  },
+  {
+   "channel": "itch",
+   "title": "Mythical Hospital",
+   "url": "https://singularitylabs.itch.io/mythical-hospital",
+   "key": "singularitylabs.itch.io/mythical-hospital",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 18,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-31",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Escape room: the dragon has a cold, and every sneeze is a fire. Cure him and eight more mythical patients."
+  },
+  {
+   "channel": "itch",
+   "title": "Reborn: The System Isekai",
+   "url": "https://monolithrealm.itch.io/reborn-the-system-isekai",
+   "key": "monolithrealm.itch.io/reborn-the-system-isekai",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 19,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-10-02",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "You died. The System gave you a cheat. An isekai text RPG for your browser or phone."
+  },
+  {
+   "channel": "itch",
+   "title": "出事了！阿北 Oh No, A-Bei!",
+   "url": "https://jway0305.itch.io/ohnoabei",
+   "key": "jway0305.itch.io/ohnoabei",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 20,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "開著小藍貨車，載瓦斯桶、活雞和流動廁所衝過台灣山路。貨掉光之前，送到！"
+  },
+  {
+   "channel": "itch",
+   "title": "Lorax",
+   "url": "https://hundredrabbits.itch.io/lorax",
+   "key": "hundredrabbits.itch.io/lorax",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 21,
+    "itch_days_on_chart": 6,
+    "itch_first_on_chart": "2026-12-26"
+   },
+   "published": "2026-12-25",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Protect the tree"
+  },
+  {
+   "channel": "itch",
+   "title": "FALL LINE — Downhill Time Trial",
+   "url": "https://sabatop.itch.io/fall-line",
+   "key": "sabatop.itch.io/fall-line",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 22,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "A high-speed 3D road cycling downhill time trial. Race against the world on mobile and PC."
+  },
+  {
+   "channel": "itch",
+   "title": "ショベル職人 (Shovel Shokunin)",
+   "url": "https://tad-mmlogo.itch.io/shovel-shokunin",
+   "key": "tad-mmlogo.itch.io/shovel-shokunin",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 23,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Two levers, two pedals, one 20-ton excavator. Dig fast, dig clean, break nothing. (Japanese UI)"
+  },
+  {
+   "channel": "itch",
+   "title": "BREAKLINE-FINAL 2K",
+   "url": "https://sabatop.itch.io/breakline-final-2k",
+   "key": "sabatop.itch.io/breakline-final-2k",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 24,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-31",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Race the final 2 km downhill. Ride Dawn Pass free or unlock four more courses for US$2."
+  },
+  {
+   "channel": "itch",
+   "title": "除夜の一撃",
+   "url": "https://tentenboh.itch.io/joya",
+   "key": "tentenboh.itch.io/joya",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 25,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-28",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "雪の京都で除夜の鐘を突け。スマホとPCで遊べる無料のタイミングゲーム"
+  },
+  {
+   "channel": "itch",
+   "title": "TheMiddleRoom",
+   "url": "https://profcatstudio.itch.io/themiddleroom",
+   "key": "profcatstudio.itch.io/themiddleroom",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 26,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "retortijon",
+   "url": "https://hirok887.itch.io/retortijon",
+   "key": "hirok887.itch.io/retortijon",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 27,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-31",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Defiende una tripa de gérmenes que no paran de llegar. ¿Hasta qué oleada aguantas?"
+  },
+  {
+   "channel": "itch",
+   "title": "Try Time",
+   "url": "https://patjw.itch.io/try-time",
+   "key": "patjw.itch.io/try-time",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 28,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Rugby union in pixel art, fifteen a side."
+  },
+  {
+   "channel": "itch",
+   "title": "Kill The King",
+   "url": "https://terrycavanagh.itch.io/kill-the-king",
+   "key": "terrycavanagh.itch.io/kill-the-king",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 29,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-31",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "It's up to you"
+  },
+  {
+   "channel": "itch",
+   "title": "初日の出、上げる側",
+   "url": "https://tentenboh.itch.io/hinode",
+   "key": "tentenboh.itch.io/hinode",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 30,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "みんながカメラを構えた瞬間に、初日の出を引っ込めるゲーム。"
+  },
+  {
+   "channel": "itch",
+   "title": "Loopworks",
+   "url": "https://mayo-studio.itch.io/loopworks",
+   "key": "mayo-studio.itch.io/loopworks",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 31,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-31",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Short Incremental Simulator"
+  },
+  {
+   "channel": "itch",
+   "title": "Farther Stars Idle",
+   "url": "https://sainguinpixels.itch.io/farther-stars-idle",
+   "key": "sainguinpixels.itch.io/farther-stars-idle",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 32,
+    "itch_days_on_chart": 2,
+    "itch_first_on_chart": "2026-12-31"
+   },
+   "published": "2026-11-07",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "An idle skiller, in space."
+  },
+  {
+   "channel": "itch",
+   "title": "Foreign Town: Before Midnight",
+   "url": "https://david-wei.itch.io/foreign-town-before-midnight",
+   "key": "david-wei.itch.io/foreign-town-before-midnight",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 33,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "One night, one old house, one glass of wine you should pour."
+  },
+  {
+   "channel": "itch",
+   "title": "もっけるの1日/Mokkeru's Day",
+   "url": "https://tamu-murata.itch.io/mokkeru",
+   "key": "tamu-murata.itch.io/mokkeru",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 34,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-31",
+   "passes": false,
+   "ai_hint": "",
+   "desc": ""
+  },
+  {
+   "channel": "itch",
+   "title": "UNPLUG",
+   "url": "https://arba-dev.itch.io/unplug",
+   "key": "arba-dev.itch.io/unplug",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 35,
+    "itch_days_on_chart": 3,
+    "itch_first_on_chart": "2026-12-30"
+   },
+   "published": "2026-12-29",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "Pull 100 million cables, automate the chaos, and watch the CEO lose patience in this first-person incremental game."
+  },
+  {
+   "channel": "itch",
+   "title": "My Devotion Is Beyond",
+   "url": "https://txrturesugastudio.itch.io/my-devotion-is-beyond",
+   "key": "txrturesugastudio.itch.io/my-devotion-is-beyond",
+   "source_url": "https://itch.io/games/new-and-popular/platform-web",
+   "metrics": {
+    "itch_rank": 36,
+    "itch_days_on_chart": 1,
+    "itch_first_on_chart": "2027-01-01"
+   },
+   "published": "2026-12-30",
+   "passes": false,
+   "ai_hint": "",
+   "desc": "How far would he go for the one and only he loves? An interactive visual novel of secrets and consequences!"
+  }
+ ]
+}

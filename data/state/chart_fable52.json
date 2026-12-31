@@ -1,12 +1,12 @@
 {
  "first_date": "2026-11-13",
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "keys": [
-  "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+  "volimbo.yowyo.dev",
+  "huisky.xyz",
+  "dustfalls.netlify.app",
   "ammosu.github.io/dustwake",
-  "eclipse-tokyo-afterglow.funnypenny1.chatgpt.site",
-  "lf3-static.bytednsdoc.com/obj/eden-cn/nulojnulwlo/qqfeiche3d",
-  "zombies.ethanplus.ai"
+  "eclipse-tokyo-afterglow.funnypenny1.chatgpt.site"
  ],
  "seen": {
   "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp": "2026-11-13",
@@ -115,6 +115,7 @@
   "fangchenantek.github.io/signal-lost": "2026-12-23",
   "starknightt.github.io/storm-run": "2026-12-23",
   "rwrife.github.io/racing-game": "2026-12-25",
-  "ammosu.github.io/dustwake": "2026-12-29"
+  "ammosu.github.io/dustwake": "2026-12-29",
+  "volimbo.yowyo.dev": "2027-01-01"
  }
 }

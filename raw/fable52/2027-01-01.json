@@ -1,0 +1,191 @@
+{
+ "date": "2027-01-01",
+ "channel": "fable52",
+ "count": 5,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "fable52",
+   "title": "Untie 2027",
+   "url": "https://volimbo.yowyo.dev/2027?s=aiarcade&view=game",
+   "key": "volimbo.yowyo.dev",
+   "source_url": "https://fable52.games/play/untie-2027-my5loq",
+   "metrics": {
+    "fable52_plays": 1,
+    "fable52_featured": true,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-31",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Opus 5.6 制作",
+   "desc": "Clear twenty tangled arrows to light up 2027, then hide a New Year wish inside a puzzle for a friend to solve.",
+   "image": "https://fable52.games/thumbs/untie-2027-my5loq.jpg",
+   "author": "Volimbo",
+   "author_url": "",
+   "repo": "",
+   "topics": [
+    "Puzzle",
+    "SVG",
+    "New Year"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": true
+  },
+  {
+   "channel": "fable52",
+   "title": "雪迹 · Cold Smoke",
+   "url": "https://huisky.xyz/cold-smoke/play",
+   "key": "huisky.xyz",
+   "source_url": "https://fable52.games/play/cold-smoke",
+   "metrics": {
+    "fable52_plays": 616,
+    "fable52_featured": false,
+    "github_stars": 103,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-12",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Fable 5.2 制作",
+   "desc": "Carve an endless mountain that builds itself as you ski, from morning light to aurora, and set your time on today's shared run.",
+   "image": "https://fable52.games/thumbs/cold-smoke.jpg",
+   "author": "huisky",
+   "author_url": "https://github.com/huiskylabs",
+   "repo": "https://github.com/huiskylabs/cold-smoke",
+   "topics": [
+    "Skiing",
+    "Endless",
+    "3D",
+    "WebGL",
+    "中文"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/huiskylabs/cold-smoke",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Dustfall",
+   "url": "https://dustfalls.netlify.app/",
+   "key": "dustfalls.netlify.app",
+   "source_url": "https://fable52.games/play/dustfall",
+   "metrics": {
+    "fable52_plays": 1191,
+    "fable52_featured": false,
+    "github_stars": 3,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-10",
+   "ai_hint": "Created to test the Claude Fable 5.2 model",
+   "desc": "An original open-world western: ride, hunt, fish, play cards and settle an old score in the Sorrel Basin.",
+   "image": "https://fable52.games/thumbs/dustfall.jpg",
+   "author": "webKing021",
+   "author_url": "https://github.com/webKing021",
+   "repo": "https://github.com/webKing021/dustfall",
+   "topics": [
+    "Open World",
+    "Western",
+    "Three.js",
+    "WebGL"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/webKing021/dustfall",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Dustwake · Freeride Descent",
+   "url": "https://ammosu.github.io/dustwake/",
+   "key": "ammosu.github.io/dustwake",
+   "source_url": "https://fable52.games/play/dustwake",
+   "metrics": {
+    "fable52_plays": 290,
+    "fable52_featured": false,
+    "github_stars": 1,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-18",
+   "ai_hint": "Written by GPT-6.3 Astra in one uninterrupted 6-hour session",
+   "desc": "Ride a mountain bike down Vesper Mesa's three lines, link drops and tricks, and beat nine rivals in two-run events.",
+   "image": "https://fable52.games/thumbs/dustwake.jpg",
+   "author": "ammosu",
+   "author_url": "https://github.com/ammosu",
+   "repo": "https://github.com/ammosu/dustwake",
+   "topics": [
+    "Mountain Bike",
+    "Freeride",
+    "Tricks",
+    "3D",
+    "Three.js",
+    "Touch"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "源码仓库的主页",
+    "x": "",
+    "repo": "https://github.com/ammosu/dustwake",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Eclipse Tokyo · 月蝕トーキョー",
+   "url": "https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/",
+   "key": "eclipse-tokyo-afterglow.funnypenny1.chatgpt.site",
+   "source_url": "https://fable52.games/play/eclipse-tokyo-astra",
+   "metrics": {
+    "fable52_plays": 106,
+    "fable52_featured": false,
+    "github_stars": 7,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-16",
+   "ai_hint": "A 3D sword-action game made by vibe-coding",
+   "desc": "Slash, parry and dodge through six locked-down Tokyo wards, or duel five knights in three forms, to break the Lunar Empire's grip.",
+   "image": "https://fable52.games/thumbs/eclipse-tokyo-astra.jpg",
+   "author": "Yuta Oshima",
+   "author_url": "https://github.com/shim0114",
+   "repo": "https://github.com/shim0114/eclipse-tokyo",
+   "topics": [
+    "Action",
+    "Sword",
+    "3D",
+    "Boss Rush",
+    "日本語"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/shim0114/eclipse-tokyo",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  }
+ ]
+}

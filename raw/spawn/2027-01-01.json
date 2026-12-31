@@ -1,0 +1,369 @@
+{
+ "date": "2027-01-01",
+ "channel": "spawn",
+ "count": 20,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "spawn",
+   "title": "earth (modded)",
+   "url": "https://www.spawn.co/@spawn/earth-modded",
+   "key": "spawn.co/@spawn/earth-modded",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 1,
+    "spawn_plays": 3407130,
+    "spawn_likes": 68509,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-17",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Wander the real planet, street by street, from alpine snowfields to sand-blown coastal towns. Feel the shift of climate and country under your feet as the ground, plants and buildings change around you.",
+   "image": "https://spawnfile.io/dev/character-assets/1797527043931-og-image-1f8e698b-7237-40da-a479-0bb9a80db158-1797527043931.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "underground warfare 2",
+   "url": "https://www.spawn.co/@retro/underground-warfare",
+   "key": "spawn.co/@retro/underground-warfare",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 2,
+    "spawn_plays": 3645300,
+    "spawn_likes": 37305,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-31",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Fight through the bunkers, bays and back rooms with a crew of players and bots. Feel every shot land and every fighter's weight as you push for the next kill.",
+   "image": "https://spawnfile.io/dev/character-assets/1798674709099-og-image-cf4a1e62-17f4-482a-9f80-f38815dba4e0-own-1798674709099.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Streamer Brawl",
+   "url": "https://www.spawn.co/@hitbox/streamer-brawl",
+   "key": "spawn.co/@hitbox/streamer-brawl",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 3,
+    "spawn_plays": 1032921,
+    "spawn_likes": 9130,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-16",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Pick your favorite streamer and step into the ring with everyone else. Dodge, punch, and launch rivals off the edge while the crowd roars and the chat cheers you on.",
+   "image": "https://spawnfile.io/dev/character-assets/1798173594952-og-image-d6158264-d7ac-47e2-b7ab-2f6d0fdb6196-1798173594952.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Aftershock",
+   "url": "https://www.spawn.co/@mattshumer/aftershock",
+   "key": "spawn.co/@mattshumer/aftershock",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 4,
+    "spawn_plays": 1457003,
+    "spawn_likes": 7653,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-11",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Crash the safe off a penthouse, rob the money train, or tear the skyline apart with your rocket launcher and winch. Then hold X and watch the block rebuild itself around the wreckage.",
+   "image": "https://spawnfile.io/dev/character-assets/1797015492718-og-image-d107103d-adf9-42b2-86e2-72534b3ce1e7-1797015492718.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Earth (Modded) [Optimized]",
+   "url": "https://www.spawn.co/@lwchine/optimized",
+   "key": "spawn.co/@lwchine/optimized",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 5,
+    "spawn_plays": 189501,
+    "spawn_likes": 4761,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-20",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You fall out of the sky onto a real street, with the mountain or the sea in view and the sun at your back. Walk, drive, sail or fly on, and the day carries on with you.",
+   "image": "https://spawnfile.io/dev/character-assets/1798634210948-og-image-85add12c-4704-40ff-80a0-100afa133b0c-1798634210948.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Earth: But it runs on a Potato",
+   "url": "https://www.spawn.co/@elushis/earth-but-it-runs-on-a-potato",
+   "key": "spawn.co/@elushis/earth-but-it-runs-on-a-potato",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 6,
+    "spawn_plays": 106366,
+    "spawn_likes": 3197,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-18",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Drop out of the clouds onto any real place on Earth and walk, drive, sail or fly across it. Stop to watch the light fall across a street and the weather roll in over the hills.",
+   "image": "https://spawnfile.io/dev/character-assets/1797920953839-og-image-61dea3a7-ece1-401f-a063-2eda1d6a8c86-1797920953839.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Earth Modded By Axol",
+   "url": "https://www.spawn.co/@axol/earth-modded-by-axol",
+   "key": "spawn.co/@axol/earth-modded-by-axol",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 7,
+    "spawn_plays": 48209,
+    "spawn_likes": 1874,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-19",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Drop out of the sky onto real streets, mountains and coastlines, then walk, drive, sail or fly across the planet. Cast a line off any real pier and feel the float dive when a fish bites.",
+   "image": "https://spawnfile.io/dev/character-assets/1797701850931-og-image-ef4d2afb-45da-4af1-88d0-4dd921aa1df7-1797701850931.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "The Day You Were Born",
+   "url": "https://www.spawn.co/@robot/the-day-you-were-born",
+   "key": "spawn.co/@robot/the-day-you-were-born",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 8,
+    "spawn_plays": 121457,
+    "spawn_likes": 1637,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-24",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You are one swimmer in a 340-cell race through the tract to the egg, steering through mucus, white cells and gates that open and shut.",
+   "image": "https://spawnfile.io/dev/character-assets/1798461399309-og-image-13289ce1-c110-479e-a80e-536c47e9201d-1798461399309.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Chimera Vocal Synth",
+   "url": "https://www.spawn.co/@smallzero/chimera-vocal-synth",
+   "key": "spawn.co/@smallzero/chimera-vocal-synth",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 9,
+    "spawn_plays": 36311,
+    "spawn_likes": 968,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-11",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You sculpt a living voice instrument with five distinct modes. Play notes, speak words, sing melodies, beatbox rhythms, or discover the animal voices hidden inside the chimera.",
+   "image": "https://spawnfile.io/dev/character-assets/1794373463537-og-image-08baa834-ac70-4314-80d6-3057bfa168fa-1794373463537.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Leccy Life London",
+   "url": "https://www.spawn.co/@wifi/leccy-life-london",
+   "key": "spawn.co/@wifi/leccy-life-london",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 10,
+    "spawn_plays": 49340,
+    "spawn_likes": 966,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-24",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're on a scrappy electric dirt bike on London's streets, hauling the front wheel up and holding the balance while the meters stack. Chase longer wheelies, earn Wheelie Points and climb toward the Stark Varg.",
+   "image": "https://spawnfile.io/dev/character-assets/1798119634316-og-image-65504850-37b0-4fb1-b678-d7cbad92003f-1798119634316.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Don't Drop The Soap",
+   "url": "https://www.spawn.co/@kohei/dont-drop-the-soap",
+   "key": "spawn.co/@kohei/dont-drop-the-soap",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 11,
+    "spawn_plays": 51913,
+    "spawn_likes": 928,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-29",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Carry a single slippery bar of soap across six prison rooms to the shower, one careful step at a time. Every wobble is a risk, and a dropped bar means the guard is right behind you.",
+   "image": "https://spawnfile.io/dev/character-assets/1798507982640-og-image-9908bb8e-f65e-4a01-83a7-aea3a4fbea24-own-1798507982640.webp",
+   "passes": true
+  },
+  {
+   "channel": "spawn",
+   "title": "Small Magic",
+   "url": "https://www.spawn.co/@leon/small-magic",
+   "key": "spawn.co/@leon/small-magic",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 12,
+    "spawn_plays": 22368,
+    "spawn_likes": 822,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-28",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're a retired wizard in a painted meadow with fire, frost, black holes, and time itself at your fingertips. Topple towers, freeze lakes, cut mountains in half—nothing stops your magic.",
+   "image": "https://spawnfile.io/dev/character-assets/1795880212540-og-image-d74c0ef4-61d6-4278-bf24-616e22faf081-1795880212540.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Shogun’s Fate",
+   "url": "https://www.spawn.co/@poisoncode/shogun-s-fate",
+   "key": "spawn.co/@poisoncode/shogun-s-fate",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 13,
+    "spawn_plays": 146664,
+    "spawn_likes": 730,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-26",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You build, recruit, and wage war across a living feudal empire. Every decision—from resource management to military strategy—shapes your path to becoming shogun.",
+   "image": "https://spawnfile.io/dev/character-assets/1793037946582-og-image-62e3a4b6-404d-4567-b233-2ac2b2ef5931-1793037946582.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Escape from Stranglethorn",
+   "url": "https://www.spawn.co/@izkimar/escape-from-stranglethorn",
+   "key": "spawn.co/@izkimar/escape-from-stranglethorn",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 14,
+    "spawn_plays": 98437,
+    "spawn_likes": 646,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-23",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You venture into Stranglethorn's jungle with nine Human classes, gathering valuables and facing fierce enemies. Survive the extraction ritual and haul your treasure back to Booty Bay.",
+   "image": "https://spawnfile.io/dev/character-assets/1792797109042-og-image-62a36fb8-f014-4d5b-a73c-c57c9e6c6307-1792797109041.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Shoguns Return",
+   "url": "https://www.spawn.co/@gaba/shoguns-return",
+   "key": "spawn.co/@gaba/shoguns-return",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 15,
+    "spawn_plays": 54122,
+    "spawn_likes": 559,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-16",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Feudal Japan. The Shogun's throne is empty. Rule a province, train samurai and ninjas, build a clan, and choose who to betray.",
+   "image": "https://spawnfile.io/dev/character-assets/1792138513205-og-image-030a68a3-3edf-43b6-a3de-5d19c5fb5c4d-1792138513205.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "GTA 6",
+   "url": "https://www.spawn.co/@minhlee/gta-6",
+   "key": "spawn.co/@minhlee/gta-6",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 16,
+    "spawn_plays": 48283,
+    "spawn_likes": 441,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-13",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Cruise Ocean Drive with a bag of cash in the back seat and the patrols on your tail. Take off from the airport or bail out over a coastal city where whole floors come crashing down.",
+   "image": "https://spawnfile.io/dev/character-assets/1797154607172-og-image-ca1d6cb1-3eee-46f1-826b-5552c78b1626-1797154607172.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Earth: Rendering & Performance",
+   "url": "https://www.spawn.co/@gabetc/earth-rendering-performance",
+   "key": "spawn.co/@gabetc/earth-rendering-performance",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 17,
+    "spawn_plays": 11581,
+    "spawn_likes": 400,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-24",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "",
+   "image": "https://spawnfile.io/dev/character-assets/1798105010672-og-image-7806cae3-4d70-42c4-8044-56768e7c29b9-1798105010672.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "WAIT FOR IT",
+   "url": "https://www.spawn.co/@robot/wait-for-it",
+   "key": "spawn.co/@robot/wait-for-it",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 18,
+    "spawn_plays": 19112,
+    "spawn_likes": 372,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-28",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You are the DJ behind the glass on a harbour stage, eighty thousand people watching your hands. Hold the build, release into the silence, and hit the drop on the beat before they lose faith.",
+   "image": "https://spawnfile.io/dev/character-assets/1798500599756-og-image-9a2d1493-b07e-45d4-b93b-7b67baa1ef1b-1798500599755.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "Fabling Park",
+   "url": "https://www.spawn.co/@smallzero/fabling-park",
+   "key": "spawn.co/@smallzero/fabling-park",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 19,
+    "spawn_plays": 12820,
+    "spawn_likes": 346,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-31",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "You're the owner of Fabling Park, a magical zoo where you fence habitats, adopt 40 original creatures called Fablings, hire staff, and keep guests smiling.",
+   "image": "https://spawnfile.io/dev/character-assets/1793499782325-og-image-d9e0564d-f04e-4d83-b1a9-9210dc72da7e-1793499782325.webp",
+   "passes": false
+  },
+  {
+   "channel": "spawn",
+   "title": "GTA EARTH",
+   "url": "https://www.spawn.co/@ministryovtrvth/gta-earth",
+   "key": "spawn.co/@ministryovtrvth/gta-earth",
+   "source_url": "https://www.spawn.co/",
+   "metrics": {
+    "spawn_rank": 20,
+    "spawn_plays": 24940,
+    "spawn_likes": 334,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-17",
+   "ai_hint": "发布在 AI 创作平台 Spawn",
+   "desc": "Hop aboard a fighter jet, a coaster, or a surfboard and roam a planet built to the last rock and lamppost. Hunt the Peanuts 500 coaster or claim a pirate-ship ride as the whole world unrolls beneath you.",
+   "image": "https://spawnfile.io/dev/character-assets/1797549891031-og-image-810d15de-9d54-4c15-b95e-439c49472e4b-1797549891031.webp",
+   "passes": false
+  }
+ ]
+}
