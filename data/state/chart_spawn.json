@@ -1,6 +1,6 @@
 {
  "first_date": "2026-11-12",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "keys": [
   "spawn.co/@spawn/earth-modded",
   "spawn.co/@retro/underground-warfare",
@@ -8,19 +8,19 @@
   "spawn.co/@mattshumer/aftershock",
   "spawn.co/@lwchine/optimized",
   "spawn.co/@elushis/earth-but-it-runs-on-a-potato",
+  "spawn.co/@kohei/dont-drop-the-soap",
   "spawn.co/@axol/earth-modded-by-axol",
   "spawn.co/@robot/the-day-you-were-born",
-  "spawn.co/@smallzero/chimera-vocal-synth",
   "spawn.co/@wifi/leccy-life-london",
-  "spawn.co/@kohei/dont-drop-the-soap",
+  "spawn.co/@smallzero/chimera-vocal-synth",
   "spawn.co/@leon/small-magic",
   "spawn.co/@poisoncode/shogun-s-fate",
+  "spawn.co/@romancomedeiroo/shred",
   "spawn.co/@izkimar/escape-from-stranglethorn",
   "spawn.co/@gaba/shoguns-return",
   "spawn.co/@minhlee/gta-6",
   "spawn.co/@gabetc/earth-rendering-performance",
   "spawn.co/@robot/wait-for-it",
-  "spawn.co/@smallzero/fabling-park",
   "spawn.co/@ministryovtrvth/gta-earth"
  ],
  "seen": {
@@ -75,6 +75,7 @@
   "spawn.co/@robot/the-day-you-were-born": "2026-12-28",
   "spawn.co/@gabetc/earth-rendering-performance": "2026-12-30",
   "spawn.co/@robot/wait-for-it": "2026-12-31",
-  "spawn.co/@kohei/dont-drop-the-soap": "2027-01-01"
+  "spawn.co/@kohei/dont-drop-the-soap": "2027-01-01",
+  "spawn.co/@romancomedeiroo/shred": "2027-01-02"
  }
 }

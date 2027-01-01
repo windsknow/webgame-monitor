@@ -1,0 +1,193 @@
+{
+ "date": "2027-01-02",
+ "channel": "fable52",
+ "count": 5,
+ "passed": 1,
+ "error": "",
+ "leads": [
+  {
+   "channel": "fable52",
+   "title": "Untie 2027",
+   "url": "https://volimbo.yowyo.dev/2027?s=aiarcade&view=game",
+   "key": "volimbo.yowyo.dev",
+   "source_url": "https://fable52.games/play/untie-2027-my5loq",
+   "metrics": {
+    "fable52_plays": 11,
+    "fable52_featured": true,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-31",
+   "ai_hint": "Fable52.games 收录，标注由 Claude Opus 5.6 制作",
+   "desc": "Clear twenty tangled arrows to light up 2027, then hide a New Year wish inside a puzzle for a friend to solve.",
+   "image": "https://fable52.games/thumbs/untie-2027-my5loq.jpg",
+   "author": "Volimbo",
+   "author_url": "",
+   "repo": "",
+   "topics": [
+    "Puzzle",
+    "SVG",
+    "New Year"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Saltline",
+   "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "key": "claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "source_url": "https://fable52.games/play/saltline-fable-5-2-fps",
+   "metrics": {
+    "fable52_plays": 9964,
+    "fable52_featured": false,
+    "x_views": 4302522,
+    "github_stars": 276,
+    "hn_points": 71,
+    "hn_comments": 90,
+    "chart_new_entry": false
+   },
+   "published": "2026-10-20",
+   "ai_hint": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback",
+   "desc": "The original one-prompt FPS: cut three uplink relays in a rainy container port while drones and robot dogs hunt you.",
+   "image": "https://fable52.games/thumbs/saltline-fable-5-2-fps.jpg",
+   "author": "Felix Rieseberg",
+   "author_url": "https://x.com/felixrieseberg/status/2119925633564463609",
+   "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+   "topics": [
+    "3D FPS",
+    "Three.js",
+    "WebGL",
+    "Web Audio API",
+    "Procedural",
+    "Single File"
+   ],
+   "mirror_url": "https://realcodebear.github.io/saltline-fable-5.2/",
+   "origin": {
+    "how": "作者帖子里的链接",
+    "x": "https://x.com/felixrieseberg/status/2119925633564463609",
+    "repo": "https://github.com/realcodebear/saltline-fable-5.2",
+    "hn": "https://news.ycombinator.com/item?id=50444850",
+    "x_text": "I wanted to test Fable 5.2's quality with one-shot prompts without human feedback.\n\nEverything in this game is from scratch: models, sounds, textures. ~$550 at API pricing, ~2.7M output and 445M input tokens, heavily cached. Took 8 hours!\n\nPlay it here: https://claude.ai/artifact/BGY1SztrAYcJQHSsnHH",
+    "x_kind": "author"
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Seoraksan · 설악산",
+   "url": "https://freeboxwork.github.io/seoraksan/",
+   "key": "freeboxwork.github.io/seoraksan",
+   "source_url": "https://fable52.games/play/seoraksan",
+   "metrics": {
+    "fable52_plays": 129,
+    "fable52_featured": false,
+    "chart_new_entry": true
+   },
+   "published": "2027-01-01",
+   "ai_hint": "Fable52.games 收录，标注由 GPT-6.3 Astra 制作",
+   "desc": "Hike Osaek, Cheonbuldong Valley and Gongnyong Ridge up Seoraksan by headlamp and daylight, and earn all three summit badges.",
+   "image": "https://fable52.games/thumbs/seoraksan.jpg",
+   "author": "freeboxwork",
+   "author_url": "https://github.com/freeboxwork",
+   "repo": "https://github.com/freeboxwork/seoraksan",
+   "topics": [
+    "Hiking",
+    "Exploration",
+    "3D",
+    "Korean",
+    "WebGL2",
+    "Touch"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": true
+  },
+  {
+   "channel": "fable52",
+   "title": "Slipstream 96",
+   "url": "https://rwrife.github.io/racing-game/",
+   "key": "rwrife.github.io/racing-game",
+   "source_url": "https://fable52.games/play/slipstream-96",
+   "metrics": {
+    "fable52_plays": 234,
+    "fable52_featured": false,
+    "github_stars": 0,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-15",
+   "ai_hint": "Fable52.games 收录，标注由 GPT-6.3 Astra 制作",
+   "desc": "Start ninth on a 4.43 km circuit, pass eight rivals in two laps and chase a fast lap in a Godot 4.8 racing sim.",
+   "image": "https://fable52.games/thumbs/slipstream-96.jpg",
+   "author": "rwrife",
+   "author_url": "https://github.com/rwrife",
+   "repo": "https://github.com/rwrife/racing-game",
+   "topics": [
+    "Racing",
+    "Simulator",
+    "Godot",
+    "Time Trial"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/rwrife/racing-game",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  },
+  {
+   "channel": "fable52",
+   "title": "Storm Run",
+   "url": "https://starknightt.github.io/storm-run/",
+   "key": "starknightt.github.io/storm-run",
+   "source_url": "https://fable52.games/play/storm-run",
+   "metrics": {
+    "fable52_plays": 468,
+    "fable52_featured": false,
+    "github_stars": 25,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-13",
+   "ai_hint": "js, built by GPT-6.3 Astra in Codex",
+   "desc": "Steer a wooden fishing boat through a night squall, keep the lighthouse on your right, and slide between the harbour lights.",
+   "image": "https://fable52.games/thumbs/storm-run.jpg",
+   "author": "StarKnightt",
+   "author_url": "https://github.com/StarKnightt",
+   "repo": "https://github.com/StarKnightt/storm-run",
+   "topics": [
+    "Racing",
+    "Boats",
+    "Storm",
+    "Realistic"
+   ],
+   "mirror_url": "",
+   "origin": {
+    "how": "合集站给的链接",
+    "x": "",
+    "repo": "https://github.com/StarKnightt/storm-run",
+    "hn": "",
+    "x_text": "",
+    "x_kind": ""
+   },
+   "passes": false
+  }
+ ]
+}

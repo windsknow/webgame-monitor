@@ -1,0 +1,369 @@
+{
+ "date": "2027-01-02",
+ "channel": "astrocade",
+ "count": 20,
+ "passed": 5,
+ "error": "",
+ "leads": [
+  {
+   "channel": "astrocade",
+   "title": "Frozen Cabin Rescue",
+   "url": "https://www.astrocade.com/games/frozen-cabin-rescue/01MANJZ3RWRS4J5HYG6VCM4TA2",
+   "key": "astrocade.com/games/frozen-cabin-rescue/01manjz3rwrs4j5hyg6vcm4ta2",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 1,
+    "astrocade_plays": 114582,
+    "astrocade_likes": 1547,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-25",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Pick the right tool, escape the wolves, pull the pins for gold and fix up the frozen cabin!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_30544eac-5383-4d58-a957-b6c9119aee6a.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Fish Dam Camp",
+   "url": "https://www.astrocade.com/games/fish-dam-camp/01MAXEB4XPGFKANS05165VKJSM",
+   "key": "astrocade.com/games/fish-dam-camp/01maxeb4xpgfkans05165vkjsm",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 2,
+    "astrocade_plays": 9333,
+    "astrocade_likes": 110,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-28",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/8dbc1c03c58a4a86853d6128c89ec14c.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Army Evolution Rush",
+   "url": "https://www.astrocade.com/games/army-evolution-rush/01M7X6RGGC3N3DZ96XSR3A2N3C",
+   "key": "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 3,
+    "astrocade_plays": 109079,
+    "astrocade_likes": 1876,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-22",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Lead a mixed army through five rival kingdoms. Recruit swordsmen, archers, and guardians, choose risky routes, unleash commander powers, and conquer original bosses.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/2fe9327481174939bb10d445c29b1e9d.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Kitchen Production Line",
+   "url": "https://www.astrocade.com/games/kitchen-production-line/01MB0ECZF2DV3KRDG2X9249ZN3",
+   "key": "astrocade.com/games/kitchen-production-line/01mb0eczf2dv3krdg2x9249zn3",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 4,
+    "astrocade_plays": 46431,
+    "astrocade_likes": 840,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-29",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Take your first burger order, collect the cash, and build a kitchen that runs itself. Hire a crew, open new counters, and see how many hungry customers you can serve in a minute.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_108962118237074986778/1798533319762_01MB0F132JSN88Q625R84QKW0B.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Kpop Girls Stage Stylist",
+   "url": "https://www.astrocade.com/games/kpop-girls-stage-stylist/01M96PRCDM16TDNWQ7FP6DHKDR",
+   "key": "astrocade.com/games/kpop-girls-stage-stylist/01m96prcdm16tdnwq7fp6dhkdr",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 5,
+    "astrocade_plays": 21320,
+    "astrocade_likes": 738,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-06",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Style a K-pop comeback with thousands of fashion and beauty choices! Explore fashion, design the concert, enjoy backstage activities and create your own performance story.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_110923547357608768793/1796596413702_01M96QVD863SXVR8T2G0N7WX44.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Arabian Rice Master",
+   "url": "https://www.astrocade.com/games/arabian-rice-master/01M9X0HR96TRSB45TM1CDV1QG6",
+   "key": "astrocade.com/games/arabian-rice-master/01m9x0hr96trsb45tm1cdv1qg6",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 6,
+    "astrocade_plays": 105454,
+    "astrocade_likes": 1505,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-17",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Cook fragrant Kabsa, Mandi and Machboos! Pick fresh herbs in an oasis garden, wash, chop, toast the spices and steam golden saffron rice in this cozy ASMR kitchen.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/0d4fea7e3b0841b4a4c1365842ff3592.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "PRANKSTER CITY",
+   "url": "https://www.astrocade.com/games/prankster-city/01MAS2Q6E3Z5GVK3C9QP19F68D",
+   "key": "astrocade.com/games/prankster-city/01mas2q6e3z5gvk3c9qp19f68d",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 7,
+    "astrocade_plays": 78775,
+    "astrocade_likes": 938,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-26",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Explore a colorful open city, prank people with funny gadgets, surprise NPCs, unlock crazy tricks and create hilarious chaos. Transform into a dog or bird and enjoy endless fun!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f3759a1b40004d2084deabba63733194.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Sword Swing Chopper",
+   "url": "https://www.astrocade.com/games/sword-swing-chopper/01M7H26HBE86DFEXG7H2FZ9KE2",
+   "key": "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 8,
+    "astrocade_plays": 716605,
+    "astrocade_likes": 13936,
+    "chart_new_entry": false
+   },
+   "published": "2026-11-16",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Swing a ring of swords, chop bamboo and crystal groves, hatch pets, rebirth and conquer 3 worlds!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/7ebcc657d9854386a5ee1bdc2c4c6429.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Ice Cream Roll Master",
+   "url": "https://www.astrocade.com/games/ice-cream-roll-master/01M8CYK5MYAXSMVX955XVVS5E8",
+   "key": "astrocade.com/games/ice-cream-roll-master/01m8cyk5myaxsmvx955xvvs5e8",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 9,
+    "astrocade_plays": 327469,
+    "astrocade_likes": 4190,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-08",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Pick fruit, whip a sweet cream base, spread it on the frozen plate and scrape perfect ice cream rolls! Top with syrups & sprinkles and serve cute customers 🍦",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/e5541d40ba3a4303b96854ca7e40e717.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Steal a Rare Egg",
+   "url": "https://www.astrocade.com/games/steal-a-rare-egg/01MA9SNG5K1VHBFWYVB3B4GS7F",
+   "key": "astrocade.com/games/steal-a-rare-egg/01ma9sng5k1vhbfwyvb3b4gs7f",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 10,
+    "astrocade_plays": 44550,
+    "astrocade_likes": 606,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-21",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Sneak past the guardians, grab an egg and sprint home! Train for faster runs, hatch rare animals and fill your pen.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_100411990910946493899/1797866220675_01MACJTV43ZATF06FJHZWM2YE4.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "CAR REPAIR TYCOON",
+   "url": "https://www.astrocade.com/games/car-repair-tycoon/01MARAEAN334K7DRJCM15XWAKY",
+   "key": "astrocade.com/games/car-repair-tycoon/01maraean334k7drjcm15xwaky",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 11,
+    "astrocade_plays": 53581,
+    "astrocade_likes": 1048,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-26",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Pull on your overalls and run your very own 3D garage! Roll up the shutter, work the lift, tune engines, and earn cash to style the shop your way.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/50c865524eb14acaa48cdde34754dbdf.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "+1 Snipe",
+   "url": "https://www.astrocade.com/games/1-snipe/01MANYW4XB5PED56KG21HRM0KZ",
+   "key": "astrocade.com/games/1-snipe/01manyw4xb5ped56kg21hrm0kz",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 12,
+    "astrocade_plays": 28423,
+    "astrocade_likes": 436,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-25",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Snipe animals, roll the dice, build the biggest zoo! 40 animals, 8 zones, Mega Hunts.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_103127773477577723973/1798144586538_01MAMW9WSAMFK09KHRA2JZ0YCA.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Zombie Survival Car Evolution",
+   "url": "https://www.astrocade.com/games/zombie-survival-car-evolution/01MB4BAACYZ0Y2DW351Z6STKCD",
+   "key": "astrocade.com/games/zombie-survival-car-evolution/01mb4baacyz0y2dw351z6stkcd",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 13,
+    "astrocade_plays": 31305,
+    "astrocade_likes": 225,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-30",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Outrun the outbreak from a rusted wreck to an armored Zombie Crusher! Steer through upgrade gates, rescue survivors, smash barricades, dodge zombies, and reach the stronghold.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/f546e2d7d67c401b9807fe5e1f970d9b.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Army Tycoon",
+   "url": "https://www.astrocade.com/games/army-tycoon/01MAN7GQYN5DXREKW50Y1WSAHX",
+   "key": "astrocade.com/games/army-tycoon/01man7gqyn5dxrekw50y1wsahx",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 14,
+    "astrocade_plays": 77917,
+    "astrocade_likes": 1159,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-25",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Start with one tent and one money press and build the craziest army base: tank, helicopter, jet and a giant toaster! But watch out, the raiders want your cash.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/c8d17340-a0f1-704f-8d32-e39a881fb08c/1798159358261_01MANACP9NN2NK8ST02CRC07AN.png",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "+1 Animal Rampage",
+   "url": "https://www.astrocade.com/games/1-animal-rampage/01MASGN7QJEQGA5K9KVKBSKV6Y",
+   "key": "astrocade.com/games/1-animal-rampage/01masgn7qjeqga5k9kvkbskv6y",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 15,
+    "astrocade_plays": 51842,
+    "astrocade_likes": 833,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-26",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Start as a tiny snail, smash the town, evolve through 68 animals and become a monster!",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/4891e390-3021-70cb-0cc1-3dacbab693c5/1798464575706_01MAYDF66TQ74XFX08GFY9EAZE.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Robber Simulator: POV",
+   "url": "https://www.astrocade.com/games/robber-simulator-pov/01MARDGHF5Z4SNTPDTRMVV3DZQ",
+   "key": "astrocade.com/games/robber-simulator-pov/01mardghf5z4sntpdtrmvv3dzq",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 16,
+    "astrocade_plays": 1084,
+    "astrocade_likes": 16,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-27",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "See the city through a robber's eyes! Grab silly screaming loot, swing on a rope, dodge the police, dive down a manhole and sell it all to Granny. Bigger sack, better tools, 15 hidden treasures!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_9c037def-30a4-4a62-bcec-f18c874840d0.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Cure the Zombies",
+   "url": "https://www.astrocade.com/games/cure-the-zombies/01MA21539QX9TQA7JHP0KVND1B",
+   "key": "astrocade.com/games/cure-the-zombies/01ma21539qx9tqa7jhp0kvnd1b",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 17,
+    "astrocade_plays": 44765,
+    "astrocade_likes": 642,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-24",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Collect slime, mix antidotes and cure the zombie crowd! Hire helpers, upgrade your lab and defend the barricade against giant zombies. Drag to move or use WASD or arrow keys.",
+   "image": "https://d16qq0o35va7kz.cloudfront.net/images/Google_111118554261074064739/1798254534956_01MAR5589C9XVAR8TCHYCFTD14.png",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Sheru Bhai Underworld",
+   "url": "https://www.astrocade.com/games/sheru-bhai-underworld/01M8PS8RK10M4VNAPZV82MC5HH",
+   "key": "astrocade.com/games/sheru-bhai-underworld/01m8ps8rk10m4vnapzv82mc5hh",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 18,
+    "astrocade_plays": 30635,
+    "astrocade_likes": 451,
+    "chart_new_entry": true
+   },
+   "published": "2026-12-02",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Step into Sheru Bhai’s underworld: lead your crew, drive the convoy, crack the vault, and bring the cash home.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/d2081804ec2c498f8145f418a89919b5.webp",
+   "passes": true
+  },
+  {
+   "channel": "astrocade",
+   "title": "Dragon Evolution: Ultimate Power!",
+   "url": "https://www.astrocade.com/games/dragon-evolution-ultimate-power/01MB47B72RBP3PD0WF6VDBSCQ3",
+   "key": "astrocade.com/games/dragon-evolution-ultimate-power/01mb47b72rbp3pd0wf6vdbscq3",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 19,
+    "astrocade_plays": 874,
+    "astrocade_likes": 8,
+    "chart_new_entry": false
+   },
+   "published": "2026-12-30",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Hatch as a tiny dragon, devour elemental energy and evolve into a colossal legend! Fly, breathe fire, call meteors and defeat 6 giant bosses.",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_5d5b7a72-0237-495e-a937-545f619c6e93.webp",
+   "passes": false
+  },
+  {
+   "channel": "astrocade",
+   "title": "Hole Eater 3",
+   "url": "https://www.astrocade.com/games/hole-eater-3/01M327QQ7GDQ894N5XNT7A0VRM",
+   "key": "astrocade.com/games/hole-eater-3/01m327qq7gdq894n5xnt7a0vrm",
+   "source_url": "https://www.astrocade.com/category/trending",
+   "metrics": {
+    "astrocade_rank": 20,
+    "astrocade_plays": 11025,
+    "astrocade_likes": 199,
+    "chart_new_entry": false
+   },
+   "published": "2026-09-21",
+   "ai_hint": "发布在 AI 创作平台 Astrocade",
+   "desc": "Drag a growing black hole across a 3D city to devour everything from trash bins to skyscrapers before time runs out!",
+   "image": "https://d2oir5eh8rty2e.cloudfront.net/assets/images/thumbnail_26ce9c6b-829d-452d-82d0-682c788391b3.webp",
+   "passes": false
+  }
+ ]
+}

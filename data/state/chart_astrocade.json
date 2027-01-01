@@ -1,27 +1,27 @@
 {
  "first_date": "2026-11-12",
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "keys": [
-  "astrocade.com/games/kitchen-production-line/01mb0eczf2dv3krdg2x9249zn3",
-  "astrocade.com/games/wall-conquer/01mak9rd4fjdpg93r2cnxgwej3",
-  "astrocade.com/games/wild-evolution/01mawz4pffx9mywcp6s3h2ce6w",
-  "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
-  "astrocade.com/games/cake-baking-creator/01m9ffgsvzhn0mfmb7r4h5ytc3",
-  "astrocade.com/games/half-ragdoll/01mannw6zw7kqbvdhn2n3z02mj",
-  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
-  "astrocade.com/games/volcano-ascent/01mav3jg2par2kfe84rykt5s4q",
-  "astrocade.com/games/prankster-city/01mas2q6e3z5gvk3c9qp19f68d",
-  "astrocade.com/games/car-repair-tycoon/01maraean334k7drjcm15xwaky",
   "astrocade.com/games/frozen-cabin-rescue/01manjz3rwrs4j5hyg6vcm4ta2",
-  "astrocade.com/games/goat-chaos/01mapaxr9zcsp2hck9r5vf1mfk",
-  "astrocade.com/games/cure-the-zombies/01ma21539qx9tqa7jhp0kvnd1b",
-  "astrocade.com/games/fried-chicken-master-chef/01mavq8prrkz06ecz1vy564vsn",
-  "astrocade.com/games/riot-city-pov/01mb2xgjrf2mc53sawnh58efa2",
+  "astrocade.com/games/fish-dam-camp/01maxeb4xpgfkans05165vkjsm",
+  "astrocade.com/games/army-evolution-rush/01m7x6rggc3n3dz96xsr3a2n3c",
+  "astrocade.com/games/kitchen-production-line/01mb0eczf2dv3krdg2x9249zn3",
+  "astrocade.com/games/kpop-girls-stage-stylist/01m96prcdm16tdnwq7fp6dhkdr",
   "astrocade.com/games/arabian-rice-master/01m9x0hr96trsb45tm1cdv1qg6",
-  "astrocade.com/games/steal-a-rare-egg/01ma9sng5k1vhbfwyvb3b4gs7f",
+  "astrocade.com/games/prankster-city/01mas2q6e3z5gvk3c9qp19f68d",
+  "astrocade.com/games/sword-swing-chopper/01m7h26hbe86dfexg7h2fz9ke2",
   "astrocade.com/games/ice-cream-roll-master/01m8cyk5myaxsmvx955xvvs5e8",
-  "astrocade.com/games/throw-cases-for-dumplings/01mamhm8eghxv8zbm7z7rr7ea1",
-  "astrocade.com/games/squad-rush-frontline/01m8k5kbp35s4je53j19frwcr4"
+  "astrocade.com/games/steal-a-rare-egg/01ma9sng5k1vhbfwyvb3b4gs7f",
+  "astrocade.com/games/car-repair-tycoon/01maraean334k7drjcm15xwaky",
+  "astrocade.com/games/1-snipe/01manyw4xb5ped56kg21hrm0kz",
+  "astrocade.com/games/zombie-survival-car-evolution/01mb4baacyz0y2dw351z6stkcd",
+  "astrocade.com/games/army-tycoon/01man7gqyn5dxrekw50y1wsahx",
+  "astrocade.com/games/1-animal-rampage/01masgn7qjeqga5k9kvkbskv6y",
+  "astrocade.com/games/robber-simulator-pov/01mardghf5z4sntpdtrmvv3dzq",
+  "astrocade.com/games/cure-the-zombies/01ma21539qx9tqa7jhp0kvnd1b",
+  "astrocade.com/games/sheru-bhai-underworld/01m8ps8rk10m4vnapzv82mc5hh",
+  "astrocade.com/games/dragon-evolution-ultimate-power/01mb47b72rbp3pd0wf6vdbscq3",
+  "astrocade.com/games/hole-eater-3/01m327qq7gdq894n5xnt7a0vrm"
  ],
  "seen": {
   "astrocade.com/games/zombies-vs-humans-with-guns/01m71ym4g1ba64tmv0m1z64t43": "2026-11-12",
@@ -271,6 +271,11 @@
   "astrocade.com/games/wild-evolution/01mawz4pffx9mywcp6s3h2ce6w": "2027-01-01",
   "astrocade.com/games/half-ragdoll/01mannw6zw7kqbvdhn2n3z02mj": "2027-01-01",
   "astrocade.com/games/car-repair-tycoon/01maraean334k7drjcm15xwaky": "2027-01-01",
-  "astrocade.com/games/throw-cases-for-dumplings/01mamhm8eghxv8zbm7z7rr7ea1": "2027-01-01"
+  "astrocade.com/games/throw-cases-for-dumplings/01mamhm8eghxv8zbm7z7rr7ea1": "2027-01-01",
+  "astrocade.com/games/kpop-girls-stage-stylist/01m96prcdm16tdnwq7fp6dhkdr": "2027-01-02",
+  "astrocade.com/games/1-snipe/01manyw4xb5ped56kg21hrm0kz": "2027-01-02",
+  "astrocade.com/games/zombie-survival-car-evolution/01mb4baacyz0y2dw351z6stkcd": "2027-01-02",
+  "astrocade.com/games/army-tycoon/01man7gqyn5dxrekw50y1wsahx": "2027-01-02",
+  "astrocade.com/games/sheru-bhai-underworld/01m8ps8rk10m4vnapzv82mc5hh": "2027-01-02"
  }
 }
